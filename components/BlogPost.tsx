@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { Navigate, Link, useParams } from 'react-router-dom';
+import { useParams } from 'react-router-dom';
+import Link from './SiteLink';
 import {
   ArrowLeft,
   ArrowRight,
@@ -23,6 +24,7 @@ import SEO, {
   buildFAQSchema,
 } from './SEO';
 import SiteFaq from './SiteFaq';
+import NotFound from './NotFound';
 import '../styles/journal-refinement.css';
 
 const contentLabels = { comparison: 'Comparison', listicle: 'App guide', guide: 'Practical guide', analysis: 'Explainer' };
@@ -69,7 +71,7 @@ const BlogPostPage: React.FC = () => {
     return [...explicit, ...contextual].slice(0, 4);
   }, [post]);
 
-  if (!post) return <Navigate to="/journal" replace />;
+  if (!post) return <NotFound />;
 
   const isGrowthPost = isBabyLoveGrowthPost(post);
   const product = post.appId ? products.find((item) => item.id === post.appId) : undefined;

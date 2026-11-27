@@ -4,8 +4,10 @@
  * Uses babylovegrowth-next-js-blog BlogClient with the server-only
  * BABYLOVEGROWTH_BLOG_API_KEY. Never expose this key to the client bundle.
  *
- * When the key is missing (local builds without secrets), writes an empty
- * article list so the site still builds from editorial journal content.
+ * Builds without secrets retain the checked-in article snapshot. Deployments
+ * that depend on this integration can opt into REQUIRE_BABYLOVEGROWTH_SYNC=true
+ * to fail closed when their key is absent. The separately hosted blog does not
+ * depend on this repository's optional sync.
  */
 import fs from 'fs';
 import path from 'path';
@@ -70,8 +72,12 @@ const writeArticles = (articles) => {
 
 const apiKey = process.env.BABYLOVEGROWTH_BLOG_API_KEY?.trim();
 if (!apiKey) {
-  console.log('BabyLoveGrowth sync: BABYLOVEGROWTH_BLOG_API_KEY not set; writing empty article list.');
-  writeArticles([]);
+  if (process.env.REQUIRE_BABYLOVEGROWTH_SYNC === 'true') {
+    console.error('BabyLoveGrowth sync: REQUIRE_BABYLOVEGROWTH_SYNC is true but the key is absent; refusing to publish without a sync.');
+    process.exit(1);
+  }
+  console.log('BabyLoveGrowth sync: key not set; retaining the local article snapshot.');
+  if (!fs.existsSync(outputPath)) writeArticles([]);
   process.exit(0);
 }
 

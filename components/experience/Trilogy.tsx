@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
+import Link from '../SiteLink';
 import { ArrowDown, ArrowUpRight } from 'lucide-react';
 import { EchoWave, MettleHUD, MemoryMatrix } from './AppVisuals';
 import { loadMotion } from './motion';

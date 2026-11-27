@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { publicUrl, staticAliases } from './lib/public-urls.js';
 import { render, routes, products, blogPosts, knowledgeBases, collectionFaqs, echoFaqs, homeFaqs, philosophyFaqs, productFaqs, standardRefusals } from './dist-server/entry-server.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -107,7 +108,7 @@ for (const route of routes) {
   // Fallback to default meta if SEO component didn't write anything
   const title = context.title ? getDocumentTitle(context.title) : 'Obsidian Ridge Labs | Private AI Apps for Apple';
   const description = context.description || 'Private AI apps for Apple devices, built by Obsidian Ridge Labs in Las Vegas, Nevada.';
-  const canonicalUrl = context.canonical || `https://obsidianridgelabs.com${route}`;
+  const canonicalUrl = publicUrl(context.canonical || `${SITE_ORIGIN}${route}`);
   const robots = context.noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
   if (route !== '/404') {
     if (context.noindex) {
@@ -181,22 +182,26 @@ for (const route of routes) {
 
 console.log('Prerendering routes completed!');
 
-// Static GitHub Pages has no worker redirects, so keep legacy /blog URLs alive
-// with lightweight HTML redirects to /journal.
+// GitHub Pages serves this file for missing routes with the correct 404 status.
+fs.copyFileSync(path.join(clientDist, '404', 'index.html'), path.join(clientDist, '404.html'));
+
+// GitHub Pages has no worker redirects. Keep every known alias available as a
+// lightweight HTML redirect with the same destination used by the worker.
 const writeLegacyRedirect = (fromPath, toPath) => {
-  const absoluteTarget = `${SITE_ORIGIN}${toPath}`;
+  const targetPath = publicUrl(toPath);
+  const absoluteTarget = `${SITE_ORIGIN}${targetPath}`;
   const html = `<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <title>Moved to ${escapeHtml(toPath)}</title>
   <link rel="canonical" href="${escapeHtml(absoluteTarget)}" />
-  <meta http-equiv="refresh" content="0;url=${escapeHtml(toPath)}" />
+  <meta http-equiv="refresh" content="0;url=${escapeHtml(targetPath)}" />
   <meta name="robots" content="noindex, follow" />
-  <script>location.replace(${JSON.stringify(toPath)});</script>
+  <script>location.replace(${JSON.stringify(targetPath)} + location.search + location.hash);</script>
 </head>
 <body>
-  <p>This page has moved to <a href="${escapeHtml(toPath)}">${escapeHtml(toPath)}</a>.</p>
+  <p>This page has moved to <a href="${escapeHtml(targetPath)}">${escapeHtml(targetPath)}</a>.</p>
 </body>
 </html>
 `;
@@ -205,12 +210,14 @@ const writeLegacyRedirect = (fromPath, toPath) => {
   fs.writeFileSync(path.join(routeDir, 'index.html'), html, 'utf8');
 };
 
-writeLegacyRedirect('/blog', '/journal');
+const legacyAliases = new Map(staticAliases);
+legacyAliases.set('/blog', '/journal/');
 for (const post of blogPosts) {
-  writeLegacyRedirect(`/blog/${post.id}`, `/journal/${post.id}`);
+  const fromPath = `/blog/${post.id}`;
+  if (!legacyAliases.has(fromPath)) legacyAliases.set(fromPath, publicUrl(`/journal/${post.id}`));
 }
-writeLegacyRedirect('/blog/notion-vs-mindpalace', '/journal/private-ai-journal-guide');
-console.log(`legacy /blog redirects written: ${blogPosts.length + 2}`);
+for (const [fromPath, toPath] of legacyAliases) writeLegacyRedirect(fromPath, toPath);
+console.log(`legacy redirects written: ${legacyAliases.size}`);
 
 
 // Generate sitemap.xml from the prerendered routes so it is always in sync.
@@ -260,7 +267,7 @@ if (latestHelpDate) lastmodByRoute.set('/help', latestHelpDate);
 const sitemapUrls = routes
   .filter((route) => indexableRoutes.has(route))
   .map((route) => {
-    const loc = route === '/' ? `${SITE_ORIGIN}/` : `${SITE_ORIGIN}${route}`;
+    const loc = publicUrl(`${SITE_ORIGIN}${route}`);
     const lastmod = lastmodByRoute.get(route);
     const lastmodTag = lastmod ? `\n    <lastmod>${lastmod}</lastmod>` : '';
     return `  <url>\n    <loc>${loc}</loc>${lastmodTag}\n  </url>`;
@@ -288,8 +295,8 @@ const feedPosts = [...blogPosts].sort((left, right) => (
 ));
 const feedItems = feedPosts.map((post) => `  <item>
     <title>${escapeXml(post.title)}</title>
-    <link>${SITE_ORIGIN}/journal/${post.id}</link>
-    <guid isPermaLink="true">${SITE_ORIGIN}/journal/${post.id}</guid>
+    <link>${publicUrl(`${SITE_ORIGIN}/journal/${post.id}`)}</link>
+    <guid isPermaLink="true">${publicUrl(`${SITE_ORIGIN}/journal/${post.id}`)}</guid>
     <pubDate>${toRssDate(post.date)}</pubDate>
     <category>${escapeXml(post.category)}</category>
     <description>${escapeXml(post.seoDescription || post.excerpt)}</description>
@@ -298,7 +305,7 @@ const rssXml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
 <channel>
   <title>The Obsidian Ridge Labs Journal</title>
-  <link>${SITE_ORIGIN}/journal</link>
+  <link>${publicUrl(`${SITE_ORIGIN}/journal`)}</link>
   <description>On-device processing, cloud AI, and the decisions behind the Obsidian Ridge Labs collection.</description>
   <language>en-us</language>
   <lastBuildDate>${toRssDate(latestBlogDate)}</lastBuildDate>
@@ -311,14 +318,14 @@ fs.writeFileSync(path.join(clientDist, 'feed.xml'), rssXml, 'utf8');
 const jsonFeed = {
   version: 'https://jsonfeed.org/version/1.1',
   title: 'The Obsidian Ridge Labs Journal',
-  home_page_url: `${SITE_ORIGIN}/journal`,
+  home_page_url: publicUrl(`${SITE_ORIGIN}/journal`),
   feed_url: `${SITE_ORIGIN}/feed.json`,
   description: 'On-device processing, cloud AI, and the decisions behind the Obsidian Ridge Labs collection.',
   language: 'en-US',
   authors: [{ name: 'Obsidian Ridge Labs', url: `${SITE_ORIGIN}/` }],
   items: feedPosts.map((post) => ({
-    id: `${SITE_ORIGIN}/journal/${post.id}`,
-    url: `${SITE_ORIGIN}/journal/${post.id}`,
+    id: publicUrl(`${SITE_ORIGIN}/journal/${post.id}`),
+    url: publicUrl(`${SITE_ORIGIN}/journal/${post.id}`),
     title: post.title,
     summary: post.seoDescription || post.excerpt,
     date_published: `${normalizeSitemapDate(post.date)}T00:00:00.000Z`,
@@ -401,7 +408,7 @@ Before you trust any AI app with a recording, a receipt, or a page from your lif
 
 ${boundaryCheckText}
 
-This website uses Google Analytics. It does not receive the content in our apps. See the [privacy model](${SITE_ORIGIN}/privacy) for website measurement and product-specific connections.
+This website uses Google Analytics. It does not receive the content in our apps. See the [privacy model](${publicUrl(`${SITE_ORIGIN}/privacy`)}) for website measurement and product-specific connections.
 
 ### The airplane-mode test
 
@@ -415,7 +422,7 @@ ${airplaneModeText}
 `;
 
 const appendFaqs = (title, url, faqs) => {
-  llmsContent += `### ${title}\n- **URL**: ${url}\n\n`;
+  llmsContent += `### ${title}\n- **URL**: ${publicUrl(url)}\n\n`;
   for (const faq of faqs) {
     llmsContent += `**Q: ${faq.question}**\n\n${faq.answer}\n\n`;
   }
@@ -440,7 +447,7 @@ llmsContent += `
 
 for (const post of blogPosts) {
   llmsContent += `### ${post.title}
-- **URL**: ${SITE_ORIGIN}/journal/${post.id}
+- **URL**: ${publicUrl(`${SITE_ORIGIN}/journal/${post.id}`)}
 - **Date**: ${post.date}
 ${post.modified ? `- **Updated**: ${post.modified}\n` : ''}- **Read Time**: ${post.readTime}
 - **Category**: ${post.category}
@@ -536,7 +543,7 @@ for (const kb of knowledgeBases) {
     llmsContent += `#### ${article.title}\n`;
     llmsContent += `- **Topic**: ${cat ? cat.title : article.category}\n`;
     llmsContent += `- **Summary**: ${article.description}\n`;
-    llmsContent += `- **URL**: ${SITE_ORIGIN}/help/${kb.appId}/${article.id}\n\n`;
+    llmsContent += `- **URL**: ${publicUrl(`${SITE_ORIGIN}/help/${kb.appId}/${article.id}`)}\n\n`;
     for (const block of article.blocks) {
       llmsContent += renderKbBlock(block);
     }
@@ -552,17 +559,17 @@ let llmsIndex = `# Obsidian Ridge Labs
 ${discoveryIntro}
 
 - [Full content directory](${SITE_ORIGIN}/llms-full.txt): Product descriptions, release status, questions and answers, articles, and help guides.
-- [The collection](${SITE_ORIGIN}/download): Current availability, compatibility, pricing, and connection disclosures for all ten apps.
-- [The Obsidian Ridge Labs standard](${SITE_ORIGIN}/philosophy): The four refusals, the Boundary Check, and why the intelligence runs on-device.
-- [Privacy model](${SITE_ORIGIN}/privacy): Product-specific processing, storage defaults, and network connections.
-- [Help center](${SITE_ORIGIN}/help): Setup, privacy, troubleshooting, and feature guides.
+- [The collection](${publicUrl(`${SITE_ORIGIN}/download`)}): Current availability, compatibility, pricing, and connection disclosures for all ten apps.
+- [The Obsidian Ridge Labs standard](${publicUrl(`${SITE_ORIGIN}/philosophy`)}): The four refusals, the Boundary Check, and why the intelligence runs on-device.
+- [Privacy model](${publicUrl(`${SITE_ORIGIN}/privacy`)}): Product-specific processing, storage defaults, and network connections.
+- [Help center](${publicUrl(`${SITE_ORIGIN}/help`)}): Setup, privacy, troubleshooting, and feature guides.
 
 ## Products
 
 `;
 
 for (const product of products) {
-  llmsIndex += `- [${product.name}](${SITE_ORIGIN}/apps/${product.id}): ${releaseLabel(product)}. ${product.description}\n`;
+  llmsIndex += `- [${product.name}](${publicUrl(`${SITE_ORIGIN}/apps/${product.id}`)}): ${releaseLabel(product)}. ${product.description}\n`;
 }
 
 llmsIndex += `
@@ -572,7 +579,7 @@ Before you trust any AI app with a recording, a receipt, or a page from your lif
 
 ${boundaryCheckText}
 
-This website uses Google Analytics. It does not receive the content in our apps. See the [privacy model](${SITE_ORIGIN}/privacy) for website measurement and product-specific connections.
+This website uses Google Analytics. It does not receive the content in our apps. See the [privacy model](${publicUrl(`${SITE_ORIGIN}/privacy`)}) for website measurement and product-specific connections.
 
 ## The airplane-mode test
 

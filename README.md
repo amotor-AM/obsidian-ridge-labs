@@ -94,7 +94,7 @@ The site deploys to GitHub Pages from `main`. Every push builds, validates, and 
 
 ## Search Console
 
-`npm run gsc:report` prints clicks, impressions and the queries worth acting on, through the
+`npm run gsc:report` prints clicks, impressions and query/page candidates to investigate, through the
 `gsc-reader` service account. The key lives outside the repo in `~/.config/gsc/`; setup, permissions
 and CI secrets are in [docs/SEARCH-CONSOLE.md](docs/SEARCH-CONSOLE.md).
 

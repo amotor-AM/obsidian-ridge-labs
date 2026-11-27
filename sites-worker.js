@@ -18,15 +18,18 @@ const assetRequest = (request, pathname) => {
 };
 
 const permanentRedirects = new Map([
-  ['/apps/echo', '/apps/echochamber'],
-  ['/apps/mind', '/apps/cove'],
-  ['/apps/nexus', '/download'],
-  ['/blog/notion-vs-mindpalace', '/journal/private-ai-journal-guide']
+  ['/apps/echo', '/apps/echochamber/'],
+  ['/apps/mind', '/apps/cove/'],
+  ['/apps/nexus', '/download/'],
+  ['/manifesto', '/philosophy/'],
+  ['/standard', '/philosophy/'],
+  ['/help/cove/apple-watch', '/help/cove/ipad/'],
+  ['/blog/notion-vs-mindpalace', '/journal/private-ai-journal-guide/']
 ]);
 
 const rewriteBlogPath = (pathname) => {
   if (pathname === '/blog' || pathname.startsWith('/blog/')) {
-    return pathname.replace(/^\/blog/, '/journal');
+    return `${pathname.replace(/^\/blog/, '/journal')}/`;
   }
   return null;
 };
@@ -38,18 +41,25 @@ export default {
     }
 
     const requestUrl = new URL(request.url);
-    const permanentTarget = permanentRedirects.get(requestUrl.pathname) || rewriteBlogPath(requestUrl.pathname);
+    const normalizedPath = requestUrl.pathname.replace(/\/+$/, '') || '/';
+    const permanentTarget = permanentRedirects.get(normalizedPath) || rewriteBlogPath(normalizedPath);
     if (permanentTarget) {
       requestUrl.pathname = permanentTarget;
       return withSecurityHeaders(Response.redirect(requestUrl.toString(), 301));
     }
-    if (requestUrl.pathname.length > 1 && requestUrl.pathname.endsWith('/')) {
-      requestUrl.pathname = requestUrl.pathname.replace(/\/+$/, '');
+    const isDocumentPath = /^\/(apps|help|journal)(\/|$)/.test(normalizedPath)
+      || ['/download', '/philosophy', '/privacy', '/terms', '/404'].includes(normalizedPath);
+    const lastPathSegment = normalizedPath.split('/').at(-1) || '';
+    if (isDocumentPath && !lastPathSegment.includes('.') && requestUrl.pathname !== `${normalizedPath}/`) {
+      requestUrl.pathname = `${normalizedPath}/`;
       return withSecurityHeaders(Response.redirect(requestUrl.toString(), 301));
     }
 
     const direct = await env.ASSETS.fetch(request);
     if (direct.status !== 404 || !['GET', 'HEAD'].includes(request.method)) {
+      if (normalizedPath === '/404') {
+        return withSecurityHeaders(new Response(direct.body, { status: 404, headers: direct.headers }));
+      }
       return withSecurityHeaders(direct);
     }
 
@@ -63,7 +73,7 @@ export default {
     const routeIndex = `${url.pathname.replace(/\/$/, '') || ''}/index.html`;
     const prerendered = await env.ASSETS.fetch(assetRequest(request, routeIndex));
     if (prerendered.status !== 404) {
-      if (url.pathname !== '/404') return withSecurityHeaders(prerendered);
+      if (normalizedPath !== '/404') return withSecurityHeaders(prerendered);
       return withSecurityHeaders(new Response(prerendered.body, { status: 404, headers: prerendered.headers }));
     }
 

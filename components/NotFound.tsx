@@ -1,6 +1,6 @@
 import React from 'react';
 import { ArrowLeft } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import Link from './SiteLink';
 import SEO from './SEO';
 import '../styles/help-refinement.css';
 

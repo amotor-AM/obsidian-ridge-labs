@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
-import { Navigate, Link, useParams } from 'react-router-dom';
+import { useParams } from 'react-router-dom';
+import Link from './SiteLink';
 import { ArrowDownRight, ArrowRight, ArrowUpRight, Check, FileDown } from 'lucide-react';
 import type { Product } from '../types';
 import { getProductReleaseLabel, products } from '../data/products';
@@ -7,6 +8,7 @@ import { productFaqs } from '../data/faqs';
 import { productStories, type ProductStory } from '../data/product-stories';
 import SEO, { buildBreadcrumbs, buildFAQSchema, buildSoftwareApp } from './SEO';
 import SiteFaq from './SiteFaq';
+import NotFound from './NotFound';
 import '../styles/luminous-products.css';
 
 const relatedReading: Record<string, { id: string; title: string }> = {
@@ -217,7 +219,7 @@ const ProductDetail: React.FC = () => {
   const { id } = useParams();
   const product = products.find((item) => item.id === id);
   const story = product ? productStories[product.id] : undefined;
-  if (!product || !story) return <Navigate to="/download" replace />;
+  if (!product || !story) return <NotFound />;
   // A route change starts the new product on its own selected capture.
   return <ProductPage key={product.id} product={product} story={story} />;
 };

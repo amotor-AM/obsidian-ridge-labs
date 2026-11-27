@@ -1,5 +1,5 @@
 import React, { useId, useState } from 'react';
-import { Link } from 'react-router-dom';
+import Link from '../SiteLink';
 import { ArrowRight, ArrowUpRight, AudioLines, BookOpen, Cpu, Dumbbell, Fingerprint, Plane, WifiOff } from 'lucide-react';
 import SiteFaq from '../SiteFaq';
 import CollectionDirectory from '../CollectionDirectory';

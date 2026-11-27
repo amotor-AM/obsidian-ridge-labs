@@ -1,5 +1,6 @@
 import React from 'react';
-import { Navigate, Route, Routes, useParams } from 'react-router-dom';
+import { Navigate, Route, Routes, useLocation, useParams } from 'react-router-dom';
+import { publicUrl } from './lib/public-urls.js';
 
 export interface SiteRouteComponents {
   Home: React.ElementType;
@@ -16,9 +17,14 @@ export interface SiteRouteComponents {
   NotFound: React.ElementType;
 }
 
+const LegacyRedirect: React.FC<{ to: string }> = ({ to }) => {
+  const { search, hash } = useLocation();
+  return <Navigate to={`${publicUrl(to)}${search}${hash}`} replace />;
+};
+
 const BlogSlugRedirect: React.FC = () => {
   const { id } = useParams();
-  return <Navigate to={id ? `/journal/${id}` : '/journal'} replace />;
+  return <LegacyRedirect to={id ? `/journal/${id}` : '/journal'} />;
 };
 
 /** One route map shared by lazy browser modules and eager prerender modules. */
@@ -42,22 +48,22 @@ const SiteRoutes: React.FC<{ components: SiteRouteComponents }> = ({ components 
     <Routes>
       <Route path="/" element={<Home />} />
       <Route path="/download" element={<DownloadPage />} />
-      <Route path="/apps/echo" element={<Navigate to="/apps/echochamber" replace />} />
-      <Route path="/apps/mind" element={<Navigate to="/apps/cove" replace />} />
-      <Route path="/apps/nexus" element={<Navigate to="/download" replace />} />
+      <Route path="/apps/echo" element={<LegacyRedirect to="/apps/echochamber" />} />
+      <Route path="/apps/mind" element={<LegacyRedirect to="/apps/cove" />} />
+      <Route path="/apps/nexus" element={<LegacyRedirect to="/download" />} />
       <Route path="/apps/echochamber" element={<EchoDetail />} />
       <Route path="/apps/:id" element={<ProductDetail />} />
       <Route path="/philosophy" element={<PhilosophyPage />} />
-      <Route path="/manifesto" element={<Navigate to="/philosophy" replace />} />
-      <Route path="/standard" element={<Navigate to="/philosophy" replace />} />
-      <Route path="/help/cove/apple-watch" element={<Navigate to="/help/cove/ipad" replace />} />
+      <Route path="/manifesto" element={<LegacyRedirect to="/philosophy" />} />
+      <Route path="/standard" element={<LegacyRedirect to="/philosophy" />} />
+      <Route path="/help/cove/apple-watch" element={<LegacyRedirect to="/help/cove/ipad" />} />
       <Route path="/help" element={<HelpHome />} />
       <Route path="/help/:appId" element={<HelpArticle />} />
       <Route path="/help/:appId/:articleId" element={<HelpArticle />} />
       <Route path="/journal" element={<BlogList />} />
       <Route path="/journal/:id" element={<BlogPost />} />
-      <Route path="/blog" element={<Navigate to="/journal" replace />} />
-      <Route path="/blog/notion-vs-mindpalace" element={<Navigate to="/journal/private-ai-journal-guide" replace />} />
+      <Route path="/blog" element={<LegacyRedirect to="/journal" />} />
+      <Route path="/blog/notion-vs-mindpalace" element={<LegacyRedirect to="/journal/private-ai-journal-guide" />} />
       <Route path="/blog/:id" element={<BlogSlugRedirect />} />
       <Route path="/terms" element={<TermsOfService />} />
       <Route path="/privacy" element={<PrivacyPolicy />} />

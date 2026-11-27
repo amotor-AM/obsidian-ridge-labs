@@ -1,5 +1,5 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+import Link from './SiteLink';
 import { ArrowUpRight } from 'lucide-react';
 import { collection, collectionJobs, isReleased } from '../data/collection';
 import { getProductReleaseLabel } from '../data/products';

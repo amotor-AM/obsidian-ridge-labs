@@ -1,12 +1,26 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { publicUrl, staticAliases } from '../lib/public-urls.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
 const origin = 'https://obsidianridgelabs.com';
 const errors = [];
 const warnings = [];
+for (const [input, expected] of [
+  [`${origin}/journal/example`, `${origin}/journal/example/`],
+  [`${origin}/help/cove/ipad?embed=1#step-2`, `${origin}/help/cove/ipad/?embed=1#step-2`],
+  [`${origin}#website`, `${origin}/#website`],
+  ['/', '/'],
+  ['/download/', '/download/'],
+  ['/images/example', '/images/example'],
+  [`${origin}/assets/app.js?v=2`, `${origin}/assets/app.js?v=2`],
+  [`${origin}/feed.xml`, `${origin}/feed.xml`],
+  ['https://example.com/help/setup?x=1#step', 'https://example.com/help/setup?x=1#step'],
+]) {
+  if (publicUrl(input) !== expected) errors.push(`public URL normalization: ${input} must produce ${expected}`);
+}
 const expectedAppIds = ['echochamber', 'vault', 'molehill', 'cove', 'wove', 'mettle', 'memora', 'trove', 'kith', 'mise', 'mile'];
 const expectedAppNames = ['Echo Chamber', 'Vault', 'Molehill', 'Cove', 'Wove', 'Mettle', 'Memora', 'Trove', 'Kith', 'Mise', 'Mile'];
 const expectedEditorialBlogPostCount = 24;
@@ -131,6 +145,8 @@ for (const file of htmlFiles) {
 
   const canonical = canonicals[0]?.[1];
   if (canonical) {
+    const expectedCanonical = `${origin}${route === '/' ? '/' : `${route}/`}`;
+    if (canonical !== expectedCanonical) errors.push(`${route}: canonical must match the GitHub Pages directory URL ${expectedCanonical}`);
     if (canonicalRoutes.has(canonical)) errors.push(`${route}: canonical duplicates ${canonicalRoutes.get(canonical)}`);
     canonicalRoutes.set(canonical, route);
   }
@@ -147,6 +163,13 @@ for (const file of htmlFiles) {
         continue;
       }
       schemaGraphsByRoute.set(route, graph);
+      const checkSchemaUrls = (value) => {
+        if (typeof value === 'string' && value.startsWith(origin) && publicUrl(value) !== value) {
+          errors.push(`${route}: structured-data URL differs from its public directory URL: ${value}`);
+        } else if (Array.isArray(value)) value.forEach(checkSchemaUrls);
+        else if (value && typeof value === 'object') Object.values(value).forEach(checkSchemaUrls);
+      };
+      checkSchemaUrls(graph);
 
       for (const requiredType of ['Organization', 'WebSite']) {
         if (!graph.some((node) => typesOf(node).includes(requiredType))) errors.push(`${route}: missing ${requiredType} node`);
@@ -180,8 +203,16 @@ for (const file of htmlFiles) {
 }
 
 const sitemap = fs.readFileSync(path.join(dist, 'sitemap.xml'), 'utf8');
-const sitemapRoutes = new Set(allMatches(sitemap, /<loc>([^<]+)<\/loc>/g).map((match) => {
-  const url = new URL(match[1]);
+const sitemapLocations = allMatches(sitemap, /<loc>([^<]+)<\/loc>/g).map((match) => match[1]);
+if (new Set(sitemapLocations).size !== sitemapLocations.length) errors.push('sitemap.xml: duplicate locations');
+for (const location of sitemapLocations) {
+  const url = new URL(location);
+  if (url.origin !== origin || url.search || url.hash || !url.pathname.endsWith('/')) {
+    errors.push(`sitemap.xml: expected an absolute, query-free directory URL: ${location}`);
+  }
+}
+const sitemapRoutes = new Set(sitemapLocations.map((location) => {
+  const url = new URL(location);
   return url.pathname === '/' ? '/' : url.pathname.replace(/\/$/, '');
 }));
 
@@ -212,7 +243,7 @@ for (const appId of expectedAppIds) {
   // Related reading is chosen for the product story, not to meet a link count.
   // Every article that is offered must exist and belong to this app's cluster.
   const productArticleLinks = new Set(
-    allMatches(appHtml, /href="(\/journal\/[^"#?]+)(?:[?#][^"]*)?"/g).map((match) => match[1]),
+    allMatches(appHtml, /href="(\/journal\/[^"#?]+)(?:[?#][^"]*)?"/g).map((match) => match[1].replace(/\/+$/, '')),
   );
   for (const articleRoute of productArticleLinks) {
     if (!indexableRoutes.has(articleRoute) || !sitemapRoutes.has(articleRoute)) {
@@ -221,7 +252,7 @@ for (const appId of expectedAppIds) {
     }
     const articleGraph = schemaGraphsByRoute.get(articleRoute) || [];
     const article = articleGraph.find((node) => typesOf(node).includes('BlogPosting') || typesOf(node).includes('Article'));
-    if (article?.about?.['@id'] !== `${origin}${appRoute}#software`) {
+    if (article?.about?.['@id'] !== `${origin}${appRoute}/#software`) {
       errors.push(`${appRoute}: related journal article is not associated with this product: ${articleRoute}`);
     }
   }
@@ -252,7 +283,7 @@ if (blogArticleRoutes.length !== expectedBlogPostCount) {
 
 const journalHtml = fs.readFileSync(path.join(dist, 'journal', 'index.html'), 'utf8');
 const journalIndexLinks = new Set(
-  allMatches(journalHtml, /href="(\/journal\/[^"#?]+)(?:[?#][^"]*)?"/g).map((match) => match[1]),
+  allMatches(journalHtml, /href="(\/journal\/[^"#?]+)(?:[?#][^"]*)?"/g).map((match) => match[1].replace(/\/+$/, '')),
 );
 // shortcut: Mile has no journal posts yet; drop this filter once it has a comparison and a listicle.
 const clusterGenres = new Map(expectedAppIds.filter((appId) => appId !== 'mile').map((appId) => [appId, new Set()]));
@@ -296,7 +327,7 @@ for (const blogRoute of blogArticleRoutes) {
   }
 
   const aboutId = article.about?.['@id'];
-  const appId = typeof aboutId === 'string' ? aboutId.match(/\/apps\/([^/#]+)#software$/)?.[1] : null;
+  const appId = typeof aboutId === 'string' ? aboutId.match(/\/apps\/([^/#]+)\/#software$/)?.[1] : null;
   if (appId && clusterGenres.has(appId)) {
     clusterGenres.get(appId).add(article.genre);
     if (!journalIndexLinks.has(blogRoute)) {
@@ -323,29 +354,51 @@ if (!fs.existsSync(rssPath) || !fs.existsSync(jsonFeedPath)) {
   if (!Array.isArray(feed.items) || feed.items.length !== expectedBlogPostCount) {
     errors.push(`feed.json: expected ${expectedBlogPostCount} items, found ${feed.items?.length || 0}`);
   }
+  if (feed.home_page_url !== `${origin}/journal/`) errors.push('feed.json: journal home URL must use its trailing-slash canonical');
+  for (const item of feed.items || []) {
+    if (item.id !== item.url || !sitemapLocations.includes(item.url)) {
+      errors.push(`feed.json: item id and URL must match an indexable canonical URL: ${item.url}`);
+    }
+  }
+  for (const match of allMatches(rss, /<(?:link|guid\b[^>]*)>([^<]+)<\/(?:link|guid)>/g)) {
+    if (!sitemapLocations.includes(match[1])) errors.push(`feed.xml: noncanonical page URL: ${match[1]}`);
+  }
 }
 
-for (const retiredRoute of ['/apps/mind', '/apps/nexus', '/blog/notion-vs-mindpalace']) {
-  if (sitemapRoutes.has(retiredRoute)) errors.push(`${retiredRoute}: retired route appears in sitemap`);
-  const retiredFile = path.join(dist, retiredRoute.replace(/^\//, ''), 'index.html');
-  if (retiredRoute.startsWith('/blog/')) {
-    if (!fs.existsSync(retiredFile) || !isLegacyRedirect(fs.readFileSync(retiredFile, 'utf8'))) {
-      errors.push(`${retiredRoute}: expected a legacy HTML redirect stub to /journal`);
-    }
+const expectedAliases = new Map(staticAliases);
+expectedAliases.set('/blog', '/journal/');
+for (const route of blogArticleRoutes) {
+  const alias = route.replace(/^\/journal/, '/blog');
+  if (!expectedAliases.has(alias)) expectedAliases.set(alias, `${route}/`);
+}
+for (const [alias, target] of expectedAliases) {
+  const file = path.join(dist, alias.replace(/^\//, ''), 'index.html');
+  if (!fs.existsSync(file)) {
+    errors.push(`${alias}: missing static redirect for GitHub Pages`);
     continue;
   }
-  if (fs.existsSync(retiredFile)) errors.push(`${retiredRoute}: retired route was prerendered instead of redirected`);
+  const html = fs.readFileSync(file, 'utf8');
+  if (!isLegacyRedirect(html)) errors.push(`${alias}: static redirect must use immediate refresh and noindex`);
+  if (!html.includes(`content="0;url=${target}"`)) errors.push(`${alias}: expected static redirect to ${target}`);
+  if (!html.includes(`rel="canonical" href="${origin}${target}"`)) errors.push(`${alias}: redirect canonical must match its destination`);
+  if (!html.includes('location.search + location.hash')) errors.push(`${alias}: browser redirect must preserve query parameters and fragments`);
+  if (!indexableRoutes.has(target.replace(/\/$/, '') || '/')) errors.push(`${alias}: redirect destination is not an indexable generated route: ${target}`);
 }
 
 for (const file of redirectHtmlFiles) {
   const route = getRoute(file);
   const html = fs.readFileSync(file, 'utf8');
   if (sitemapRoutes.has(route)) errors.push(`${route}: legacy redirect appears in sitemap`);
-  if (!route.startsWith('/blog')) errors.push(`${route}: unexpected legacy redirect outside /blog`);
+  if (!expectedAliases.has(route)) errors.push(`${route}: unexpected legacy redirect`);
   const target = html.match(/content=["']0;url=([^"']+)["']/i)?.[1];
-  if (!target || !target.startsWith('/journal')) {
-    errors.push(`${route}: legacy redirect must point at /journal`);
-  }
+  if (target !== expectedAliases.get(route)) errors.push(`${route}: legacy redirect has an incorrect destination`);
+}
+
+const pagesErrorPath = path.join(dist, '404.html');
+const brandedErrorPath = path.join(dist, '404', 'index.html');
+if (!fs.existsSync(pagesErrorPath)) errors.push('404.html: GitHub Pages custom error document is missing');
+else if (fs.readFileSync(pagesErrorPath, 'utf8') !== fs.readFileSync(brandedErrorPath, 'utf8')) {
+  errors.push('404.html: must match the branded noindex /404/ document');
 }
 
 const echoHtml = fs.readFileSync(path.join(dist, 'apps', 'echochamber', 'index.html'), 'utf8');
@@ -383,6 +436,11 @@ if (philosophyHtml.includes('ResizeObserver')) errors.push('/philosophy: horizon
 
 const llmsFull = fs.readFileSync(path.join(dist, 'llms-full.txt'), 'utf8');
 const llmsIndex = fs.readFileSync(path.join(dist, 'llms.txt'), 'utf8');
+for (const [name, content] of [['llms-full.txt', llmsFull], ['llms.txt', llmsIndex]]) {
+  for (const match of allMatches(content, /https:\/\/obsidianridgelabs\.com[^\s)\]<>"`]*/g)) {
+    if (publicUrl(match[0]) !== match[0]) errors.push(`${name}: noncanonical document URL: ${match[0]}`);
+  }
+}
 for (const expected of [
   'Echo Chamber',
   'Obsidian Ridge Labs',
@@ -422,6 +480,28 @@ for (const forbidden of [
 for (const retired of ['Mind Palace', 'Decision Nexus', '/apps/mind', '/apps/nexus', 'notion-vs-mindpalace']) {
   if (llmsFull.includes(retired) || llmsIndex.includes(retired) || sitemap.includes(retired)) {
     errors.push(`public discovery files contain retired product reference: ${retired}`);
+  }
+}
+
+// Follow the rendered link graph, not just component/source declarations.
+for (const file of htmlFiles) {
+  const route = getRoute(file);
+  const html = fs.readFileSync(file, 'utf8');
+  const pageUrl = publicUrl(`${origin}${route}`);
+  for (const match of allMatches(html, /<a\b[^>]*\bhref="([^"]*)"/gi)) {
+    const href = textValue(match[1]);
+    if (!href || href.startsWith('#') || /^(mailto:|tel:|javascript:)/i.test(href)) continue;
+    let target;
+    try { target = new URL(href, pageUrl); } catch { errors.push(`${route}: invalid link ${href}`); continue; }
+    if (target.origin !== origin) continue;
+    const normalized = publicUrl(target.toString());
+    if (normalized !== target.toString()) errors.push(`${route}: internal link must use its canonical directory URL: ${href}`);
+    if (staticAliases.has(target.pathname.replace(/\/+$/, ''))) errors.push(`${route}: internal link targets a retired alias: ${href}`);
+    target.search = '';
+    target.hash = '';
+    if (canonicalRoutes.has(target.toString())) continue;
+    const local = path.resolve(dist, `.${decodeURIComponent(target.pathname)}`);
+    if (!local.startsWith(`${dist}${path.sep}`) || !fs.existsSync(local)) errors.push(`${route}: missing internal link destination: ${href}`);
   }
 }
 

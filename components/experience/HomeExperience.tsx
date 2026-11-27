@@ -1,5 +1,5 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+import Link from '../SiteLink';
 import { ArrowDown, ArrowUpRight, ArrowRight } from 'lucide-react';
 import ObsidianSculpture from './ObsidianSculpture';
 import Trilogy from './Trilogy';

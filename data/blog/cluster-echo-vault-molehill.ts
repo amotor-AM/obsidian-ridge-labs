@@ -902,18 +902,19 @@ export const echoVaultMolehillPosts: BlogPost[] = [
     title: "Your Meetings Shouldn't Live on Someone Else's Servers",
     seoTitle: "Your Meetings Shouldn't Live on Someone Else's Servers",
     date: '2026.10.03',
+    modified: '2026.11.27',
     readTime: "5 MIN READ",
     category: 'TRANSCRIPTION PRIVACY',
     tags: ['#ECHO-CHAMBER', '#TRANSCRIPTION', '#PRIVACY', '#AI-NOTETAKERS'],
-    excerpt: "Four recent stories say the same thing about AI notetakers: the cloud part is the liability. Echo Chamber's answer: your meetings never leave your device.",
-    seoDescription: "Four recent stories say the same thing about AI notetakers: the cloud part is the liability. Echo Chamber's answer: your meetings never leave your device.",
+    excerpt: "Echo Chamber transcribes recordings and runs transcript AI on your Apple device. Compare cloud meeting tools, optional iCloud sync, and exports.",
+    seoDescription: "Echo Chamber transcribes recordings and runs transcript AI on your Apple device. Compare cloud meeting tools, optional iCloud sync, and exports.",
     contentType: 'guide',
     appId: 'echochamber',
     searchIntent: 'Are AI meeting notetakers a privacy risk, and is there a transcription app that keeps recordings entirely on-device?',
     keyTakeaways: [
       "Four recent stories, one pattern: wherever meeting audio lives in the cloud, it can be breached, subpoenaed, repurposed, or carried out the door.",
       "The Sequoia Benefits suit shows the governance gap: notes in a personal AI account follow the employee, not the company.",
-      "Echo Chamber keeps the whole workflow on your Apple device, so there is no central copy to lose in the first place.",
+      "Echo Chamber runs transcription and transcript AI on your Apple device. Optional sync and exports create copies in destinations you choose.",
     ],
     relatedIds: ['otter-vs-echo', 'best-offline-transcription-apps'],
     blocks: [
@@ -946,7 +947,7 @@ export const echoVaultMolehillPosts: BlogPost[] = [
       },
       {
         type: 'paragraph',
-        content: "In August, a California federal court let wiretapping and biometric-privacy claims against Otter.ai proceed toward discovery. The court held that Otter's meeting bot is a third-party eavesdropper under California law, not an invited participant, because it independently collects, retains, and uses recordings for its own commercial purposes, including training its AI models. Statutory damages in play run up to $10,000 per violation under federal wiretapping law, with no proof of actual harm required.",
+        content: "An August 13, 2026 federal court order allowed several wiretapping and biometric-privacy claims against Otter.ai to proceed while dismissing others. At that pleading stage, the court found that plaintiffs plausibly alleged third-party eavesdropping under California law because Otter allegedly retained and used communications for its own commercial purposes. The order addressed whether allegations could proceed; it was not a trial finding of liability.",
       },
       {
         type: 'h2',
@@ -966,15 +967,15 @@ export const echoVaultMolehillPosts: BlogPost[] = [
       },
       {
         type: 'h2',
-        content: "Consent dialogs are promises. Architecture is the guarantee.",
+        content: "Check where the recording goes",
       },
       {
         type: 'paragraph',
-        content: "Across all four stories, the failure was never that users failed to read a privacy policy. It was that the audio existed somewhere it could be breached, subpoenaed, repurposed for training, overheard by contractors, or carried out the door in a personal account. You cannot breach, subpoena, or walk out with a recording that was never uploaded.",
+        content: "A recording stored with a service creates a copy in that service's custody. Keeping transcription on-device avoids sending audio to a remote transcription provider, but it does not make recordings immune to device access, sharing, or legal obligations. Review who can access your devices, optional sync, and exported files as well as the app's processing path.",
       },
       {
         type: 'h2',
-        content: "Built so there is nothing to hand over",
+        content: "Local transcription with explicit connections",
       },
       {
         type: 'paragraph',
@@ -982,7 +983,7 @@ export const echoVaultMolehillPosts: BlogPost[] = [
       },
       {
         type: 'paragraph',
-        content: "The only things that ever leave the device are a model download, an App Store purchase check, an encrypted copy to your own iCloud if you turn sync on, or a support request you choose to send. With sync off, your recordings stay on the device that made them.",
+        content: "Transcription and transcript AI do not need a remote AI service. Model downloads, App Store purchase checks, optional iCloud sync, and support can use a connection. Syncing or sharing an export creates a copy at the destination you choose.",
       },
       {
         type: 'callout',
@@ -993,7 +994,7 @@ export const echoVaultMolehillPosts: BlogPost[] = [
       {
         type: 'faq',
         content: [
-          { question: 'Does Echo Chamber upload my recordings anywhere?', answer: 'No. Recording, transcription, notes, summaries, search, and export run on your device. The only exceptions are the ones you control: a speech-model download, an App Store purchase check, encrypted iCloud sync if you turn it on, or a support request you choose to send.' },
+          { question: 'Does Echo Chamber upload my recordings anywhere?', answer: 'Transcription and transcript AI run on your device without uploading the recording to an Obsidian Ridge Labs AI service. Optional iCloud sync and exports can create copies in destinations you choose. Model downloads, purchase checks, and support requests can use a connection.' },
           { question: 'What if my company needs to keep meeting records?', answer: 'Exports are yours to keep: TXT, Markdown, PDF, and DOCX. The difference is custody. With Echo Chamber, the recording lives with you until you decide to share it, instead of living in a vendor cloud from the moment it is made.' },
           { question: 'Can I use it for calls I am not hosting?', answer: 'The Mac app can detect calls in Zoom, Teams, Google Meet, Slack, Discord, FaceTime, and Webex, capturing microphone and system audio with your permission. You are responsible for following the consent laws where you record, and for telling participants when you do.' },
           { question: 'Is on-device transcription accurate enough?', answer: 'Accuracy depends on the audio: clear speech does well, while crosstalk, unfamiliar names, and room echo hurt every engine. Check names and numbers against the recording when precision matters.' },
@@ -1003,6 +1004,7 @@ export const echoVaultMolehillPosts: BlogPost[] = [
         type: 'sources',
         content: [
           'Sequoia Benefits suit over Granola meeting notes|https://www.insurancebusinessmag.com/us/news/risk-compliance-legal/sequoia-sues-after-departing-broker-allegedly-used-ai-app-to-grab-client-data-592167.aspx',
+          'Otter.ai privacy litigation: August 13, 2026 court order|https://www.govinfo.gov/content/pkg/USCOURTS-cand-5_25-cv-06911/pdf/USCOURTS-cand-5_25-cv-06911-1.pdf',
           'Granola lawsuit raises AI note-taking privacy concerns|https://www.computerworld.com/article/4206255/granola-lawsuit-raises-concerns-over-ai-note-taking-app-privacy.html',
           'AI notetaker backend exposed meeting records|https://Www.Darkreading.com/application-security/ai-notetaker-spy-government-corporate-video-calls',
           'Meta tested human callers behind Muse AI agent|https://www.vktr.com/ai-platforms/meta-tested-human-callers-behind-its-muse-ai-agent-without-disclosure/',
@@ -1010,7 +1012,7 @@ export const echoVaultMolehillPosts: BlogPost[] = [
       },
       {
         type: 'cta',
-        content: "If a meeting is worth recording, it is worth keeping off someone else's servers. Echo Chamber is free to start, with 60 minutes of recording per month.",
+        content: "If a meeting is worth recording, it is worth keeping off someone else's servers. Echo Chamber is free to download, with optional Pro. Check the App Store and the offer in Echo Chamber for current features, allowances, and your local price.",
         ctaAppId: 'echochamber',
       },
     ],

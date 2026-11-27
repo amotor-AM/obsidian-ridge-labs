@@ -1,5 +1,5 @@
 import React, { useEffect, useRef } from 'react';
-import { Link } from 'react-router-dom';
+import Link from '../SiteLink';
 import { ArrowUpRight } from 'lucide-react';
 import { loadMotion } from '../experience/motion';
 import './product-stage-motion.css';

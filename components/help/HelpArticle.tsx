@@ -1,11 +1,13 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { useParams, Navigate, Link } from 'react-router-dom';
+import { useParams } from 'react-router-dom';
+import Link from '../SiteLink';
 import { getKb, getArticle } from '../../data/kb';
 import { getProduct } from '../../data/products';
 import { KnowledgeBase, KBArticle } from '../../types';
 import { Icon } from '../../lib/icons';
 import HelpSidebar from './HelpSidebar';
 import KbBlocks from './KbBlocks';
+import NotFound from '../NotFound';
 import SEO, { buildBreadcrumbs, buildFAQSchema, buildCollectionPage, buildTechArticle, buildHowTo } from '../SEO';
 import '../../styles/help-refinement.css';
 
@@ -137,11 +139,11 @@ const HelpArticle: React.FC = () => {
   }, [mobileOpen]);
 
   const kb = appId ? getKb(appId) : undefined;
-  if (!kb) return <Navigate to="/help" replace />;
+  if (!kb) return <NotFound />;
   const product = getProduct(kb.appId);
   const isPreviewDocs = Boolean(product && ['pre-release', 'concept'].includes(product.releaseStatus));
   const article = articleId ? getArticle(appId!, articleId) : undefined;
-  if (articleId && !article) return <Navigate to={`/help/${appId}`} replace />;
+  if (articleId && !article) return <NotFound />;
 
   const crumbs = [
     { name: 'Home', url: '/' },

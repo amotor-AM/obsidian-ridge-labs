@@ -22,6 +22,19 @@ Never copy the key into this repository. `.env*` is ignored, but a stray `key.js
 | `npm run gsc:report` | read-only | Clicks, impressions, the pages Google shows, and queries at position 8 to 30 |
 | `scripts/seo-nightly.js` | read and write | Submits the sitemap nightly in CI, if the account has Full permission |
 
+The report retains full URLs because a domain property includes separately hosted
+subdomains such as `blog.obsidianridgelabs.com`. Never infer a main-site missing page
+from a subdomain's query row. It uses final Web data and Pacific calendar dates,
+paginates returned rows, and highlights query/page candidates for investigation.
+Query-level data is privacy-filtered and API-limited; its sum can differ from totals.
+Average position is not a fixed ranking or a promise of future improvement.
+
+To use a supplied credential file without moving it into the repository:
+
+```bash
+GSC_KEY_FILE=/secure/path/service-account.json npm run gsc:report -- --days=90
+```
+
 ## Permission
 
 The account was added as **Restricted**, which can read every report but cannot submit a sitemap. The

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { ArrowRight, ArrowUpRight, Mic } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import Link from './SiteLink';
 import { products } from '../data/products';
 import { echoFaqs } from '../data/faqs';
 import SEO, { buildBreadcrumbs, buildFAQSchema, buildSoftwareApp } from './SEO';

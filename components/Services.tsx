@@ -1,6 +1,6 @@
 import React from 'react';
 import { ArrowRight, ArrowUpRight, Plane } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import Link from './SiteLink';
 import { homeFaqs } from '../data/faqs';
 import SiteFaq from './SiteFaq';
 

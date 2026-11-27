@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
+import Link from '../SiteLink';
 import { KnowledgeBase, KBArticle } from '../../types';
 import { Icon } from '../../lib/icons';
 

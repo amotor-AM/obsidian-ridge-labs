@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { ArrowRight, ArrowUpRight, ChevronDown, Menu, X } from 'lucide-react';
-import { Link, useLocation } from 'react-router-dom';
+import { useLocation } from 'react-router-dom';
+import Link from './SiteLink';
 import { getProductReleaseLabel, products } from '../data/products';
 import { collection as orderedProducts, isReleased } from '../data/collection';
 import Brand from './Brand';
@@ -29,6 +30,7 @@ const Navigation: React.FC = () => {
   const appsOpenedByHoverRef = useRef(false);
   const appsPointerTypeRef = useRef<string | null>(null);
   const location = useLocation();
+  const currentPath = location.pathname.replace(/\/+$/, '') || '/';
 
   const cancelAppsClose = () => {
     if (appsCloseTimerRef.current === null) return;
@@ -191,7 +193,7 @@ const Navigation: React.FC = () => {
                 if (!event.currentTarget.contains(event.relatedTarget as Node | null)) closeApps();
               }}
             >
-              <Link to="/download" aria-current={location.pathname === '/download' ? 'page' : undefined}>
+              <Link to="/download" aria-current={currentPath === '/download' ? 'page' : undefined}>
                 The collection
               </Link>
               <button
@@ -246,7 +248,7 @@ const Navigation: React.FC = () => {
                       <Link
                         to={`/apps/${product.id}`}
                         onClick={() => closeApps()}
-                        aria-current={location.pathname === `/apps/${product.id}` ? 'page' : undefined}
+                        aria-current={currentPath === `/apps/${product.id}` ? 'page' : undefined}
                       >
                         <span className="app-menu__icon" aria-hidden="true"><product.icon size={17} strokeWidth={1.6} /></span>
                         <div><strong>{productName(product.name)}</strong><small>{product.category}</small></div>
@@ -257,7 +259,7 @@ const Navigation: React.FC = () => {
                 </div>
               )}
             </div>
-            <Link to="/philosophy" aria-current={location.pathname === '/philosophy' ? 'page' : undefined}>The standard</Link>
+            <Link to="/philosophy" aria-current={currentPath === '/philosophy' ? 'page' : undefined}>The standard</Link>
             <Link to="/journal" aria-current={location.pathname.startsWith('/journal') ? 'page' : undefined}>Journal</Link>
           </div>
 

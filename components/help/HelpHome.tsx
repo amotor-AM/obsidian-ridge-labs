@@ -1,5 +1,5 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+import Link from '../SiteLink';
 import { knowledgeBases } from '../../data/kb';
 import { getProduct } from '../../data/products';
 import { collectionAvailability, upcomingApps } from '../../data/collection';

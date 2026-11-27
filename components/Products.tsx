@@ -1,6 +1,6 @@
 import React from 'react';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import Link from './SiteLink';
 import { products } from '../data/products';
 import { upcomingApps } from '../data/collection';
 

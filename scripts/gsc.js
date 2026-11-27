@@ -65,7 +65,9 @@ export async function getGscAccessToken({ clientEmail, privateKey }, scope = REA
  */
 export async function resolveGscProperty(token, domain = SITE_DOMAIN) {
   const response = await fetch('https://www.googleapis.com/webmasters/v3/sites', { headers: { Authorization: `Bearer ${token}` } });
-  const { siteEntry = [] } = await response.json();
+  const body = await response.json();
+  if (!response.ok) throw new Error(`Search Console property lookup failed (${response.status}): ${body.error?.message || 'request failed'}`);
+  const { siteEntry = [] } = body;
   const wanted = [`sc-domain:${domain}`, `https://${domain}/`, `https://www.${domain}/`];
   const entry = wanted.map((url) => siteEntry.find((e) => e.siteUrl === url)).find(Boolean);
   return entry ? { siteUrl: entry.siteUrl, permission: entry.permissionLevel } : null;

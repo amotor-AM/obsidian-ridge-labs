@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath, pathToFileURL } from 'url';
+import { staticAliases } from '../lib/public-urls.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
@@ -36,20 +37,28 @@ const fetchSite = (pathname, options = {}) => worker.fetch(
 );
 
 const cases = [
-  { path: '/philosophy', options: { headers: { Accept: 'text/html' } }, status: 200 },
-  { path: '/philosophy', options: { method: 'HEAD' }, status: 200 },
+  { path: '/', status: 200 },
+  { path: '/philosophy', status: 301, location: '/philosophy/' },
+  { path: '/philosophy/', options: { headers: { Accept: 'text/html' } }, status: 200 },
+  { path: '/philosophy/', options: { method: 'HEAD' }, status: 200 },
   ...['echochamber', 'vault', 'molehill', 'cove', 'wove', 'mettle', 'memora', 'trove', 'kith', 'mise', 'mile']
-    .map((appId) => ({ path: `/apps/${appId}`, options: { headers: { Accept: 'text/html' } }, status: 200 })),
-  { path: '/apps/echo', status: 301, location: '/apps/echochamber' },
-  { path: '/apps/mind', status: 301, location: '/apps/cove' },
-  { path: '/apps/nexus', status: 301, location: '/download' },
-  { path: '/blog/notion-vs-mindpalace', status: 301, location: '/journal/private-ai-journal-guide' },
-  { path: '/blog', status: 301, location: '/journal' },
-  { path: '/blog/otter-vs-echo', status: 301, location: '/journal/otter-vs-echo' },
-  { path: '/philosophy/', status: 301, location: '/philosophy' },
-  { path: '/404', options: { headers: { Accept: 'text/html' } }, status: 404 },
+    .flatMap((appId) => [
+      { path: `/apps/${appId}`, status: 301, location: `/apps/${appId}/` },
+      { path: `/apps/${appId}/`, options: { headers: { Accept: 'text/html' } }, status: 200 },
+    ]),
+  ...[...staticAliases, ['/blog', '/journal/'], ['/blog/otter-vs-echo', '/journal/otter-vs-echo/']]
+    .flatMap(([alias, target]) => [
+      { path: alias, status: 301, location: target },
+      { path: `${alias}/`, status: 301, location: target },
+    ]),
+  { path: '/blog/notion-vs-mindpalace/?utm_source=legacy', status: 301, location: '/journal/private-ai-journal-guide/?utm_source=legacy' },
+  { path: '/help/cove/ipad?embed=1', status: 301, location: '/help/cove/ipad/?embed=1' },
+  { path: '/404', status: 301, location: '/404/' },
+  { path: '/404/', options: { headers: { Accept: 'text/html' } }, status: 404 },
   { path: '/definitely-not-a-route', options: { headers: { Accept: '*/*' } }, status: 404 },
+  { path: '/definitely-not-a-route/', options: { method: 'HEAD' }, status: 404 },
   { path: '/robots.txt', options: { headers: { Accept: 'text/plain' } }, status: 200 },
+  { path: '/feed.xml', status: 200 },
 ];
 
 const errors = [];
@@ -60,8 +69,13 @@ for (const testCase of cases) {
   }
   if (testCase.location) {
     const location = response.headers.get('Location');
-    if (!location || new URL(location).pathname !== testCase.location) {
+    const target = location ? new URL(location) : null;
+    if (!target || `${target.pathname}${target.search}` !== testCase.location) {
       errors.push(`${testCase.path}: expected redirect to ${testCase.location}, received ${location || 'none'}`);
+    }
+    if (target && !testCase.path.startsWith('/404')) {
+      const destination = await fetchSite(`${target.pathname}${target.search}`);
+      if (destination.status !== 200) errors.push(`${testCase.path}: redirect destination returned ${destination.status}, expected 200`);
     }
   }
   for (const header of ['Referrer-Policy', 'X-Content-Type-Options', 'Permissions-Policy']) {

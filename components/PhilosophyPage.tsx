@@ -1,6 +1,6 @@
 import React from 'react';
 import { ArrowDownRight, ArrowRight, ArrowUpRight, Plane } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import Link from './SiteLink';
 import SEO, { buildBreadcrumbs, buildFAQSchema, SITE_URL } from './SEO';
 import AxiomScroller, { STANDARD_REFUSALS } from './AxiomScroller';
 import MotionReveal from './home/MotionReveal';

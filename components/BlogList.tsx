@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
+import Link from './SiteLink';
 import { ArrowRight, BookOpen, Clock, Layers3 } from 'lucide-react';
 import { blogPosts } from '../data/blog';
 import { products } from '../data/products';

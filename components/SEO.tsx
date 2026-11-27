@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import type { BlogBlock, BlogPost } from '../types';
+import { publicSchemaUrls, publicUrl } from '../lib/public-urls.js';
 
 const SITE_NAME = 'Obsidian Ridge Labs';
 const SITE_URL = 'https://obsidianridgelabs.com';
@@ -155,7 +156,7 @@ const buildSchemaGraph = ({
       return node;
     });
 
-  return {
+  return publicSchemaUrls({
     '@context': 'https://schema.org',
     '@graph': [
       buildOrganizationNode(),
@@ -164,7 +165,7 @@ const buildSchemaGraph = ({
       ...(breadcrumb ? [breadcrumb] : []),
       ...extras,
     ],
-  };
+  });
 };
 
 interface SEOProps {
@@ -215,7 +216,7 @@ const SEO: React.FC<SEOProps> = ({
 }) => {
   const { pathname } = useLocation();
   const fullTitle = getDocumentTitle(title);
-  const canonicalUrl = canonical || `${SITE_URL}${pathname}`;
+  const canonicalUrl = publicUrl(canonical || `${SITE_URL}${pathname}`);
   const structuredData = buildSchemaGraph({ title, description, canonicalUrl, ogImage, keywords, article, jsonLd });
   const structuredDataJson = JSON.stringify(structuredData).replace(/</g, '\\u003c');
 

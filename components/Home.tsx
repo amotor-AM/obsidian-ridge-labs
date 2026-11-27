@@ -29,7 +29,7 @@ const Home: React.FC = () => {
     <>
       <SEO
         title="Private AI Apps for Apple"
-        description={collectionDescription}
+        description="Obsidian Ridge Labs is an independent Las Vegas studio building private AI apps for Apple devices. Explore on-device transcription, study tools and the collection."
         canonical={`${SITE_URL}/`}
         ogImage={`${SITE_URL}/og-v2.png`}
         ogImageAlt="Obsidian Ridge Labs: AI that knows you. Not one that watches you."

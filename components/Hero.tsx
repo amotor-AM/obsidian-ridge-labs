@@ -1,6 +1,6 @@
 import React from 'react';
 import { ArrowDownRight, ArrowUpRight } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import Link from './SiteLink';
 import { upcomingApps } from '../data/collection';
 
 const Hero: React.FC = () => (

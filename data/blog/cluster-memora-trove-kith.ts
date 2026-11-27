@@ -6,7 +6,7 @@ export const memoraTroveKithPosts: BlogPost[] = [
     title: "Memora vs Anki, Quizlet, RemNote, and Knowt",
     seoTitle: "Memora vs Anki, Quizlet, RemNote, and Knowt",
     date: '2026.07.11',
-    modified: "2026.10.03",
+    modified: "2026.11.27",
     readTime: "7 MIN READ",
     category: 'FLASHCARD APP COMPARISON',
     tags: ['#AI-FLASHCARDS', '#FSRS', '#PRIVATE-STUDY', '#PDF-TO-FLASHCARDS'],
@@ -64,7 +64,7 @@ export const memoraTroveKithPosts: BlogPost[] = [
       },
       {
         type: 'paragraph',
-        content: 'Memora’s input boundary is intentionally narrower than the broad upload claims on several established services. It can extract embedded text from a PDF, but it does not currently OCR every page of a scanned PDF. It can run Vision OCR over one photo selected from the library, but it does not currently promise an in-app document camera or batch capture. Those limitations belong in the comparison because a student with a scanned textbook needs a different workflow from someone with lecture notes exported as a text-layer PDF.',
+        content: 'Memora’s input boundary is intentionally narrower than the broad upload claims on several established services. It can extract embedded text from a PDF and use local text recognition for a photo or camera-scanned page. That camera workflow does not mean it can OCR every page of an imported scanned PDF. Those limitations belong in the comparison because a student with a scanned textbook needs a different workflow from someone with lecture notes exported as a text-layer PDF.',
       },
       {
         type: 'h2',
@@ -111,7 +111,7 @@ export const memoraTroveKithPosts: BlogPost[] = [
             "question": "Can Memora replace AnkiMobile?",
             "answer": "Memora offers a focused iPhone workflow from your source material to selected cards and FSRS review. Anki offers a larger desktop-linked ecosystem and deeper customization. Memora is available on the App Store, and its Anki import is limited to compatible legacy text cards without media."
           },
-          { question: 'Can Memora turn a scanned PDF into flashcards?', answer: 'Not as an entire scanned document in the current implementation. The PDF importer needs embedded text. A learner can select one image for local Vision OCR, but batch scanned-PDF OCR and an in-app document camera are not current claims.' },
+          { question: 'Can Memora turn a scanned PDF into flashcards?', answer: 'Not as an entire scanned document in the current implementation. The PDF importer needs selectable text. A photo or camera-scanned page can use local text recognition, but whole scanned-PDF OCR is not supported by that workflow.' },
           { question: 'Does RemNote have an offline or local option?', answer: 'Yes. RemNote documents local knowledge bases that stay off RemNote’s servers. The tradeoff is that the user becomes responsible for backups and loses server-backed multi-device access for that knowledge base. AI features have their own third-party processing disclosures.' },
           { question: 'Does using FSRS guarantee that I will remember more?', answer: 'No. FSRS estimates when a card should return based on review history and chosen recall grades. Learning also depends on card quality, honest ratings, prior knowledge, feedback, consistency, and the material itself.' },
         ],
@@ -146,15 +146,15 @@ export const memoraTroveKithPosts: BlogPost[] = [
   },
   {
     id: 'best-ai-flashcard-apps-pdf-notes-privacy',
-    title: "Five Flashcard Apps for Turning Notes into a Study Routine",
-    seoTitle: "Five Flashcard Apps for Turning Notes into a Study Routine",
+    title: "AI Flashcard Apps for PDFs and Notes: 5 Compared",
+    seoTitle: "AI Flashcard Apps for PDFs and Notes: 5 Compared",
     date: '2026.07.11',
-    modified: "2026.10.03",
+    modified: "2026.11.27",
     readTime: "7 MIN READ",
     category: 'AI FLASHCARD LIST',
     tags: ['#AI-STUDY-APPS', '#FLASHCARD-GENERATOR', '#FSRS', '#OFFLINE-STUDY'],
-    excerpt: "Compare Memora, Anki, Quizlet, RemNote, and Knowt by the material you start with, the cards you can edit, and the way you want to review.",
-    seoDescription: "Compare Memora, Anki, Quizlet, RemNote, and Knowt by the material you start with, the cards you can edit, and the way you want to review.",
+    excerpt: "Compare AI flashcard tools for PDFs and notes with Anki’s scheduling workflow. Check Memora, Quizlet, RemNote, and Knowt for inputs, editing, and privacy.",
+    seoDescription: "Compare AI flashcard tools for PDFs and notes with Anki’s scheduling workflow. Check Memora, Quizlet, RemNote, and Knowt for inputs, editing, and privacy.",
     contentType: 'listicle',
     appId: 'memora',
     searchIntent: 'What is the best AI flashcard app for turning PDFs, notes, or photos into editable cards?',
@@ -180,7 +180,7 @@ export const memoraTroveKithPosts: BlogPost[] = [
       {
         "type": "callout",
         "title": "About this selection",
-        "content": "This guide compares source support, card review, scheduling, and sharing. Memora is our app and is available on the App Store. Its release status was updated in October 2026. The linked competitor documentation and US prices were checked in July 2026.",
+        "content": "This guide compares source support, card review, scheduling, and sharing. AnkiMobile is included as a scheduling and manual/import alternative, not an AI PDF generator. Memora is our app and is available on the App Store. Its release status was updated in October 2026. The linked competitor documentation and US prices were checked in July 2026.",
         "variant": "note"
       },
       {
@@ -193,7 +193,7 @@ export const memoraTroveKithPosts: BlogPost[] = [
           "Availability"
         ],
         rows: [
-          { label: 'Memora', cells: ['Local generation from bounded sources, draft selection before adding, FSRS, local history, and no current account or AI server.', 'Text-layer PDFs only, one selected photo at a time, Apple-Intelligence limits, no current iCloud sync, and a new release.', 'Available for iPhone on iOS 26 with an A17 Pro chip or later. Free to download, with optional Plus.'] },
+          { label: 'Memora', cells: ['Local generation from bounded sources, draft selection before adding, FSRS, local history, and no current account or AI server.', 'PDFs need selectable text; photos and camera-scanned pages use local text recognition. Apple-Intelligence limits, no current iCloud sync, and a new release.', 'Available for iPhone on iOS 26 with an A17 Pro chip or later. Free to download, with optional Plus.'] },
           { label: 'AnkiMobile', cells: ['FSRS and SM-2, large decks, rich media, search, optional sync, and a mature desktop companion.', 'Steeper setup; the official iOS listing says some authoring and image-occlusion creation still require desktop.', 'Available on the US App Store for $24.99 once as checked July 11, 2026.'] },
           { label: 'Quizlet', cells: ['AI generation from notes, PDFs, slides, Drive, and mobile photos plus shared sets, Learn, tests, and games.', 'Its account-based community and service model is different from a local-only private archive.', 'Available with free access and paid annual tiers advertised from $35.99/year.'] },
           { label: 'RemNote', cells: ['PDF annotation, linked notes, AI cards and quizzes, and optional FSRS in one knowledge system.', 'More workspace complexity; AI and synced-data paths require reading its detailed privacy documentation.', 'Available; current annual plans advertise Free, $96 Pro, and $216 Pro with AI.'] },
