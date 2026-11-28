@@ -62,6 +62,16 @@ const Footer: React.FC = () => (
         </nav>
       </div>
 
+      <div className="site-footer__press">
+        <p>As featured in</p>
+        <p>
+          Grayline Post, Nov 21, 2026: "Incident Response Plan for Cyber Attack: 25 Experts Share Steps", Alex Motor quoted on incident response planning for small businesses.{' '}
+          <a href="https://graylinepost.com/article/incident-response-plan-for-cyber-attack/" target="_blank" rel="noreferrer">
+            https://graylinepost.com/article/incident-response-plan-for-cyber-attack/ <ArrowUpRight size={13} aria-hidden="true" />
+          </a>
+        </p>
+      </div>
+
       <div className="site-footer__bottom">
         <span>© {new Date().getFullYear()} Obsidian Ridge Labs</span>
         <span className="site-footer__status"><i aria-hidden="true" />Local by design.</span>
