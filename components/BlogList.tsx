@@ -39,10 +39,10 @@ const PostCard: React.FC<{ post: BlogPost; index?: number }> = ({ post, index })
 const BlogList: React.FC = () => {
   const [filter, setFilter] = useState<Filter>('all');
   const featured = blogPosts.find((post) => post.id === 'apple-ecosystem-privacy') || blogPosts[0];
-  const growthPosts = blogPosts.filter((post) => post.source === 'babylovegrowth');
+  const archivePosts = blogPosts.filter((post) => post.source === 'hosted-archive');
   const pillars = blogPosts.filter((post) => (
     !post.appId
-    && post.source !== 'babylovegrowth'
+    && post.source !== 'hosted-archive'
     && post.id !== featured?.id
   ));
   const filteredPosts = useMemo(() => (
@@ -50,7 +50,7 @@ const BlogList: React.FC = () => {
   ), [filter]);
   const productClusters = products.map((product) => ({
     product,
-    posts: blogPosts.filter((post) => post.appId === product.id),
+    posts: blogPosts.filter((post) => post.appId === product.id && post.source !== 'hosted-archive'),
   })).filter((cluster) => cluster.posts.length);
 
   const breadcrumbs = buildBreadcrumbs([
@@ -208,7 +208,7 @@ const BlogList: React.FC = () => {
                     </div>
                   </section>
                 )}
-                {growthPosts.length > 0 && (
+                {archivePosts.length > 0 && (
                   <section className="journal-cluster">
                     <div className="journal-cluster__head">
                       <div className="journal-cluster__head-bar">
@@ -216,12 +216,12 @@ const BlogList: React.FC = () => {
                       </div>
                       <div className="journal-cluster__icon"><Layers3 size={24} aria-hidden="true" /></div>
                       <div className="journal-cluster__copy">
-                        <h3>More from the journal</h3>
-                        <p>Further reading on private software.</p>
+                        <h3>From the journal archive</h3>
+                        <p>Articles from our former blog, maintained here with their original publication dates.</p>
                       </div>
                     </div>
                     <div className="journal-cluster__posts">
-                      {growthPosts.map((post, index) => <PostCard key={post.id} post={post} index={index} />)}
+                      {archivePosts.map((post, index) => <PostCard key={post.id} post={post} index={index} />)}
                     </div>
                   </section>
                 )}

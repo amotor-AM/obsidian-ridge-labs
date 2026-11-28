@@ -2,6 +2,8 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import { BrowserRouter } from 'react-router-dom';
 import App from './App';
+import { ArchiveArticleProvider } from './components/ArchiveArticleProvider';
+import type { BlogPost } from './types';
 import './index.css';
 import './editorial.css';
 import '@fontsource/manrope/latin-400.css';
@@ -19,13 +21,25 @@ if (!rootElement) {
   throw new Error("Could not find root element to mount to");
 }
 
+let initialArticle: BlogPost | null = null;
+const articlePayload = document.getElementById('archive-article-data')?.textContent;
+if (articlePayload) {
+  try {
+    const parsed = JSON.parse(articlePayload) as BlogPost;
+    const slug = location.pathname.match(/^\/journal\/([^/]+)\/?$/)?.[1];
+    if (parsed.source === 'hosted-archive' && parsed.id === slug && typeof parsed.htmlContent === 'string') initialArticle = parsed;
+  } catch {
+    // A missing or damaged payload uses the same per-article fetch as SPA visits.
+  }
+}
+
 // Hydrate if server-rendered HTML exists, otherwise create new root
 if (rootElement.hasChildNodes()) {
   ReactDOM.hydrateRoot(
     rootElement,
     <React.StrictMode>
       <BrowserRouter>
-        <App />
+        <ArchiveArticleProvider initialArticle={initialArticle}><App /></ArchiveArticleProvider>
       </BrowserRouter>
     </React.StrictMode>
   );
@@ -34,7 +48,7 @@ if (rootElement.hasChildNodes()) {
   root.render(
     <React.StrictMode>
       <BrowserRouter>
-        <App />
+        <ArchiveArticleProvider initialArticle={initialArticle}><App /></ArchiveArticleProvider>
       </BrowserRouter>
     </React.StrictMode>
   );

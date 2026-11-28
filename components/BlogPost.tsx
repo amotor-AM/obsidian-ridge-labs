@@ -14,7 +14,7 @@ import {
   Share2,
   ShieldCheck,
 } from 'lucide-react';
-import { blogPosts, isBabyLoveGrowthPost } from '../data/blog';
+import { blogPosts, isHostedArchivePost } from '../data/blog';
 import { getProductReleaseLabel, products } from '../data/products';
 import type { BlogBlock } from '../types';
 import SEO, {
@@ -22,9 +22,11 @@ import SEO, {
   buildBlogPosting,
   buildBreadcrumbs,
   buildFAQSchema,
+  SITE_URL,
 } from './SEO';
 import SiteFaq from './SiteFaq';
 import NotFound from './NotFound';
+import { useArchiveArticle } from './ArchiveArticleProvider';
 import '../styles/journal-refinement.css';
 
 const contentLabels = { comparison: 'Comparison', listicle: 'App guide', guide: 'Practical guide', analysis: 'Explainer' };
@@ -45,7 +47,9 @@ const blockFaqs = (blocks: BlogBlock[]) => blocks.flatMap((block) => (
 
 const BlogPostPage: React.FC = () => {
   const { id } = useParams();
-  const post = blogPosts.find((candidate) => candidate.id === id);
+  const indexedPost = blogPosts.find((candidate) => candidate.id === id);
+  const archiveContent = useArchiveArticle(id, indexedPost?.source === 'hosted-archive');
+  const post = archiveContent.article || indexedPost;
   const [bookmarked, setBookmarked] = useState(false);
   const [shareStatus, setShareStatus] = useState('');
 
@@ -73,21 +77,36 @@ const BlogPostPage: React.FC = () => {
 
   if (!post) return <NotFound />;
 
-  const isGrowthPost = isBabyLoveGrowthPost(post);
+  const isArchivePost = isHostedArchivePost(post);
+  if (isArchivePost && !archiveContent.article) {
+    return (
+      <div className="journal-article">
+        <SEO title={post.seoTitle || post.title} description={post.seoDescription || post.excerpt} noindex={Boolean(archiveContent.error)} />
+        <header className="journal-hero"><div className="section-frame journal-hero__inner">
+          <Link to="/journal" className="journal-back">Journal index</Link>
+          <h1>{post.title}</h1>
+          <p role={archiveContent.error ? 'alert' : 'status'}>{archiveContent.error || 'Loading article…'}</p>
+          {archiveContent.error && <button type="button" className="button button--primary" onClick={() => window.location.reload()}>Reload article</button>}
+        </div></header>
+      </div>
+    );
+  }
   const product = post.appId ? products.find((item) => item.id === post.appId) : undefined;
   const faqs = blockFaqs(post.blocks);
   const itemList = buildArticleItemList(post);
-  const tableOfContents = post.blocks.flatMap((block, index) => (
+  const heroIsInBody = Boolean(post.heroImageUrl && [...(post.htmlContent || '').matchAll(/<img\b[^>]*\bsrc=["']([^"']+)["']/gi)]
+    .some((match) => match[1].replace(/&amp;/g, '&') === post.heroImageUrl));
+  const tableOfContents = post.tableOfContents?.length ? post.tableOfContents : post.blocks.flatMap((block, index) => (
     block.type === 'h2' ? [{ label: block.content, id: `section-${index}` }] : []
   ));
   const structuredData = [
-    ...(post.jsonLd ? [post.jsonLd] : [buildBlogPosting(post)]),
+    buildBlogPosting(post),
     buildBreadcrumbs([
       { name: 'Home', url: '/' },
       { name: 'Journal', url: '/journal' },
       { name: post.title, url: `/journal/${post.id}` },
     ]),
-    ...(post.faqJsonLd ? [post.faqJsonLd] : faqs.length ? [buildFAQSchema(faqs)] : []),
+    ...(faqs.length ? [buildFAQSchema(faqs)] : []),
     ...(itemList ? [itemList] : []),
   ];
 
@@ -247,7 +266,7 @@ const BlogPostPage: React.FC = () => {
         title={post.seoTitle || post.title}
         description={post.seoDescription || post.excerpt}
         ogType="article"
-        ogImage={post.heroImageUrl || 'https://obsidianridgelabs.com/blog-og.png'}
+        ogImage={post.heroImageUrl ? new URL(post.heroImageUrl, SITE_URL).toString() : `${SITE_URL}/blog-og.png`}
         ogImageAlt="Obsidian Ridge Labs Journal: app comparisons and practical guides"
         keywords={post.tags.map((tag) => tag.replace('#', '').replaceAll('-', ' '))}
         article={{
@@ -263,7 +282,7 @@ const BlogPostPage: React.FC = () => {
         <div className="section-frame journal-hero__inner">
           <Link to="/journal" className="journal-back"><ArrowLeft size={16} aria-hidden="true" /> Journal index</Link>
           <div className="journal-hero__eyebrow">
-            <span>{isGrowthPost ? 'Article' : contentLabels[post.contentType]}</span>
+            <span>{isArchivePost ? 'Journal article' : contentLabels[post.contentType]}</span>
             {product && <Link to={`/apps/${product.id}`}>{product.name}</Link>}
             <span>{post.readTime.replace(' READ', '').toLowerCase()}</span>
           </div>
@@ -272,9 +291,9 @@ const BlogPostPage: React.FC = () => {
           <div className="journal-hero__meta">
             <span><Calendar size={16} aria-hidden="true" /> Published {formatDate(post.date)}</span>
             {post.modified && <span><Clock size={16} aria-hidden="true" /> Updated {formatDate(post.modified)}</span>}
-            <span>{isGrowthPost ? 'Published with BabyLoveGrowth' : 'By Obsidian Ridge Labs Editorial'}</span>
+            <span>{isArchivePost ? 'Locally maintained by Obsidian Ridge Labs' : 'By Obsidian Ridge Labs Editorial'}</span>
           </div>
-          {post.searchIntent && !isGrowthPost && (
+          {post.searchIntent && !isArchivePost && (
             <div className="journal-query">
               <span>Question this guide answers</span>
               <p>{post.searchIntent}</p>
@@ -302,6 +321,11 @@ const BlogPostPage: React.FC = () => {
 
         <div className="journal-main">
           <article className="journal-prose">
+            {post.heroImageUrl && !heroIsInBody && (
+              <figure className="blog-content">
+                <img src={post.heroImageUrl} alt={post.heroImageAlt || post.title} loading="eager" decoding="async" />
+              </figure>
+            )}
             {post.keyTakeaways.length > 0 && (
               <section className="journal-takeaways" aria-labelledby="takeaways-heading">
                 <div>
@@ -314,7 +338,7 @@ const BlogPostPage: React.FC = () => {
               </section>
             )}
 
-            {!isGrowthPost && (post.contentType === 'comparison' || post.contentType === 'listicle') && (
+            {!isArchivePost && (post.contentType === 'comparison' || post.contentType === 'listicle') && (
               <aside className="journal-method">
                 <strong>How this guide was built</strong>
                 <p>Obsidian Ridge Labs makes {product?.name || 'apps discussed in this guide'}. We compare documented features and workflows, with source links below. Our unreleased apps are identified as in development; the article does not report a hands-on test or measured product ranking.</p>
@@ -344,10 +368,10 @@ const BlogPostPage: React.FC = () => {
             <footer className="journal-byline">
               <div className="site-wordmark__mark" aria-hidden="true"><i /><i /><i /></div>
               <div>
-                <strong>{isGrowthPost ? 'BabyLoveGrowth article' : 'Obsidian Ridge Labs Editorial'}</strong>
+                <strong>{isArchivePost ? 'Obsidian Ridge Labs Journal Archive' : 'Obsidian Ridge Labs Editorial'}</strong>
                 <p>
-                  {isGrowthPost
-                    ? 'This article was published through BabyLoveGrowth and synced onto the Obsidian Ridge Labs journal at build time.'
+                  {isArchivePost
+                    ? 'This article was migrated from our former blog and is maintained here. Its original publication date is preserved; product details have been updated where needed.'
                     : 'App comparisons and practical guides from the studio behind Echo Chamber and the Obsidian Ridge Labs collection.'}
                 </p>
               </div>

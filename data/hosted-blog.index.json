@@ -1,0 +1,2735 @@
+[
+  {
+    "id": "spaced-repetition-schedule",
+    "title": "Spaced Repetition Schedule: Intervals That Work",
+    "seoTitle": "Spaced Repetition Schedule: Intervals That Work",
+    "date": "2026.10.26",
+    "modified": "2026.11.27",
+    "readTime": "12 MIN READ",
+    "category": "Practical Guides",
+    "tags": [
+      "#study",
+      "#spaced-repetition-schedule"
+    ],
+    "excerpt": "A good spaced repetition schedule has one job: it brings you back to material after enough time has passed that recalling it takes real effort, but before…",
+    "seoDescription": "A good spaced repetition schedule has one job: it brings you back to material after enough time has passed that recalling it takes real effort, but before…",
+    "contentType": "guide",
+    "searchIntent": "Spaced Repetition Schedule: Intervals That Work",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/spaced-repetition-schedule",
+    "heroImageUrl": "/images/journal-archive/2cf0e885f88b2d14342df9a2.jpg",
+    "heroImageAlt": "Spaced Repetition Schedule: Intervals That Work illustration",
+    "wordCount": 2440,
+    "relatedIds": [
+      "memora-vs-anki-quizlet-remnote-knowt",
+      "best-ai-flashcard-apps-pdf-notes-privacy"
+    ]
+  },
+  {
+    "id": "apple-differential-privacy",
+    "title": "Apple Differential Privacy: How It Works and Its Limits",
+    "seoTitle": "Apple Differential Privacy: How It Works and Its Limits",
+    "date": "2026.10.25",
+    "modified": "2026.11.27",
+    "readTime": "9 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#apple-platforms",
+      "#apple-differential-privacy"
+    ],
+    "excerpt": "Apple uses local differential privacy to learn what many users do, such as which new words are trending, without receiving any individual's raw data. Each…",
+    "seoDescription": "Apple uses local differential privacy to learn what many users do, such as which new words are trending, without receiving any individual's raw data. Each…",
+    "contentType": "guide",
+    "searchIntent": "Apple Differential Privacy: How It Works and Its Limits",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/apple-differential-privacy",
+    "heroImageUrl": "/images/journal-archive/a82745301d832adba82a6b98.jpg",
+    "heroImageAlt": "Apple Differential Privacy: How It Works and Its Limits illustration",
+    "wordCount": 1953,
+    "relatedIds": [
+      "apple-ecosystem-privacy",
+      "stored-locally-vs-processed-on-device",
+      "offline-ai-revolution"
+    ]
+  },
+  {
+    "id": "are-budgeting-apps-safe",
+    "title": "Are Budgeting Apps Safe? What to Check Before Linking a Bank",
+    "seoTitle": "Are Budgeting Apps Safe? What to Check Before Linking a Bank",
+    "date": "2026.10.24",
+    "modified": "2026.11.27",
+    "readTime": "8 MIN READ",
+    "category": "Practical Guides",
+    "tags": [
+      "#finance",
+      "#are-budgeting-apps-safe"
+    ],
+    "excerpt": "Most budgeting apps are reasonably safe against theft of your money, but safety is not one question. It splits into three: whether someone can move your…",
+    "seoDescription": "Most budgeting apps are reasonably safe against theft of your money, but safety is not one question. It splits into three: whether someone can move your…",
+    "contentType": "guide",
+    "searchIntent": "Are Budgeting Apps Safe? What to Check Before Linking a Bank",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/are-budgeting-apps-safe",
+    "heroImageUrl": "/images/journal-archive/2fb7173e55cfb636f4232590.jpg",
+    "heroImageAlt": "Are Budgeting Apps Safe? What to Check Before Linking a Bank illustration",
+    "wordCount": 1717,
+    "relatedIds": [
+      "finance-app-red-flags",
+      "vault-vs-ynab-monarch-copilot-actual"
+    ]
+  },
+  {
+    "id": "active-recall-methods",
+    "title": "Active Recall Methods: 9 Ways to Test Yourself and Learn More",
+    "seoTitle": "Active Recall Methods: 9 Ways to Test Yourself and Learn More",
+    "date": "2026.10.23",
+    "modified": "2026.11.27",
+    "readTime": "9 MIN READ",
+    "category": "Practical Guides",
+    "tags": [
+      "#study",
+      "#active-recall-methods"
+    ],
+    "excerpt": "Active recall means pulling information out of your memory instead of looking at it again. You close the notes, produce the answer, and only then check it.…",
+    "seoDescription": "Active recall means pulling information out of your memory instead of looking at it again. You close the notes, produce the answer, and only then check it.…",
+    "contentType": "guide",
+    "searchIntent": "Active Recall Methods: 9 Ways to Test Yourself and Learn More",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/active-recall-methods",
+    "heroImageUrl": "/images/journal-archive/b92d5ca5310da8097b22f4be.jpg",
+    "heroImageAlt": "Active Recall Methods: 9 Ways to Test Yourself and Learn More illustration",
+    "wordCount": 1975,
+    "relatedIds": [
+      "memora-vs-anki-quizlet-remnote-knowt",
+      "best-ai-flashcard-apps-pdf-notes-privacy"
+    ]
+  },
+  {
+    "id": "feynman-technique-study",
+    "title": "The Feynman Technique for Studying: Steps, Examples and Notes",
+    "seoTitle": "The Feynman Technique for Studying: Steps, Examples and Notes",
+    "date": "2026.10.22",
+    "modified": "2026.11.27",
+    "readTime": "8 MIN READ",
+    "category": "Practical Guides",
+    "tags": [
+      "#study",
+      "#feynman-technique-study"
+    ],
+    "excerpt": "The Ohio State University Dennis Learning Center describes it as a study method where you try to explain concepts simply, and notes that your problem areas…",
+    "seoDescription": "The Ohio State University Dennis Learning Center describes it as a study method where you try to explain concepts simply, and notes that your problem areas…",
+    "contentType": "guide",
+    "searchIntent": "The Feynman Technique for Studying: Steps, Examples and Notes",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/feynman-technique-study",
+    "heroImageUrl": "/images/journal-archive/4aae61e2bd69c73aacd6fcc0.jpg",
+    "heroImageAlt": "The Feynman Technique for Studying: Steps, Examples and Notes illustration",
+    "wordCount": 1543,
+    "relatedIds": [
+      "memora-vs-anki-quizlet-remnote-knowt",
+      "best-ai-flashcard-apps-pdf-notes-privacy"
+    ]
+  },
+  {
+    "id": "highlights-to-flashcards-ios",
+    "title": "Turn Reading Highlights Into Useful Flashcards on iPhone",
+    "seoTitle": "Turn Reading Highlights Into Useful Flashcards on iPhone",
+    "date": "2026.10.21",
+    "modified": "2026.11.27",
+    "readTime": "11 MIN READ",
+    "category": "Practical Guides",
+    "tags": [
+      "#study",
+      "#highlights-to-flashcards-ios"
+    ],
+    "excerpt": "You can turn highlights into flashcards on iOS in three steps: extract the highlighted text from where it lives (Apple Books, Notes, a PDF or a web…",
+    "seoDescription": "You can turn highlights into flashcards on iOS in three steps: extract the highlighted text from where it lives (Apple Books, Notes, a PDF or a web…",
+    "contentType": "guide",
+    "searchIntent": "Turn Reading Highlights Into Useful Flashcards on iPhone",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/highlights-to-flashcards-ios",
+    "heroImageUrl": "/images/journal-archive/6d8c2cbff6636d02bcfc1057.jpg",
+    "heroImageAlt": "Turn Reading Highlights Into Useful Flashcards on iPhone illustration",
+    "wordCount": 2379,
+    "relatedIds": [
+      "memora-vs-anki-quizlet-remnote-knowt",
+      "best-ai-flashcard-apps-pdf-notes-privacy"
+    ]
+  },
+  {
+    "id": "anxiety-journal-prompts",
+    "title": "Anxiety Journal Prompts for a Short, Private Check-In",
+    "seoTitle": "Anxiety Journal Prompts for a Short, Private Check-In",
+    "date": "2026.10.20",
+    "modified": "2026.11.27",
+    "readTime": "3 MIN READ",
+    "category": "Practical Guides",
+    "tags": [
+      "#journal",
+      "#anxiety-journal-prompts"
+    ],
+    "excerpt": "Try optional prompts for describing a concern and choosing a small next step. These writing ideas are not a diagnosis or a treatment program.",
+    "seoDescription": "Try optional prompts for describing a concern and choosing a small next step. These writing ideas are not a diagnosis or a treatment program.",
+    "contentType": "guide",
+    "searchIntent": "Anxiety Journal Prompts for a Short, Private Check-In",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/anxiety-journal-prompts",
+    "heroImageUrl": "/images/journal-archive/8d40d6716b573e1f65a0abb1.jpg",
+    "heroImageAlt": "Anxiety Journal Prompts for a Short, Private Check-In illustration",
+    "wordCount": 535,
+    "relatedIds": [
+      "private-ai-journal-guide",
+      "cove-vs-day-one-rosebud-stoic-mindsera"
+    ]
+  },
+  {
+    "id": "relationship-check-in-questions",
+    "title": "Relationship Check-In Questions for a Weekly Conversation",
+    "seoTitle": "Relationship Check-In Questions for a Weekly Conversation",
+    "date": "2026.10.19",
+    "modified": "2026.11.27",
+    "readTime": "11 MIN READ",
+    "category": "Practical Guides",
+    "tags": [
+      "#relationships",
+      "#relationship-check-in-questions"
+    ],
+    "excerpt": "The best relationship check-in questions are specific, ask about behavior rather than verdicts, and fit a short, predictable routine. Start with…",
+    "seoDescription": "The best relationship check-in questions are specific, ask about behavior rather than verdicts, and fit a short, predictable routine. Start with…",
+    "contentType": "guide",
+    "searchIntent": "Relationship Check-In Questions for a Weekly Conversation",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/relationship-check-in-questions",
+    "heroImageUrl": "/images/journal-archive/b1cd8990dffcd39325d03d9d.jpg",
+    "heroImageAlt": "Relationship Check-In Questions for a Weekly Conversation illustration",
+    "wordCount": 2287,
+    "relatedIds": [
+      "kith-vs-personal-crm-apps",
+      "best-relationship-reminder-apps-friends-family"
+    ]
+  },
+  {
+    "id": "home-insurance-inventory",
+    "title": "Home Insurance Inventory: 8 Fields and Private iPhone Options",
+    "seoTitle": "Home Insurance Inventory: 8 Fields and Private iPhone Options",
+    "date": "2026.10.18",
+    "modified": "2026.11.27",
+    "readTime": "7 MIN READ",
+    "category": "Practical Guides",
+    "tags": [
+      "#inventory",
+      "#home-insurance-inventory"
+    ],
+    "excerpt": "A home insurance inventory is an itemized record of your personal property, and the best next step is to start it today, room by room, then back it up…",
+    "seoDescription": "A home insurance inventory is an itemized record of your personal property, and the best next step is to start it today, room by room, then back it up…",
+    "contentType": "guide",
+    "searchIntent": "Home Insurance Inventory: 8 Fields and Private iPhone Options",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/home-insurance-inventory",
+    "heroImageUrl": "/images/journal-archive/8a463189915d3fd7d9221054.jpg",
+    "heroImageAlt": "Home Insurance Inventory: 8 Fields and Private iPhone Options illustration",
+    "wordCount": 1440,
+    "relatedIds": [
+      "trove-vs-home-inventory-apps",
+      "best-home-inventory-apps-insurance-privacy"
+    ]
+  },
+  {
+    "id": "mood-tracker-privacy-iphone",
+    "title": "Mood Tracker Privacy on iPhone: Permissions, Sync and Exports",
+    "seoTitle": "Mood Tracker Privacy on iPhone: Permissions, Sync and Exports",
+    "date": "2026.10.17",
+    "modified": "2026.11.27",
+    "readTime": "7 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#journal",
+      "#mood-tracker-privacy-iphone"
+    ],
+    "excerpt": "Yes, mood entries can stay private on iPhone when an app stores data on the device, asks for no account, and avoids cloud processing. Run three checks…",
+    "seoDescription": "Yes, mood entries can stay private on iPhone when an app stores data on the device, asks for no account, and avoids cloud processing. Run three checks…",
+    "contentType": "guide",
+    "searchIntent": "Mood Tracker Privacy on iPhone: Permissions, Sync and Exports",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/mood-tracker-privacy-iphone",
+    "heroImageUrl": "/images/journal-archive/0c90c3e013bda7fa8a8d7e02.jpg",
+    "heroImageAlt": "Mood Tracker Privacy on iPhone: Permissions, Sync and Exports illustration",
+    "wordCount": 1449,
+    "relatedIds": [
+      "private-ai-journal-guide",
+      "cove-vs-day-one-rosebud-stoic-mindsera"
+    ]
+  },
+  {
+    "id": "export-data-ios-apps",
+    "title": "Export App Store Connect Data: Keep Raw Reports and Parse Safely",
+    "seoTitle": "Export App Store Connect Data: Keep Raw Reports and Parse Safely",
+    "date": "2026.10.16",
+    "modified": "2026.11.27",
+    "readTime": "17 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#apple-platforms",
+      "#export-data-ios-apps"
+    ],
+    "excerpt": "You can export App Store data two ways: manual downloads from App Store Connect for ad-hoc needs, or programmatic exports through the App Store Connect API…",
+    "seoDescription": "You can export App Store data two ways: manual downloads from App Store Connect for ad-hoc needs, or programmatic exports through the App Store Connect API…",
+    "contentType": "guide",
+    "searchIntent": "Export App Store Connect Data: Keep Raw Reports and Parse Safely",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/export-data-ios-apps",
+    "heroImageUrl": "/images/journal-archive/fd56636959da78fbdfcbdb6e.jpg",
+    "heroImageAlt": "Export App Store Connect Data: Keep Raw Reports and Parse Safely illustration",
+    "wordCount": 3552,
+    "relatedIds": [
+      "apple-ecosystem-privacy",
+      "stored-locally-vs-processed-on-device",
+      "offline-ai-revolution"
+    ]
+  },
+  {
+    "id": "networking-app-privacy",
+    "title": "Networking App Privacy: What to Check Before Sharing Contacts",
+    "seoTitle": "Networking App Privacy: What to Check Before Sharing Contacts",
+    "date": "2026.10.15",
+    "modified": "2026.11.27",
+    "readTime": "16 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#relationships",
+      "#networking-app-privacy"
+    ],
+    "excerpt": "Networking apps commonly collect far more than the messages you send, including device identifiers, location history, and contact lists, often without clear…",
+    "seoDescription": "Networking apps commonly collect far more than the messages you send, including device identifiers, location history, and contact lists, often without clear…",
+    "contentType": "guide",
+    "searchIntent": "Networking App Privacy: What to Check Before Sharing Contacts",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/networking-app-privacy",
+    "heroImageUrl": "/images/journal-archive/89797705d405b4253739834f.jpg",
+    "heroImageAlt": "Networking App Privacy: What to Check Before Sharing Contacts illustration",
+    "wordCount": 3513,
+    "relatedIds": [
+      "kith-vs-personal-crm-apps",
+      "best-relationship-reminder-apps-friends-family"
+    ]
+  },
+  {
+    "id": "delete-app-cloud-data",
+    "title": "Delete App Cloud Data: Sync, Backups and Remaining Copies",
+    "seoTitle": "Delete App Cloud Data: Sync, Backups and Remaining Copies",
+    "date": "2026.10.14",
+    "modified": "2026.11.27",
+    "readTime": "10 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#apple-platforms",
+      "#delete-app-cloud-data"
+    ],
+    "excerpt": "To remove an app's cloud data for good, turn off that app's iCloud sync, delete its stored data through Settings → iCloud → Manage Account Storage (or…",
+    "seoDescription": "To remove an app's cloud data for good, turn off that app's iCloud sync, delete its stored data through Settings → iCloud → Manage Account Storage (or…",
+    "contentType": "guide",
+    "searchIntent": "Delete App Cloud Data: Sync, Backups and Remaining Copies",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/delete-app-cloud-data",
+    "heroImageUrl": "/images/journal-archive/070b43babb47fbbe4abf7c68.jpg",
+    "heroImageAlt": "Delete App Cloud Data: Sync, Backups and Remaining Copies illustration",
+    "wordCount": 1996,
+    "relatedIds": [
+      "apple-ecosystem-privacy",
+      "stored-locally-vs-processed-on-device",
+      "offline-ai-revolution"
+    ]
+  },
+  {
+    "id": "block-notifications-schedule-ios",
+    "title": "Schedule iPhone Notifications: Focus, Summary and App Controls",
+    "seoTitle": "Schedule iPhone Notifications: Focus, Summary and App Controls",
+    "date": "2026.10.13",
+    "modified": "2026.11.27",
+    "readTime": "2 MIN READ",
+    "category": "Practical Guides",
+    "tags": [
+      "#tasks",
+      "#block-notifications-schedule-ios"
+    ],
+    "excerpt": "Choose a notification control that matches the interruption. Test schedules and important exceptions using instructions for your actual iOS version.",
+    "seoDescription": "Choose a notification control that matches the interruption. Test schedules and important exceptions using instructions for your actual iOS version.",
+    "contentType": "guide",
+    "searchIntent": "Schedule iPhone Notifications: Focus, Summary and App Controls",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/block-notifications-schedule-ios",
+    "heroImageUrl": "/images/journal-archive/cdcc976d7d6c992e83695c97.jpg",
+    "heroImageAlt": "Schedule iPhone Notifications: Focus, Summary and App Controls illustration",
+    "wordCount": 342,
+    "relatedIds": [
+      "molehill-vs-goblin-tools-tiimo-structured-todoist",
+      "best-ai-task-breakdown-apps"
+    ]
+  },
+  {
+    "id": "local-processing-apps",
+    "title": "Local Processing Apps: How to Evaluate the Data Path",
+    "seoTitle": "Local Processing Apps: How to Evaluate the Data Path",
+    "date": "2026.10.12",
+    "modified": "2026.11.27",
+    "readTime": "7 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#apple-platforms",
+      "#local-processing-apps"
+    ],
+    "excerpt": "Local processing apps handle personal data directly on your iPhone, iPad, or Mac instead of routing it through remote servers. We recommend choosing apps…",
+    "seoDescription": "Local processing apps handle personal data directly on your iPhone, iPad, or Mac instead of routing it through remote servers. We recommend choosing apps…",
+    "contentType": "guide",
+    "searchIntent": "Local Processing Apps: How to Evaluate the Data Path",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/local-processing-apps",
+    "heroImageUrl": "/images/journal-archive/c925ce203d6302ed770bb860.jpg",
+    "heroImageAlt": "Local Processing Apps: How to Evaluate the Data Path illustration",
+    "wordCount": 1410,
+    "relatedIds": [
+      "apple-ecosystem-privacy",
+      "stored-locally-vs-processed-on-device",
+      "offline-ai-revolution"
+    ]
+  },
+  {
+    "id": "optional-connections-in-apps",
+    "title": "Optional App Connections: OAuth, Permissions and Disconnecting",
+    "seoTitle": "Optional App Connections: OAuth, Permissions and Disconnecting",
+    "date": "2026.10.11",
+    "modified": "2026.11.27",
+    "readTime": "7 MIN READ",
+    "category": "Practical Guides",
+    "tags": [
+      "#apple-platforms",
+      "#optional-connections-in-apps"
+    ],
+    "excerpt": "Optional connections are opt-in integrations or scopes an app requests beyond what it needs to function, such as cloud sync, calendar access, or a…",
+    "seoDescription": "Optional connections are opt-in integrations or scopes an app requests beyond what it needs to function, such as cloud sync, calendar access, or a…",
+    "contentType": "guide",
+    "searchIntent": "Optional App Connections: OAuth, Permissions and Disconnecting",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/optional-connections-in-apps",
+    "heroImageUrl": "/images/journal-archive/9db276b255c6122545330103.jpg",
+    "heroImageAlt": "Optional App Connections: OAuth, Permissions and Disconnecting illustration",
+    "wordCount": 1349,
+    "relatedIds": [
+      "apple-ecosystem-privacy",
+      "stored-locally-vs-processed-on-device",
+      "offline-ai-revolution"
+    ]
+  },
+  {
+    "id": "distraction-blocker-privacy-ios",
+    "title": "iPhone Distraction Blocker Privacy: Compare Controls and Permissions",
+    "seoTitle": "iPhone Distraction Blocker Privacy: Compare Controls and Permissions",
+    "date": "2026.10.10",
+    "modified": "2026.11.27",
+    "readTime": "2 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#tasks",
+      "#distraction-blocker-privacy-ios"
+    ],
+    "excerpt": "Focus, Screen Time, Safari tools and DNS filtering solve different problems. Check permissions and current OS behavior before trusting a blocker.",
+    "seoDescription": "Focus, Screen Time, Safari tools and DNS filtering solve different problems. Check permissions and current OS behavior before trusting a blocker.",
+    "contentType": "guide",
+    "searchIntent": "iPhone Distraction Blocker Privacy: Compare Controls and Permissions",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/distraction-blocker-privacy-ios",
+    "heroImageUrl": "/images/journal-archive/effac4be985314760e0c8984.jpg",
+    "heroImageAlt": "iPhone Distraction Blocker Privacy: Compare Controls and Permissions illustration",
+    "wordCount": 329,
+    "relatedIds": [
+      "molehill-vs-goblin-tools-tiimo-structured-todoist",
+      "best-ai-task-breakdown-apps"
+    ]
+  },
+  {
+    "id": "local-data-only-apps",
+    "title": "Local-Only Apps on iPhone: A Practical Evaluation Checklist",
+    "seoTitle": "Local-Only Apps on iPhone: A Practical Evaluation Checklist",
+    "date": "2026.10.09",
+    "modified": "2026.11.27",
+    "readTime": "7 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#apple-platforms",
+      "#local-data-only-apps"
+    ],
+    "excerpt": "A true local data only app stores and processes your data exclusively on your device, with no required server-side step at any point in the workflow. Such…",
+    "seoDescription": "A true local data only app stores and processes your data exclusively on your device, with no required server-side step at any point in the workflow. Such…",
+    "contentType": "guide",
+    "searchIntent": "Local-Only Apps on iPhone: A Practical Evaluation Checklist",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/local-data-only-apps",
+    "heroImageUrl": "/images/journal-archive/479a63c54ff8e1ecb6a1d4a0.jpg",
+    "heroImageAlt": "Local-Only Apps on iPhone: A Practical Evaluation Checklist illustration",
+    "wordCount": 1397,
+    "relatedIds": [
+      "apple-ecosystem-privacy",
+      "stored-locally-vs-processed-on-device",
+      "offline-ai-revolution"
+    ]
+  },
+  {
+    "id": "interview-transcription-privacy",
+    "title": "Interview Transcription Privacy: Consent, Storage and Sharing",
+    "seoTitle": "Interview Transcription Privacy: Consent, Storage and Sharing",
+    "date": "2026.10.08",
+    "modified": "2026.11.27",
+    "readTime": "13 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#transcription",
+      "#interview-transcription-privacy"
+    ],
+    "excerpt": "For privacy-first interview work, we recommend choosing on-device or researcher-controlled transcription whenever possible. When a cloud service or…",
+    "seoDescription": "For privacy-first interview work, we recommend choosing on-device or researcher-controlled transcription whenever possible. When a cloud service or…",
+    "contentType": "guide",
+    "searchIntent": "Interview Transcription Privacy: Consent, Storage and Sharing",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/interview-transcription-privacy",
+    "heroImageUrl": "/images/journal-archive/3cf6935af5af31cc7a05bd0e.jpg",
+    "heroImageAlt": "Interview Transcription Privacy: Consent, Storage and Sharing illustration",
+    "wordCount": 2857,
+    "relatedIds": [
+      "best-offline-transcription-apps",
+      "otter-vs-echo",
+      "meeting-notetaker-liability"
+    ]
+  },
+  {
+    "id": "doctoral-research-transcription-privacy",
+    "title": "Doctoral Interview Transcription: Consent and Privacy",
+    "seoTitle": "Doctoral Interview Transcription: Consent and Privacy",
+    "date": "2026.10.07",
+    "modified": "2026.11.27",
+    "readTime": "3 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#transcription",
+      "#doctoral-research-transcription-privacy"
+    ],
+    "excerpt": "Plan transcription around your approved research protocol, document every data destination, and verify the transcript before coding or quoting participants.",
+    "seoDescription": "Plan transcription around your approved research protocol, document every data destination, and verify the transcript before coding or quoting participants.",
+    "contentType": "guide",
+    "searchIntent": "Doctoral Interview Transcription: Consent and Privacy",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/doctoral-research-transcription-privacy",
+    "heroImageUrl": "/images/journal-archive/3dc43b69f829113216cbc65e.jpg",
+    "heroImageAlt": "Doctoral Interview Transcription: Consent and Privacy illustration",
+    "wordCount": 558,
+    "relatedIds": [
+      "best-offline-transcription-apps",
+      "otter-vs-echo",
+      "meeting-notetaker-liability"
+    ]
+  },
+  {
+    "id": "legal-dictation-privacy-iphone",
+    "title": "Legal Dictation Privacy on iPhone: Review Every Copy",
+    "seoTitle": "Legal Dictation Privacy on iPhone: Review Every Copy",
+    "date": "2026.10.06",
+    "modified": "2026.11.27",
+    "readTime": "3 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#transcription",
+      "#legal-dictation-privacy-iphone"
+    ],
+    "excerpt": "Evaluate the recording, model, storage, backup, export, and recipient before dictating confidential legal material. Local processing is one part of that review.",
+    "seoDescription": "Evaluate the recording, model, storage, backup, export, and recipient before dictating confidential legal material. Local processing is one part of that review.",
+    "contentType": "guide",
+    "searchIntent": "Legal Dictation Privacy on iPhone: Review Every Copy",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/legal-dictation-privacy-iphone",
+    "heroImageUrl": "/images/journal-archive/e7817155408ecc6d48580512.jpg",
+    "heroImageAlt": "Legal Dictation Privacy on iPhone: Review Every Copy illustration",
+    "wordCount": 539,
+    "relatedIds": [
+      "best-offline-transcription-apps",
+      "otter-vs-echo",
+      "meeting-notetaker-liability"
+    ]
+  },
+  {
+    "id": "interview-privacy-iphone-settings",
+    "title": "iPhone Privacy Settings for Recorded Interviews",
+    "seoTitle": "iPhone Privacy Settings for Recorded Interviews",
+    "date": "2026.10.05",
+    "modified": "2026.11.27",
+    "readTime": "9 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#transcription",
+      "#interview-privacy-iphone-settings"
+    ],
+    "excerpt": "Before any sensitive conversation, the fastest privacy win is knowing exactly which apps can reach your microphone and camera, and turning off the ones that…",
+    "seoDescription": "Before any sensitive conversation, the fastest privacy win is knowing exactly which apps can reach your microphone and camera, and turning off the ones that…",
+    "contentType": "guide",
+    "searchIntent": "iPhone Privacy Settings for Recorded Interviews",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/interview-privacy-iphone-settings",
+    "heroImageUrl": "/images/journal-archive/0404e08e318e179224e6b736.jpg",
+    "heroImageAlt": "iPhone Privacy Settings for Recorded Interviews illustration",
+    "wordCount": 1969,
+    "relatedIds": [
+      "best-offline-transcription-apps",
+      "otter-vs-echo",
+      "meeting-notetaker-liability"
+    ]
+  },
+  {
+    "id": "habit-tracker-privacy-ios",
+    "title": "Habit Tracker Privacy on iPhone: Choose What You Record",
+    "seoTitle": "Habit Tracker Privacy on iPhone: Choose What You Record",
+    "date": "2026.10.04",
+    "modified": "2026.11.27",
+    "readTime": "7 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#tasks",
+      "#habit-tracker-privacy-ios"
+    ],
+    "excerpt": "Most App Store listings give you enough information to screen an app before you ever create an entry. The work takes a few minutes and avoids a far longer…",
+    "seoDescription": "Most App Store listings give you enough information to screen an app before you ever create an entry. The work takes a few minutes and avoids a far longer…",
+    "contentType": "guide",
+    "searchIntent": "Habit Tracker Privacy on iPhone: Choose What You Record",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/habit-tracker-privacy-ios",
+    "heroImageUrl": "/images/journal-archive/bdfd0d103c597571d58bb21f.jpg",
+    "heroImageAlt": "Habit Tracker Privacy on iPhone: Choose What You Record illustration",
+    "wordCount": 1520,
+    "relatedIds": [
+      "molehill-vs-goblin-tools-tiimo-structured-todoist",
+      "best-ai-task-breakdown-apps"
+    ]
+  },
+  {
+    "id": "why-offline-apps-matter",
+    "title": "Why Offline Apps Matter: Four Patterns for Product Teams",
+    "seoTitle": "Why Offline Apps Matter: Four Patterns for Product Teams",
+    "date": "2026.10.03",
+    "modified": "2026.11.27",
+    "readTime": "13 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#apple-platforms",
+      "#why-offline-apps-matter"
+    ],
+    "excerpt": "Offline-first is often confused with simple caching, but the two solve different problems. Caching stores a copy of data for faster reads; offline-first…",
+    "seoDescription": "Offline-first is often confused with simple caching, but the two solve different problems. Caching stores a copy of data for faster reads; offline-first…",
+    "contentType": "guide",
+    "searchIntent": "Why Offline Apps Matter: Four Patterns for Product Teams",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/why-offline-apps-matter",
+    "heroImageUrl": "/images/journal-archive/9f7d8624885539b9a309018f.jpg",
+    "heroImageAlt": "Why Offline Apps Matter: Four Patterns for Product Teams illustration",
+    "wordCount": 2707,
+    "relatedIds": [
+      "apple-ecosystem-privacy",
+      "stored-locally-vs-processed-on-device",
+      "offline-ai-revolution"
+    ]
+  },
+  {
+    "id": "export-journal-data-privately",
+    "title": "Export Journal Data Privately: Files, Encryption and Copies",
+    "seoTitle": "Export Journal Data Privately: Files, Encryption and Copies",
+    "date": "2026.10.02",
+    "modified": "2026.11.27",
+    "readTime": "7 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#journal",
+      "#export-journal-data-privately"
+    ],
+    "excerpt": "Export locally, encrypt the export immediately, and transfer it only through an encrypted offline medium. Apple Journal and several private journaling apps…",
+    "seoDescription": "Export locally, encrypt the export immediately, and transfer it only through an encrypted offline medium. Apple Journal and several private journaling apps…",
+    "contentType": "guide",
+    "searchIntent": "Export Journal Data Privately: Files, Encryption and Copies",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/export-journal-data-privately",
+    "heroImageUrl": "/images/journal-archive/23b45cd728287087a8d7f557.jpg",
+    "heroImageAlt": "Export Journal Data Privately: Files, Encryption and Copies illustration",
+    "wordCount": 1496,
+    "relatedIds": [
+      "private-ai-journal-guide",
+      "cove-vs-day-one-rosebud-stoic-mindsera"
+    ]
+  },
+  {
+    "id": "contacts-privacy-iphone",
+    "title": "iPhone Contacts Privacy: Limit Access and Review Accounts",
+    "seoTitle": "iPhone Contacts Privacy: Limit Access and Review Accounts",
+    "date": "2026.10.01",
+    "modified": "2026.11.27",
+    "readTime": "14 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#relationships",
+      "#contacts-privacy-iphone"
+    ],
+    "excerpt": "You control who can see your Contacts, and the fastest way to check it is Settings, then Privacy & Security, then Contacts. That single screen lists every…",
+    "seoDescription": "You control who can see your Contacts, and the fastest way to check it is Settings, then Privacy & Security, then Contacts. That single screen lists every…",
+    "contentType": "guide",
+    "searchIntent": "iPhone Contacts Privacy: Limit Access and Review Accounts",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/contacts-privacy-iphone",
+    "heroImageUrl": "/images/journal-archive/ac164441bfeb6a7b4daabe49.jpg",
+    "heroImageAlt": "iPhone Contacts Privacy: Limit Access and Review Accounts illustration",
+    "wordCount": 2922,
+    "relatedIds": [
+      "kith-vs-personal-crm-apps",
+      "best-relationship-reminder-apps-friends-family"
+    ]
+  },
+  {
+    "id": "relationship-journal-privacy",
+    "title": "Relationship Journal Privacy on iPhone: Access and Sync",
+    "seoTitle": "Relationship Journal Privacy on iPhone: Access and Sync",
+    "date": "2026.09.30",
+    "modified": "2026.11.27",
+    "readTime": "10 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#relationships",
+      "#relationship-journal-privacy"
+    ],
+    "excerpt": "On-device AI means the model that reads your journal entries and generates suggestions runs entirely on your iPhone or iPad, using the device's own…",
+    "seoDescription": "On-device AI means the model that reads your journal entries and generates suggestions runs entirely on your iPhone or iPad, using the device's own…",
+    "contentType": "guide",
+    "searchIntent": "Relationship Journal Privacy on iPhone: Access and Sync",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/relationship-journal-privacy",
+    "heroImageUrl": "/images/journal-archive/f58cde007c197951e000f25a.jpg",
+    "heroImageAlt": "Relationship Journal Privacy on iPhone: Access and Sync illustration",
+    "wordCount": 2103,
+    "relatedIds": [
+      "kith-vs-personal-crm-apps",
+      "best-relationship-reminder-apps-friends-family"
+    ]
+  },
+  {
+    "id": "journaling-for-trauma-privacy",
+    "title": "Private Journaling After Trauma: Choose What to Write and Share",
+    "seoTitle": "Private Journaling After Trauma: Choose What to Write and Share",
+    "date": "2026.09.29",
+    "modified": "2026.11.27",
+    "readTime": "3 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#journal",
+      "#journaling-for-trauma-privacy"
+    ],
+    "excerpt": "Keep control of personal writing, distinguish journaling from clinician-led trauma treatment, and check the storage and sharing paths you choose.",
+    "seoDescription": "Keep control of personal writing, distinguish journaling from clinician-led trauma treatment, and check the storage and sharing paths you choose.",
+    "contentType": "guide",
+    "searchIntent": "Private Journaling After Trauma: Choose What to Write and Share",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/journaling-for-trauma-privacy",
+    "heroImageUrl": "/images/journal-archive/c533101aa91970b6957bf0ac.jpg",
+    "heroImageAlt": "Private Journaling After Trauma: Choose What to Write and Share illustration",
+    "wordCount": 569,
+    "relatedIds": [
+      "private-ai-journal-guide",
+      "cove-vs-day-one-rosebud-stoic-mindsera"
+    ]
+  },
+  {
+    "id": "offline-personal-data-backups-ios",
+    "title": "Encrypted iPhone Backups: Coverage, Passwords and Restore Tests",
+    "seoTitle": "Encrypted iPhone Backups: Coverage, Passwords and Restore Tests",
+    "date": "2026.09.28",
+    "modified": "2026.11.27",
+    "readTime": "2 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#apple-platforms",
+      "#offline-personal-data-backups-ios"
+    ],
+    "excerpt": "Compare an encrypted computer backup with individual exports. Check what is included, preserve the password and verify a usable restore path.",
+    "seoDescription": "Compare an encrypted computer backup with individual exports. Check what is included, preserve the password and verify a usable restore path.",
+    "contentType": "guide",
+    "searchIntent": "Encrypted iPhone Backups: Coverage, Passwords and Restore Tests",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/offline-personal-data-backups-ios",
+    "heroImageUrl": "/images/journal-archive/e68f15d632ac110ec73a3171.jpg",
+    "heroImageAlt": "Encrypted iPhone Backups: Coverage, Passwords and Restore Tests illustration",
+    "wordCount": 398,
+    "relatedIds": [
+      "apple-ecosystem-privacy",
+      "stored-locally-vs-processed-on-device",
+      "offline-ai-revolution"
+    ]
+  },
+  {
+    "id": "privacy-for-students-iphone",
+    "title": "iPhone Privacy for Students: Notes, Accounts and Shared Devices",
+    "seoTitle": "iPhone Privacy for Students: Notes, Accounts and Shared Devices",
+    "date": "2026.09.27",
+    "modified": "2026.11.27",
+    "readTime": "12 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#study",
+      "#privacy-for-students-iphone"
+    ],
+    "excerpt": "Lock your iPhone with a passcode and Face ID or Touch ID, then favor apps that process data on the device rather than in the cloud. Lock your Notes app and…",
+    "seoDescription": "Lock your iPhone with a passcode and Face ID or Touch ID, then favor apps that process data on the device rather than in the cloud. Lock your Notes app and…",
+    "contentType": "guide",
+    "searchIntent": "iPhone Privacy for Students: Notes, Accounts and Shared Devices",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/privacy-for-students-iphone",
+    "heroImageUrl": "/images/journal-archive/ec0a8669203de5750edc2a91.jpg",
+    "heroImageAlt": "iPhone Privacy for Students: Notes, Accounts and Shared Devices illustration",
+    "wordCount": 2602,
+    "relatedIds": [
+      "memora-vs-anki-quizlet-remnote-knowt",
+      "best-ai-flashcard-apps-pdf-notes-privacy"
+    ]
+  },
+  {
+    "id": "no-cloud-ai-apps",
+    "title": "No-Cloud AI Apps: How to Check Processing and Storage Claims",
+    "seoTitle": "No-Cloud AI Apps: How to Check Processing and Storage Claims",
+    "date": "2026.09.26",
+    "modified": "2026.11.27",
+    "readTime": "10 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#apple-platforms",
+      "#no-cloud-ai-apps"
+    ],
+    "excerpt": "On-device AI means the model that interprets your voice, text, or image runs directly on your phone or laptop. No copy of your input travels to a remote…",
+    "seoDescription": "On-device AI means the model that interprets your voice, text, or image runs directly on your phone or laptop. No copy of your input travels to a remote…",
+    "contentType": "guide",
+    "searchIntent": "No-Cloud AI Apps: How to Check Processing and Storage Claims",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/no-cloud-ai-apps",
+    "heroImageUrl": "/images/journal-archive/a0a58dd242df2185bc092e28.jpg",
+    "heroImageAlt": "No-Cloud AI Apps: How to Check Processing and Storage Claims illustration",
+    "wordCount": 2049,
+    "relatedIds": [
+      "apple-ecosystem-privacy",
+      "stored-locally-vs-processed-on-device",
+      "offline-ai-revolution"
+    ]
+  },
+  {
+    "id": "medical-dictation-privacy-ios",
+    "title": "Private Medical Notes on iPhone: Follow Audio, Text, and Exports",
+    "seoTitle": "Private Medical Notes on iPhone: Follow Audio, Text, and Exports",
+    "date": "2026.09.25",
+    "modified": "2026.11.27",
+    "readTime": "3 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#transcription",
+      "#medical-dictation-privacy-ios"
+    ],
+    "excerpt": "Map the full path of a personal health note, verify the actual dictation feature, and review transcription errors before sharing anything important.",
+    "seoDescription": "Map the full path of a personal health note, verify the actual dictation feature, and review transcription errors before sharing anything important.",
+    "contentType": "guide",
+    "searchIntent": "Private Medical Notes on iPhone: Follow Audio, Text, and Exports",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/medical-dictation-privacy-ios",
+    "heroImageUrl": "/images/journal-archive/71aa07ce4d32955f0d057b1a.jpg",
+    "heroImageAlt": "Private Medical Notes on iPhone: Follow Audio, Text, and Exports illustration",
+    "wordCount": 503,
+    "relatedIds": [
+      "best-offline-transcription-apps",
+      "otter-vs-echo",
+      "meeting-notetaker-liability"
+    ]
+  },
+  {
+    "id": "legal-dictation-iphone",
+    "title": "Legal Dictation on iPhone: A Drafting Workflow You Can Review",
+    "seoTitle": "Legal Dictation on iPhone: A Drafting Workflow You Can Review",
+    "date": "2026.09.24",
+    "modified": "2026.11.27",
+    "readTime": "3 MIN READ",
+    "category": "Practical Guides",
+    "tags": [
+      "#transcription",
+      "#legal-dictation-iphone"
+    ],
+    "excerpt": "Prepare a non-confidential pilot, check transcription against the recording, and move reviewed text through your firm’s approved document process.",
+    "seoDescription": "Prepare a non-confidential pilot, check transcription against the recording, and move reviewed text through your firm’s approved document process.",
+    "contentType": "guide",
+    "searchIntent": "Legal Dictation on iPhone: A Drafting Workflow You Can Review",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/legal-dictation-iphone",
+    "heroImageUrl": "/images/journal-archive/e4074b3588982b49c04a9923.jpg",
+    "heroImageAlt": "Legal Dictation on iPhone: A Drafting Workflow You Can Review illustration",
+    "wordCount": 526,
+    "relatedIds": [
+      "best-offline-transcription-apps",
+      "otter-vs-echo",
+      "meeting-notetaker-liability"
+    ]
+  },
+  {
+    "id": "meeting-notes-privacy-iphone",
+    "title": "Private Meeting Notes on iPhone: Recording to Reviewed Summary",
+    "seoTitle": "Private Meeting Notes on iPhone: Recording to Reviewed Summary",
+    "date": "2026.09.23",
+    "modified": "2026.11.27",
+    "readTime": "11 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#transcription",
+      "#meeting-notes-privacy-iphone"
+    ],
+    "excerpt": "Meeting notes on an iPhone can be private, but only if you take two specific actions: lock the note itself and control how the audio gets transcribed. Apple…",
+    "seoDescription": "Meeting notes on an iPhone can be private, but only if you take two specific actions: lock the note itself and control how the audio gets transcribed. Apple…",
+    "contentType": "guide",
+    "searchIntent": "Private Meeting Notes on iPhone: Recording to Reviewed Summary",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/meeting-notes-privacy-iphone",
+    "heroImageUrl": "/images/journal-archive/db33f357ea759655f8438778.jpg",
+    "heroImageAlt": "Private Meeting Notes on iPhone: Recording to Reviewed Summary illustration",
+    "wordCount": 2301,
+    "relatedIds": [
+      "best-offline-transcription-apps",
+      "otter-vs-echo",
+      "meeting-notetaker-liability"
+    ]
+  },
+  {
+    "id": "shared-budgeting-privacy-iphone",
+    "title": "Shared Budgeting Privacy: Accounts, Permissions and Exports",
+    "seoTitle": "Shared Budgeting Privacy: Accounts, Permissions and Exports",
+    "date": "2026.09.22",
+    "modified": "2026.11.27",
+    "readTime": "8 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#finance",
+      "#shared-budgeting-privacy-iphone"
+    ],
+    "excerpt": "For a shared household budget, check who can read and change records, where synchronization stores them, and how access is revoked. Local calculations…",
+    "seoDescription": "For a shared household budget, check who can read and change records, where synchronization stores them, and how access is revoked. Local calculations…",
+    "contentType": "guide",
+    "searchIntent": "Shared Budgeting Privacy: Accounts, Permissions and Exports",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/shared-budgeting-privacy-iphone",
+    "heroImageUrl": "/images/journal-archive/a91b2b2b33d9281c7c51cbcc.jpg",
+    "heroImageAlt": "Shared Budgeting Privacy: Accounts, Permissions and Exports illustration",
+    "wordCount": 1754,
+    "relatedIds": [
+      "finance-app-red-flags",
+      "vault-vs-ynab-monarch-copilot-actual"
+    ]
+  },
+  {
+    "id": "mental-health-journal-privacy",
+    "title": "Mental Health Journal Privacy: Check Storage, AI, and Sharing",
+    "seoTitle": "Mental Health Journal Privacy: Check Storage, AI, and Sharing",
+    "date": "2026.09.21",
+    "modified": "2026.11.27",
+    "readTime": "3 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#journal",
+      "#mental-health-journal-privacy"
+    ],
+    "excerpt": "Check a journal’s storage, AI processing, sharing, and recovery before keeping sensitive writing. Privacy features and clinical effectiveness differ.",
+    "seoDescription": "Check a journal’s storage, AI processing, sharing, and recovery before keeping sensitive writing. Privacy features and clinical effectiveness differ.",
+    "contentType": "guide",
+    "searchIntent": "Mental Health Journal Privacy: Check Storage, AI, and Sharing",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/mental-health-journal-privacy",
+    "heroImageUrl": "/images/journal-archive/dc3e245062eb0f7c2253a4f5.jpg",
+    "heroImageAlt": "Mental Health Journal Privacy: Check Storage, AI, and Sharing illustration",
+    "wordCount": 502,
+    "relatedIds": [
+      "private-ai-journal-guide",
+      "cove-vs-day-one-rosebud-stoic-mindsera"
+    ]
+  },
+  {
+    "id": "manual-budgeting-iphone",
+    "title": "Manual Budgeting on iPhone: A Repeatable Weekly Workflow",
+    "seoTitle": "Manual Budgeting on iPhone: A Repeatable Weekly Workflow",
+    "date": "2026.09.20",
+    "modified": "2026.11.27",
+    "readTime": "8 MIN READ",
+    "category": "Practical Guides",
+    "tags": [
+      "#finance",
+      "#manual-budgeting-iphone"
+    ],
+    "excerpt": "Yes, you can run a complete household budget on iPhone without linking a single bank account. The fastest workflow combines manual quick-add entries, Siri…",
+    "seoDescription": "Yes, you can run a complete household budget on iPhone without linking a single bank account. The fastest workflow combines manual quick-add entries, Siri…",
+    "contentType": "guide",
+    "searchIntent": "Manual Budgeting on iPhone: A Repeatable Weekly Workflow",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/manual-budgeting-iphone",
+    "heroImageUrl": "/images/journal-archive/d5adc32597da50d20fd742c0.jpg",
+    "heroImageAlt": "Manual Budgeting on iPhone: A Repeatable Weekly Workflow illustration",
+    "wordCount": 1638,
+    "relatedIds": [
+      "finance-app-red-flags",
+      "vault-vs-ynab-monarch-copilot-actual"
+    ]
+  },
+  {
+    "id": "study-notes-privacy-ios",
+    "title": "Study Notes Privacy on iPhone: Storage, Sharing and Backups",
+    "seoTitle": "Study Notes Privacy on iPhone: Storage, Sharing and Backups",
+    "date": "2026.09.19",
+    "modified": "2026.11.27",
+    "readTime": "8 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#study",
+      "#study-notes-privacy-ios"
+    ],
+    "excerpt": "Run through this before your next study session if you're taking notes on anything you'd rather keep off a server somewhere.",
+    "seoDescription": "Run through this before your next study session if you're taking notes on anything you'd rather keep off a server somewhere.",
+    "contentType": "guide",
+    "searchIntent": "Study Notes Privacy on iPhone: Storage, Sharing and Backups",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/study-notes-privacy-ios",
+    "heroImageUrl": "/images/journal-archive/0e41cd4de6a59e0f34d0b42a.jpg",
+    "heroImageAlt": "Study Notes Privacy on iPhone: Storage, Sharing and Backups illustration",
+    "wordCount": 1552,
+    "relatedIds": [
+      "memora-vs-anki-quizlet-remnote-knowt",
+      "best-ai-flashcard-apps-pdf-notes-privacy"
+    ]
+  },
+  {
+    "id": "outfit-planner-privacy",
+    "title": "Outfit Planner Privacy: Photos, Permissions and Sync",
+    "seoTitle": "Outfit Planner Privacy: Photos, Permissions and Sync",
+    "date": "2026.09.18",
+    "modified": "2026.11.27",
+    "readTime": "9 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#wardrobe",
+      "#outfit-planner-privacy"
+    ],
+    "excerpt": "Most outfit planner apps are not private by default: many transmit wardrobe photos to cloud AI services for background removal, categorization, or virtual…",
+    "seoDescription": "Most outfit planner apps are not private by default: many transmit wardrobe photos to cloud AI services for background removal, categorization, or virtual…",
+    "contentType": "guide",
+    "searchIntent": "Outfit Planner Privacy: Photos, Permissions and Sync",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/outfit-planner-privacy",
+    "heroImageUrl": "/images/journal-archive/571a817ca730518966f91107.jpg",
+    "heroImageAlt": "Outfit Planner Privacy: Photos, Permissions and Sync illustration",
+    "wordCount": 1980,
+    "relatedIds": [
+      "wove-vs-stylebook-whering-indyx-acloset",
+      "best-digital-wardrobe-apps"
+    ]
+  },
+  {
+    "id": "photo-journal-privacy-ios",
+    "title": "Photo Journal Privacy: Entries, Image Copies and Shared Devices",
+    "seoTitle": "Photo Journal Privacy: Entries, Image Copies and Shared Devices",
+    "date": "2026.09.17",
+    "modified": "2026.11.27",
+    "readTime": "2 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#journal",
+      "#photo-journal-privacy-ios"
+    ],
+    "excerpt": "Review journal access, photo permissions, sync and exported copies separately. Check the current Apple Journal disclosure before changing your setup.",
+    "seoDescription": "Review journal access, photo permissions, sync and exported copies separately. Check the current Apple Journal disclosure before changing your setup.",
+    "contentType": "guide",
+    "searchIntent": "Photo Journal Privacy: Entries, Image Copies and Shared Devices",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/photo-journal-privacy-ios",
+    "heroImageUrl": "/images/journal-archive/39b7e6719b752785c612f2b4.jpg",
+    "heroImageAlt": "Photo Journal Privacy: Entries, Image Copies and Shared Devices illustration",
+    "wordCount": 371,
+    "relatedIds": [
+      "private-ai-journal-guide",
+      "cove-vs-day-one-rosebud-stoic-mindsera"
+    ]
+  },
+  {
+    "id": "iphone-app-data-collection",
+    "title": "iPhone App Data Collection: Labels, Permissions and Activity",
+    "seoTitle": "iPhone App Data Collection: Labels, Permissions and Activity",
+    "date": "2026.09.16",
+    "modified": "2026.11.27",
+    "readTime": "15 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#apple-platforms",
+      "#iphone-app-data-collection"
+    ],
+    "excerpt": "Yes, you can significantly limit how iPhone apps collect your data. Start with two moves: revoke permissions you no longer need in Settings > Privacy &…",
+    "seoDescription": "Yes, you can significantly limit how iPhone apps collect your data. Start with two moves: revoke permissions you no longer need in Settings > Privacy &…",
+    "contentType": "guide",
+    "searchIntent": "iPhone App Data Collection: Labels, Permissions and Activity",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/iphone-app-data-collection",
+    "heroImageUrl": "/images/journal-archive/be2bd0512f68e7de29d2f4ae.jpg",
+    "heroImageAlt": "iPhone App Data Collection: Labels, Permissions and Activity illustration",
+    "wordCount": 3231,
+    "relatedIds": [
+      "apple-ecosystem-privacy",
+      "stored-locally-vs-processed-on-device",
+      "offline-ai-revolution"
+    ]
+  },
+  {
+    "id": "siri-offline-processing",
+    "title": "Siri Offline Processing: Test the Feature, Not the Brand Name",
+    "seoTitle": "Siri Offline Processing: Test the Feature, Not the Brand Name",
+    "date": "2026.09.14",
+    "modified": "2026.11.27",
+    "readTime": "2 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#apple-platforms",
+      "#siri-offline-processing"
+    ],
+    "excerpt": "Siri, keyboard dictation and a third-party app can use different processing paths. Check feature support, setup and the result’s storage destination.",
+    "seoDescription": "Siri, keyboard dictation and a third-party app can use different processing paths. Check feature support, setup and the result’s storage destination.",
+    "contentType": "guide",
+    "searchIntent": "Siri Offline Processing: Test the Feature, Not the Brand Name",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/siri-offline-processing",
+    "heroImageUrl": "/images/journal-archive/27f0dea66367eaf5cd8d0d12.jpg",
+    "heroImageAlt": "Siri Offline Processing: Test the Feature, Not the Brand Name illustration",
+    "wordCount": 348,
+    "relatedIds": [
+      "apple-ecosystem-privacy",
+      "stored-locally-vs-processed-on-device",
+      "offline-ai-revolution"
+    ]
+  },
+  {
+    "id": "digital-wardrobe-iphone",
+    "title": "Build a Digital Wardrobe on iPhone, One Small Batch at a Time",
+    "seoTitle": "Build a Digital Wardrobe on iPhone, One Small Batch at a Time",
+    "date": "2026.09.15",
+    "modified": "2026.11.27",
+    "readTime": "10 MIN READ",
+    "category": "Practical Guides",
+    "tags": [
+      "#wardrobe",
+      "#digital-wardrobe-iphone"
+    ],
+    "excerpt": "Most iPhone users should choose a privacy-first, on-device digital wardrobe app rather than a cloud-based one, unless they specifically need cross-platform…",
+    "seoDescription": "Most iPhone users should choose a privacy-first, on-device digital wardrobe app rather than a cloud-based one, unless they specifically need cross-platform…",
+    "contentType": "guide",
+    "searchIntent": "Build a Digital Wardrobe on iPhone, One Small Batch at a Time",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/digital-wardrobe-iphone",
+    "heroImageUrl": "/images/journal-archive/cde5c0f2ce75e2130978ad0a.jpg",
+    "heroImageAlt": "Build a Digital Wardrobe on iPhone, One Small Batch at a Time illustration",
+    "wordCount": 2104,
+    "relatedIds": [
+      "wove-vs-stylebook-whering-indyx-acloset",
+      "best-digital-wardrobe-apps"
+    ]
+  },
+  {
+    "id": "flashcards-vs-notes",
+    "title": "Flashcards vs Notes: Use Retrieval and Explanation Together",
+    "seoTitle": "Flashcards vs Notes: Use Retrieval and Explanation Together",
+    "date": "2026.09.13",
+    "modified": "2026.11.27",
+    "readTime": "8 MIN READ",
+    "category": "Practical Guides",
+    "tags": [
+      "#study",
+      "#flashcards-vs-notes"
+    ],
+    "excerpt": "Neither tool wins on its own. Notes build the understanding you need on first contact with new material, while flashcards convert the facts worth keeping…",
+    "seoDescription": "Neither tool wins on its own. Notes build the understanding you need on first contact with new material, while flashcards convert the facts worth keeping…",
+    "contentType": "guide",
+    "searchIntent": "Flashcards vs Notes: Use Retrieval and Explanation Together",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/flashcards-vs-notes",
+    "heroImageUrl": "/images/journal-archive/4a10075ca7b75e63af1f25ea.jpg",
+    "heroImageAlt": "Flashcards vs Notes: Use Retrieval and Explanation Together illustration",
+    "wordCount": 1635,
+    "relatedIds": [
+      "memora-vs-anki-quizlet-remnote-knowt",
+      "best-ai-flashcard-apps-pdf-notes-privacy"
+    ]
+  },
+  {
+    "id": "transcription-accuracy-offline",
+    "title": "Test Offline Transcription Accuracy With Your Own Audio",
+    "seoTitle": "Test Offline Transcription Accuracy With Your Own Audio",
+    "date": "2026.09.12",
+    "modified": "2026.11.27",
+    "readTime": "7 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#transcription",
+      "#transcription-accuracy-offline"
+    ],
+    "excerpt": "For most privacy-conscious users, an on-device app is the fastest route to accurate, private transcripts with minimal setup. Heavy or specialized workloads…",
+    "seoDescription": "For most privacy-conscious users, an on-device app is the fastest route to accurate, private transcripts with minimal setup. Heavy or specialized workloads…",
+    "contentType": "guide",
+    "searchIntent": "Test Offline Transcription Accuracy With Your Own Audio",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/transcription-accuracy-offline",
+    "heroImageUrl": "/images/journal-archive/6c208569662093155ae5fd16.jpg",
+    "heroImageAlt": "Test Offline Transcription Accuracy With Your Own Audio illustration",
+    "wordCount": 1364,
+    "relatedIds": [
+      "best-offline-transcription-apps",
+      "otter-vs-echo",
+      "meeting-notetaker-liability"
+    ]
+  },
+  {
+    "id": "health-data-privacy-iphone",
+    "title": "iPhone Health Data Privacy: Review Access, Sharing and Copies",
+    "seoTitle": "iPhone Health Data Privacy: Review Access, Sharing and Copies",
+    "date": "2026.09.10",
+    "modified": "2026.11.27",
+    "readTime": "2 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#apple-platforms",
+      "#health-data-privacy-iphone"
+    ],
+    "excerpt": "Review Health access by app and data type, distinguish sharing from backups, and investigate a connected app’s own storage and deletion policies.",
+    "seoDescription": "Review Health access by app and data type, distinguish sharing from backups, and investigate a connected app’s own storage and deletion policies.",
+    "contentType": "guide",
+    "searchIntent": "iPhone Health Data Privacy: Review Access, Sharing and Copies",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/health-data-privacy-iphone",
+    "heroImageUrl": "/images/journal-archive/67cc5927b413e9010e8b7d95.jpg",
+    "heroImageAlt": "iPhone Health Data Privacy: Review Access, Sharing and Copies illustration",
+    "wordCount": 333,
+    "relatedIds": [
+      "apple-ecosystem-privacy",
+      "stored-locally-vs-processed-on-device",
+      "offline-ai-revolution"
+    ]
+  },
+  {
+    "id": "active-recall-ios",
+    "title": "Active Recall on iPhone: Build a Small, Useful Review Routine",
+    "seoTitle": "Active Recall on iPhone: Build a Small, Useful Review Routine",
+    "date": "2026.09.11",
+    "modified": "2026.11.27",
+    "readTime": "8 MIN READ",
+    "category": "Practical Guides",
+    "tags": [
+      "#study",
+      "#active-recall-ios"
+    ],
+    "excerpt": "Re-reading a textbook chapter feels productive. It rarely is. The cognitive science behind active recall shows that forcing your brain to produce an answer…",
+    "seoDescription": "Re-reading a textbook chapter feels productive. It rarely is. The cognitive science behind active recall shows that forcing your brain to produce an answer…",
+    "contentType": "guide",
+    "searchIntent": "Active Recall on iPhone: Build a Small, Useful Review Routine",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/active-recall-ios",
+    "heroImageUrl": "/images/journal-archive/1c99f68bab13c03766398e65.jpg",
+    "heroImageAlt": "Active Recall on iPhone: Build a Small, Useful Review Routine illustration",
+    "wordCount": 1634,
+    "relatedIds": [
+      "memora-vs-anki-quizlet-remnote-knowt",
+      "best-ai-flashcard-apps-pdf-notes-privacy"
+    ]
+  },
+  {
+    "id": "personal-crm-vs-contacts",
+    "title": "Personal CRM vs Contacts: Which Relationship Records Do You Need?",
+    "seoTitle": "Personal CRM vs Contacts: Which Relationship Records Do You Need?",
+    "date": "2026.09.09",
+    "modified": "2026.11.27",
+    "readTime": "10 MIN READ",
+    "category": "Practical Guides",
+    "tags": [
+      "#relationships",
+      "#personal-crm-vs-contacts"
+    ],
+    "excerpt": "A contacts app is a directory: it tells you how to reach someone. A personal CRM is a memory system: it tells you why that person matters and when to follow…",
+    "seoDescription": "A contacts app is a directory: it tells you how to reach someone. A personal CRM is a memory system: it tells you why that person matters and when to follow…",
+    "contentType": "guide",
+    "searchIntent": "Personal CRM vs Contacts: Which Relationship Records Do You Need?",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/personal-crm-vs-contacts",
+    "heroImageUrl": "/images/journal-archive/7b58a20d48097f23346e97cd.jpg",
+    "heroImageAlt": "Personal CRM vs Contacts: Which Relationship Records Do You Need? illustration",
+    "wordCount": 2160,
+    "relatedIds": [
+      "kith-vs-personal-crm-apps",
+      "best-relationship-reminder-apps-friends-family"
+    ]
+  },
+  {
+    "id": "apple-intelligence-privacy",
+    "title": "Apple Intelligence Privacy: Separate the Processing Routes",
+    "seoTitle": "Apple Intelligence Privacy: Separate the Processing Routes",
+    "date": "2026.09.08",
+    "modified": "2026.11.27",
+    "readTime": "2 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#apple-platforms",
+      "#apple-intelligence-privacy"
+    ],
+    "excerpt": "Distinguish on-device features, Private Cloud Compute and optional external AI. Check the actual feature and settings on your device.",
+    "seoDescription": "Distinguish on-device features, Private Cloud Compute and optional external AI. Check the actual feature and settings on your device.",
+    "contentType": "guide",
+    "searchIntent": "Apple Intelligence Privacy: Separate the Processing Routes",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/apple-intelligence-privacy",
+    "heroImageUrl": "/images/journal-archive/c535ce3164da9ba03c1dbc0d.jpg",
+    "heroImageAlt": "Apple Intelligence Privacy: Separate the Processing Routes illustration",
+    "wordCount": 336,
+    "relatedIds": [
+      "apple-ecosystem-privacy",
+      "stored-locally-vs-processed-on-device",
+      "offline-ai-revolution"
+    ]
+  },
+  {
+    "id": "meeting-minutes-from-audio",
+    "title": "Meeting Minutes From Audio: A Reviewable Transcription Workflow",
+    "seoTitle": "Meeting Minutes From Audio: A Reviewable Transcription Workflow",
+    "date": "2026.09.07",
+    "modified": "2026.11.27",
+    "readTime": "9 MIN READ",
+    "category": "Practical Guides",
+    "tags": [
+      "#transcription",
+      "#meeting-minutes-from-audio"
+    ],
+    "excerpt": "Yes, you can generate accurate, actionable meeting minutes from an audio recording. Expect a short summary, timestamped decisions, action items with named…",
+    "seoDescription": "Yes, you can generate accurate, actionable meeting minutes from an audio recording. Expect a short summary, timestamped decisions, action items with named…",
+    "contentType": "guide",
+    "searchIntent": "Meeting Minutes From Audio: A Reviewable Transcription Workflow",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/meeting-minutes-from-audio",
+    "heroImageUrl": "/images/journal-archive/3020cbcf37d7bf289d94977e.jpg",
+    "heroImageAlt": "Meeting Minutes From Audio: A Reviewable Transcription Workflow illustration",
+    "wordCount": 1922,
+    "relatedIds": [
+      "best-offline-transcription-apps",
+      "otter-vs-echo",
+      "meeting-notetaker-liability"
+    ]
+  },
+  {
+    "id": "app-privacy-report-iphone",
+    "title": "App Privacy Report on iPhone: Read the Signals and Their Limits",
+    "seoTitle": "App Privacy Report on iPhone: Read the Signals and Their Limits",
+    "date": "2026.09.06",
+    "modified": "2026.11.27",
+    "readTime": "2 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#apple-platforms",
+      "#app-privacy-report-iphone"
+    ],
+    "excerpt": "Use App Privacy Report to investigate permission access and contacted domains. Understand the observation window and why a clean report is not proof of privacy.",
+    "seoDescription": "Use App Privacy Report to investigate permission access and contacted domains. Understand the observation window and why a clean report is not proof of privacy.",
+    "contentType": "guide",
+    "searchIntent": "App Privacy Report on iPhone: Read the Signals and Their Limits",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/app-privacy-report-iphone",
+    "heroImageUrl": "/images/journal-archive/46595c978fe619eb0ce24a4d.jpg",
+    "heroImageAlt": "App Privacy Report on iPhone: Read the Signals and Their Limits illustration",
+    "wordCount": 344,
+    "relatedIds": [
+      "apple-ecosystem-privacy",
+      "stored-locally-vs-processed-on-device",
+      "offline-ai-revolution"
+    ]
+  },
+  {
+    "id": "calendar-privacy-ios",
+    "title": "iPhone Calendar Privacy: Accounts, Invitations and App Access",
+    "seoTitle": "iPhone Calendar Privacy: Accounts, Invitations and App Access",
+    "date": "2026.09.05",
+    "modified": "2026.11.27",
+    "readTime": "7 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#apple-platforms",
+      "#calendar-privacy-ios"
+    ],
+    "excerpt": "Lock down calendar privacy on iOS by opening Settings > Privacy & Security > Calendars and setting every untrusted app to \"None\" or \"Add Events Only,\" then…",
+    "seoDescription": "Lock down calendar privacy on iOS by opening Settings > Privacy & Security > Calendars and setting every untrusted app to \"None\" or \"Add Events Only,\" then…",
+    "contentType": "guide",
+    "searchIntent": "iPhone Calendar Privacy: Accounts, Invitations and App Access",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/calendar-privacy-ios",
+    "heroImageUrl": "/images/journal-archive/59fe05411a7639476cd1931e.jpg",
+    "heroImageAlt": "iPhone Calendar Privacy: Accounts, Invitations and App Access illustration",
+    "wordCount": 1495,
+    "relatedIds": [
+      "apple-ecosystem-privacy",
+      "stored-locally-vs-processed-on-device",
+      "offline-ai-revolution"
+    ]
+  },
+  {
+    "id": "strength-coach-privacy",
+    "title": "Strength Coach App Privacy: Training Data and Connected Services",
+    "seoTitle": "Strength Coach App Privacy: Training Data and Connected Services",
+    "date": "2026.09.04",
+    "modified": "2026.11.27",
+    "readTime": "7 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#training",
+      "#strength-coach-privacy"
+    ],
+    "excerpt": "On-device processing means the math happens on your iPhone or iPad, not on a remote server. A strength-coach app that runs inference locally uses Apple's…",
+    "seoDescription": "On-device processing means the math happens on your iPhone or iPad, not on a remote server. A strength-coach app that runs inference locally uses Apple's…",
+    "contentType": "guide",
+    "searchIntent": "Strength Coach App Privacy: Training Data and Connected Services",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/strength-coach-privacy",
+    "heroImageUrl": "/images/journal-archive/4a66499d028522d30141e89d.jpg",
+    "heroImageAlt": "Strength Coach App Privacy: Training Data and Connected Services illustration",
+    "wordCount": 1346,
+    "relatedIds": [
+      "mettle-vs-fitbod-alpha-progression-boostcamp-hevy",
+      "best-progressive-overload-apps"
+    ]
+  },
+  {
+    "id": "budgeting-for-freelancers-privacy",
+    "title": "Private Budgeting for Freelancers: Records, Forecasts and Access",
+    "seoTitle": "Private Budgeting for Freelancers: Records, Forecasts and Access",
+    "date": "2026.09.03",
+    "modified": "2026.11.27",
+    "readTime": "13 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#finance",
+      "#budgeting-for-freelancers-privacy"
+    ],
+    "excerpt": "Use percent-based set-asides, three separate bank accounts, and local-first tools or manual CSV imports instead of bank-linked apps. This structure keeps…",
+    "seoDescription": "Use percent-based set-asides, three separate bank accounts, and local-first tools or manual CSV imports instead of bank-linked apps. This structure keeps…",
+    "contentType": "guide",
+    "searchIntent": "Private Budgeting for Freelancers: Records, Forecasts and Access",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/budgeting-for-freelancers-privacy",
+    "heroImageUrl": "/images/journal-archive/cbd709f6acccda6ab9f87b77.jpg",
+    "heroImageAlt": "Private Budgeting for Freelancers: Records, Forecasts and Access illustration",
+    "wordCount": 2686,
+    "relatedIds": [
+      "finance-app-red-flags",
+      "vault-vs-ynab-monarch-copilot-actual"
+    ]
+  },
+  {
+    "id": "gym-log-privacy-ios",
+    "title": "Gym Log Privacy on iPhone: Health Permissions and Sharing",
+    "seoTitle": "Gym Log Privacy on iPhone: Health Permissions and Sharing",
+    "date": "2026.09.02",
+    "modified": "2026.11.27",
+    "readTime": "8 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#training",
+      "#gym-log-privacy-ios"
+    ],
+    "excerpt": "Most workout apps ask for an account before you've logged a single set. That's the first tell. A privacy-respecting gym log should let you start tracking…",
+    "seoDescription": "Most workout apps ask for an account before you've logged a single set. That's the first tell. A privacy-respecting gym log should let you start tracking…",
+    "contentType": "guide",
+    "searchIntent": "Gym Log Privacy on iPhone: Health Permissions and Sharing",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/gym-log-privacy-ios",
+    "heroImageUrl": "/images/journal-archive/3d99e9f7f1965193d49d1a3d.jpg",
+    "heroImageAlt": "Gym Log Privacy on iPhone: Health Permissions and Sharing illustration",
+    "wordCount": 1678,
+    "relatedIds": [
+      "mettle-vs-fitbod-alpha-progression-boostcamp-hevy",
+      "best-progressive-overload-apps"
+    ]
+  },
+  {
+    "id": "therapist-notes-privacy-ios",
+    "title": "Therapy Notes on iPhone: Personal Reflections or Clinical Records?",
+    "seoTitle": "Therapy Notes on iPhone: Personal Reflections or Clinical Records?",
+    "date": "2026.09.01",
+    "modified": "2026.11.27",
+    "readTime": "3 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#journal",
+      "#therapist-notes-privacy-ios"
+    ],
+    "excerpt": "Distinguish your own therapy reflections from a therapist’s records, decide what to capture, and check storage and sharing before using a journal.",
+    "seoDescription": "Distinguish your own therapy reflections from a therapist’s records, decide what to capture, and check storage and sharing before using a journal.",
+    "contentType": "guide",
+    "searchIntent": "Therapy Notes on iPhone: Personal Reflections or Clinical Records?",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/therapist-notes-privacy-ios",
+    "heroImageUrl": "/images/journal-archive/3b436a1be36774793d9ef1bf.jpg",
+    "heroImageAlt": "Therapy Notes on iPhone: Personal Reflections or Clinical Records? illustration",
+    "wordCount": 516,
+    "relatedIds": [
+      "private-ai-journal-guide",
+      "cove-vs-day-one-rosebud-stoic-mindsera"
+    ]
+  },
+  {
+    "id": "podcast-transcription-privacy",
+    "title": "Podcast Transcription Privacy: Guests, Files and Publication",
+    "seoTitle": "Podcast Transcription Privacy: Guests, Files and Publication",
+    "date": "2026.08.31",
+    "modified": "2026.11.27",
+    "readTime": "11 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#transcription",
+      "#podcast-transcription-privacy"
+    ],
+    "excerpt": "Every cloud transcription workflow follows roughly the same path: you upload a file, it moves to a remote server for processing, and a transcript comes back…",
+    "seoDescription": "Every cloud transcription workflow follows roughly the same path: you upload a file, it moves to a remote server for processing, and a transcript comes back…",
+    "contentType": "guide",
+    "searchIntent": "Podcast Transcription Privacy: Guests, Files and Publication",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/podcast-transcription-privacy",
+    "heroImageUrl": "/images/journal-archive/6753ced351dba092c6cc2cc0.jpg",
+    "heroImageAlt": "Podcast Transcription Privacy: Guests, Files and Publication illustration",
+    "wordCount": 2382,
+    "relatedIds": [
+      "best-offline-transcription-apps",
+      "otter-vs-echo",
+      "meeting-notetaker-liability"
+    ]
+  },
+  {
+    "id": "task-manager-privacy-ios",
+    "title": "Task Manager Privacy on iPhone: Records, Sync and Shared Work",
+    "seoTitle": "Task Manager Privacy on iPhone: Records, Sync and Shared Work",
+    "date": "2026.08.30",
+    "modified": "2026.11.27",
+    "readTime": "2 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#tasks",
+      "#task-manager-privacy-ios"
+    ],
+    "excerpt": "Check task content, notification previews, permissions, sync and exports. Evaluate encryption and recovery from documentation rather than security labels.",
+    "seoDescription": "Check task content, notification previews, permissions, sync and exports. Evaluate encryption and recovery from documentation rather than security labels.",
+    "contentType": "guide",
+    "searchIntent": "Task Manager Privacy on iPhone: Records, Sync and Shared Work",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/task-manager-privacy-ios",
+    "heroImageUrl": "/images/journal-archive/2c353c6648f15b4cb0ecdf98.jpg",
+    "heroImageAlt": "Task Manager Privacy on iPhone: Records, Sync and Shared Work illustration",
+    "wordCount": 355,
+    "relatedIds": [
+      "molehill-vs-goblin-tools-tiimo-structured-todoist",
+      "best-ai-task-breakdown-apps"
+    ]
+  },
+  {
+    "id": "barcode-privacy-iphone",
+    "title": "iPhone Barcode Privacy: Local Decoding and Online Lookups",
+    "seoTitle": "iPhone Barcode Privacy: Local Decoding and Online Lookups",
+    "date": "2026.08.29",
+    "modified": "2026.11.27",
+    "readTime": "7 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#inventory",
+      "#barcode-privacy-iphone"
+    ],
+    "excerpt": "Use the built-in iPhone Camera or Control Center scanner, never a random third-party app, and let it show you the destination before you tap anything.…",
+    "seoDescription": "Use the built-in iPhone Camera or Control Center scanner, never a random third-party app, and let it show you the destination before you tap anything.…",
+    "contentType": "guide",
+    "searchIntent": "iPhone Barcode Privacy: Local Decoding and Online Lookups",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/barcode-privacy-iphone",
+    "heroImageUrl": "/images/journal-archive/c258736e8b1b43e956562ead.jpg",
+    "heroImageAlt": "iPhone Barcode Privacy: Local Decoding and Online Lookups illustration",
+    "wordCount": 1498,
+    "relatedIds": [
+      "trove-vs-home-inventory-apps",
+      "best-home-inventory-apps-insurance-privacy"
+    ]
+  },
+  {
+    "id": "stop-apps-tracking-iphone",
+    "title": "How to Stop Apps Tracking Your iPhone Right Now",
+    "seoTitle": "How to Stop Apps Tracking Your iPhone Right Now",
+    "date": "2026.08.28",
+    "modified": "2026.11.27",
+    "readTime": "10 MIN READ",
+    "category": "Practical Guides",
+    "tags": [
+      "#apple-platforms",
+      "#stop-apps-tracking-iphone"
+    ],
+    "excerpt": "Turn off Settings, then Privacy & Security, then Tracking, then switch off \"Allow Apps to Request to Track.\" This treats every app as though you already…",
+    "seoDescription": "Turn off Settings, then Privacy & Security, then Tracking, then switch off \"Allow Apps to Request to Track.\" This treats every app as though you already…",
+    "contentType": "guide",
+    "searchIntent": "How to Stop Apps Tracking Your iPhone Right Now",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/stop-apps-tracking-iphone",
+    "heroImageUrl": "/images/journal-archive/e1c3032250aab16d39b33fbf.jpg",
+    "heroImageAlt": "How to Stop Apps Tracking Your iPhone Right Now illustration",
+    "wordCount": 2163,
+    "relatedIds": [
+      "apple-ecosystem-privacy",
+      "stored-locally-vs-processed-on-device",
+      "offline-ai-revolution"
+    ]
+  },
+  {
+    "id": "iphone-privacy-settings",
+    "title": "The iPhone Privacy Settings That Actually Matter in 2026",
+    "seoTitle": "The iPhone Privacy Settings That Actually Matter in 2026",
+    "date": "2026.08.27",
+    "modified": "2026.11.27",
+    "readTime": "12 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#apple-platforms",
+      "#iphone-privacy-settings"
+    ],
+    "excerpt": "Five changes protect you more than all the others combined: turn on two-factor authentication and switch to a custom alphanumeric passcode, open Settings >…",
+    "seoDescription": "Five changes protect you more than all the others combined: turn on two-factor authentication and switch to a custom alphanumeric passcode, open Settings >…",
+    "contentType": "guide",
+    "searchIntent": "The iPhone Privacy Settings That Actually Matter in 2026",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/iphone-privacy-settings",
+    "heroImageUrl": "/images/journal-archive/32a8785ffd5bb751290642d7.jpg",
+    "heroImageAlt": "The iPhone Privacy Settings That Actually Matter in 2026 illustration",
+    "wordCount": 2585,
+    "relatedIds": [
+      "apple-ecosystem-privacy",
+      "stored-locally-vs-processed-on-device",
+      "offline-ai-revolution"
+    ]
+  },
+  {
+    "id": "personal-crm-privacy-ios",
+    "title": "Personal CRM Privacy on iPhone: Notes, Contacts and Connections",
+    "seoTitle": "Personal CRM Privacy on iPhone: Notes, Contacts and Connections",
+    "date": "2026.08.26",
+    "modified": "2026.11.27",
+    "readTime": "9 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#relationships",
+      "#personal-crm-privacy-ios"
+    ],
+    "excerpt": "An on-device personal CRM with optional iCloud-only sync gives iPhone users the strongest privacy posture available in this category today.",
+    "seoDescription": "An on-device personal CRM with optional iCloud-only sync gives iPhone users the strongest privacy posture available in this category today.",
+    "contentType": "guide",
+    "searchIntent": "Personal CRM Privacy on iPhone: Notes, Contacts and Connections",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/personal-crm-privacy-ios",
+    "heroImageUrl": "/images/journal-archive/07342506c4afa557123f3bcc.jpg",
+    "heroImageAlt": "Personal CRM Privacy on iPhone: Notes, Contacts and Connections illustration",
+    "wordCount": 1814,
+    "relatedIds": [
+      "kith-vs-personal-crm-apps",
+      "best-relationship-reminder-apps-friends-family"
+    ]
+  },
+  {
+    "id": "gratitude-journal-privacy",
+    "title": "Keeping a Gratitude Journal Private: What Actually Protects Your Entries",
+    "seoTitle": "Keeping a Gratitude Journal Private: What Actually Protects Your Entries",
+    "date": "2026.08.25",
+    "modified": "2026.11.27",
+    "readTime": "7 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#journal",
+      "#gratitude-journal-privacy"
+    ],
+    "excerpt": "The most private way to keep a gratitude journal is an app with no account requirement, on-device or private iCloud storage, and a documented refusal to…",
+    "seoDescription": "The most private way to keep a gratitude journal is an app with no account requirement, on-device or private iCloud storage, and a documented refusal to…",
+    "contentType": "guide",
+    "searchIntent": "Keeping a Gratitude Journal Private: What Actually Protects Your Entries",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/gratitude-journal-privacy",
+    "heroImageUrl": "/images/journal-archive/b74fee1d5a8ebed97048f56c.jpg",
+    "heroImageAlt": "Keeping a Gratitude Journal Private: What Actually Protects Your Entries illustration",
+    "wordCount": 1425,
+    "relatedIds": [
+      "private-ai-journal-guide",
+      "cove-vs-day-one-rosebud-stoic-mindsera"
+    ]
+  },
+  {
+    "id": "journal-privacy-ios",
+    "title": "Are Your iOS Journal Entries Actually Private?",
+    "seoTitle": "Are Your iOS Journal Entries Actually Private?",
+    "date": "2026.08.24",
+    "modified": "2026.11.27",
+    "readTime": "6 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#journal",
+      "#journal-privacy-ios"
+    ],
+    "excerpt": "Yes. Apple's Journal app encrypts entries on your device, and syncs them through end-to-end encryption in iCloud once your Apple ID meets Apple's security…",
+    "seoDescription": "Yes. Apple's Journal app encrypts entries on your device, and syncs them through end-to-end encryption in iCloud once your Apple ID meets Apple's security…",
+    "contentType": "guide",
+    "searchIntent": "Are Your iOS Journal Entries Actually Private?",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/journal-privacy-ios",
+    "heroImageUrl": "/images/journal-archive/04390b0101757f10b38c234c.jpg",
+    "heroImageAlt": "Are Your iOS Journal Entries Actually Private? illustration",
+    "wordCount": 1226,
+    "relatedIds": [
+      "private-ai-journal-guide",
+      "cove-vs-day-one-rosebud-stoic-mindsera"
+    ]
+  },
+  {
+    "id": "closet-app-privacy",
+    "title": "Closet App Privacy: Check Photos, Profiles and Recommendations",
+    "seoTitle": "Closet App Privacy: Check Photos, Profiles and Recommendations",
+    "date": "2026.08.23",
+    "modified": "2026.11.27",
+    "readTime": "6 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#wardrobe",
+      "#closet-app-privacy"
+    ],
+    "excerpt": "Whether a closet app is safe to use depends entirely on which features you turn on. Local-only wardrobe storage carries low risk. Anything involving AI…",
+    "seoDescription": "Whether a closet app is safe to use depends entirely on which features you turn on. Local-only wardrobe storage carries low risk. Anything involving AI…",
+    "contentType": "guide",
+    "searchIntent": "Closet App Privacy: Check Photos, Profiles and Recommendations",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/closet-app-privacy",
+    "heroImageUrl": "/images/journal-archive/180ba52437a14303eea49373.jpg",
+    "heroImageAlt": "Closet App Privacy: Check Photos, Profiles and Recommendations illustration",
+    "wordCount": 1320,
+    "relatedIds": [
+      "wove-vs-stylebook-whering-indyx-acloset",
+      "best-digital-wardrobe-apps"
+    ]
+  },
+  {
+    "id": "journal-vs-notes-app",
+    "title": "Journal vs Notes App: Which Fits Your Daily Habit?",
+    "seoTitle": "Journal vs Notes App: Which Fits Your Daily Habit?",
+    "date": "2026.08.22",
+    "modified": "2026.11.27",
+    "readTime": "7 MIN READ",
+    "category": "Practical Guides",
+    "tags": [
+      "#journal",
+      "#journal-vs-notes-app"
+    ],
+    "excerpt": "Choose a notes app when your goal is capturing and reusing information. Choose a journaling app when your goal is reflection and building a record of your…",
+    "seoDescription": "Choose a notes app when your goal is capturing and reusing information. Choose a journaling app when your goal is reflection and building a record of your…",
+    "contentType": "guide",
+    "searchIntent": "Journal vs Notes App: Which Fits Your Daily Habit?",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/journal-vs-notes-app",
+    "heroImageUrl": "/images/journal-archive/ca9f562fa82b22cdfaa861a2.jpg",
+    "heroImageAlt": "Journal vs Notes App: Which Fits Your Daily Habit? illustration",
+    "wordCount": 1386,
+    "relatedIds": [
+      "private-ai-journal-guide",
+      "cove-vs-day-one-rosebud-stoic-mindsera"
+    ]
+  },
+  {
+    "id": "on-device-vs-cloud-ai",
+    "title": "On-Device vs Cloud AI for Developers: A Workload Guide",
+    "seoTitle": "On-Device vs Cloud AI for Developers: A Workload Guide",
+    "date": "2026.08.21",
+    "modified": "2026.11.27",
+    "readTime": "9 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#apple-platforms",
+      "#on-device-vs-cloud-ai"
+    ],
+    "excerpt": "There is no single winner. Pick on-device processing for privacy-sensitive, low-latency tasks, and pick cloud infrastructure for frontier-scale reasoning…",
+    "seoDescription": "There is no single winner. Pick on-device processing for privacy-sensitive, low-latency tasks, and pick cloud infrastructure for frontier-scale reasoning…",
+    "contentType": "guide",
+    "searchIntent": "On-Device vs Cloud AI for Developers: A Workload Guide",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/on-device-vs-cloud-ai",
+    "heroImageUrl": "/images/journal-archive/8e08eb447270374f93b0272a.jpg",
+    "heroImageAlt": "On-Device vs Cloud AI for Developers: A Workload Guide illustration",
+    "wordCount": 1953,
+    "relatedIds": [
+      "apple-ecosystem-privacy",
+      "stored-locally-vs-processed-on-device",
+      "offline-ai-revolution"
+    ]
+  },
+  {
+    "id": "app-tracking-transparency",
+    "title": "App Tracking Transparency: A Developer's Implementation Guide",
+    "seoTitle": "App Tracking Transparency: A Developer's Implementation Guide",
+    "date": "2026.08.20",
+    "modified": "2026.11.27",
+    "readTime": "9 MIN READ",
+    "category": "Practical Guides",
+    "tags": [
+      "#apple-platforms",
+      "#app-tracking-transparency"
+    ],
+    "excerpt": "App Tracking Transparency (ATT) is Apple's framework requiring apps to request explicit permission before linking a user's data with data from other…",
+    "seoDescription": "App Tracking Transparency (ATT) is Apple's framework requiring apps to request explicit permission before linking a user's data with data from other…",
+    "contentType": "guide",
+    "searchIntent": "App Tracking Transparency: A Developer's Implementation Guide",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/app-tracking-transparency",
+    "heroImageUrl": "/images/journal-archive/d0829dd2601b5e6c8ddfdf92.jpg",
+    "heroImageAlt": "App Tracking Transparency: A Developer's Implementation Guide illustration",
+    "wordCount": 1768,
+    "relatedIds": [
+      "apple-ecosystem-privacy",
+      "stored-locally-vs-processed-on-device",
+      "offline-ai-revolution"
+    ]
+  },
+  {
+    "id": "offline-first-apps-meaning",
+    "title": "Offline-First Apps: What the Term Does and Does Not Promise",
+    "seoTitle": "Offline-First Apps: What the Term Does and Does Not Promise",
+    "date": "2026.08.19",
+    "modified": "2026.11.27",
+    "readTime": "14 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#apple-platforms",
+      "#offline-first-apps-meaning"
+    ],
+    "excerpt": "Offline-first apps, in the sense that matters for privacy-conscious Apple users, are on-device AI tools that keep processing and sensitive inputs local by…",
+    "seoDescription": "Offline-first apps, in the sense that matters for privacy-conscious Apple users, are on-device AI tools that keep processing and sensitive inputs local by…",
+    "contentType": "guide",
+    "searchIntent": "Offline-First Apps: What the Term Does and Does Not Promise",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/offline-first-apps-meaning",
+    "heroImageUrl": "/images/journal-archive/97c50b9ed0b1f5c7e1701e86.jpg",
+    "heroImageAlt": "Offline-First Apps: What the Term Does and Does Not Promise illustration",
+    "wordCount": 2921,
+    "relatedIds": [
+      "apple-ecosystem-privacy",
+      "stored-locally-vs-processed-on-device",
+      "offline-ai-revolution"
+    ]
+  },
+  {
+    "id": "apple-relay-vs-vpn",
+    "title": "Apple Private Relay vs VPN: Which One Should You Use?",
+    "seoTitle": "Apple Private Relay vs VPN: Which One Should You Use?",
+    "date": "2026.08.18",
+    "modified": "2026.11.27",
+    "readTime": "10 MIN READ",
+    "category": "Practical Guides",
+    "tags": [
+      "#apple-platforms",
+      "#apple-relay-vs-vpn"
+    ],
+    "excerpt": "Use iCloud Private Relay for everyday Safari privacy on Apple devices, and use a VPN when you need device-wide encryption, country-level location spoofing…",
+    "seoDescription": "Use iCloud Private Relay for everyday Safari privacy on Apple devices, and use a VPN when you need device-wide encryption, country-level location spoofing…",
+    "contentType": "guide",
+    "searchIntent": "Apple Private Relay vs VPN: Which One Should You Use?",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/apple-relay-vs-vpn",
+    "heroImageUrl": "/images/journal-archive/b743cce39a58b59e0dcd1f54.jpg",
+    "heroImageAlt": "Apple Private Relay vs VPN: Which One Should You Use? illustration",
+    "wordCount": 2063,
+    "relatedIds": [
+      "apple-ecosystem-privacy",
+      "stored-locally-vs-processed-on-device",
+      "offline-ai-revolution"
+    ]
+  },
+  {
+    "id": "apple-neural-engine-explained",
+    "title": "Apple Neural Engine: Workloads, Hardware and Privacy Boundaries",
+    "seoTitle": "Apple Neural Engine: Workloads, Hardware and Privacy Boundaries",
+    "date": "2026.08.17",
+    "modified": "2026.11.27",
+    "readTime": "14 MIN READ",
+    "category": "Practical Guides",
+    "tags": [
+      "#apple-platforms",
+      "#apple-neural-engine-explained"
+    ],
+    "excerpt": "The ANE doesn't work in isolation, and it doesn't work with just any app. Developers reach it through Core ML, Apple's supported machine learning framework…",
+    "seoDescription": "The ANE doesn't work in isolation, and it doesn't work with just any app. Developers reach it through Core ML, Apple's supported machine learning framework…",
+    "contentType": "guide",
+    "searchIntent": "Apple Neural Engine: Workloads, Hardware and Privacy Boundaries",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/apple-neural-engine-explained",
+    "heroImageUrl": "/images/journal-archive/281ee43390a210a4a59f0b30.jpg",
+    "heroImageAlt": "Apple Neural Engine: Workloads, Hardware and Privacy Boundaries illustration",
+    "wordCount": 3030,
+    "relatedIds": [
+      "apple-ecosystem-privacy",
+      "stored-locally-vs-processed-on-device",
+      "offline-ai-revolution"
+    ]
+  },
+  {
+    "id": "disable-app-internet-iphone",
+    "title": "Disable an iPhone App’s Internet Access: Know Each Control’s Limits",
+    "seoTitle": "Disable an iPhone App’s Internet Access: Know Each Control’s Limits",
+    "date": "2026.08.16",
+    "modified": "2026.11.27",
+    "readTime": "2 MIN READ",
+    "category": "Practical Guides",
+    "tags": [
+      "#apple-platforms",
+      "#disable-app-internet-iphone"
+    ],
+    "excerpt": "A cellular-data toggle does not block Wi-Fi. Compare device-wide disconnection, app settings and managed filtering without assuming a privacy guarantee.",
+    "seoDescription": "A cellular-data toggle does not block Wi-Fi. Compare device-wide disconnection, app settings and managed filtering without assuming a privacy guarantee.",
+    "contentType": "guide",
+    "searchIntent": "Disable an iPhone App’s Internet Access: Know Each Control’s Limits",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/disable-app-internet-iphone",
+    "heroImageUrl": "/images/journal-archive/69b93bf9845814ed74e746db.jpg",
+    "heroImageAlt": "Disable an iPhone App’s Internet Access: Know Each Control’s Limits illustration",
+    "wordCount": 357,
+    "relatedIds": [
+      "apple-ecosystem-privacy",
+      "stored-locally-vs-processed-on-device",
+      "offline-ai-revolution"
+    ]
+  },
+  {
+    "id": "dictation-privacy-ios",
+    "title": "iPhone Dictation Privacy: Follow the Text After Speech Recognition",
+    "seoTitle": "iPhone Dictation Privacy: Follow the Text After Speech Recognition",
+    "date": "2026.08.15",
+    "modified": "2026.11.27",
+    "readTime": "2 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#transcription",
+      "#dictation-privacy-ios"
+    ],
+    "excerpt": "Check the actual dictation route, destination app, optional AI and sharing path. Local speech recognition is only one part of a private workflow.",
+    "seoDescription": "Check the actual dictation route, destination app, optional AI and sharing path. Local speech recognition is only one part of a private workflow.",
+    "contentType": "guide",
+    "searchIntent": "iPhone Dictation Privacy: Follow the Text After Speech Recognition",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/dictation-privacy-ios",
+    "heroImageUrl": "/images/journal-archive/9783b96ed248faf5b355b699.jpg",
+    "heroImageAlt": "iPhone Dictation Privacy: Follow the Text After Speech Recognition illustration",
+    "wordCount": 328,
+    "relatedIds": [
+      "best-offline-transcription-apps",
+      "otter-vs-echo",
+      "meeting-notetaker-liability"
+    ]
+  },
+  {
+    "id": "app-privacy-labels-explained",
+    "title": "App Privacy Labels Explained: What Users and Developers Need to Know",
+    "seoTitle": "App Privacy Labels Explained: What Users and Developers Need to Know",
+    "date": "2026.08.14",
+    "modified": "2026.11.27",
+    "readTime": "15 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#apple-platforms",
+      "#app-privacy-labels-explained"
+    ],
+    "excerpt": "Apple's App Privacy labels, sometimes called privacy nutrition labels, give you a standardized, developer-reported summary of what an app collects, whether…",
+    "seoDescription": "Apple's App Privacy labels, sometimes called privacy nutrition labels, give you a standardized, developer-reported summary of what an app collects, whether…",
+    "contentType": "guide",
+    "searchIntent": "App Privacy Labels Explained: What Users and Developers Need to Know",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/app-privacy-labels-explained",
+    "heroImageUrl": "/images/journal-archive/9185d96c218a2cc9a103719e.jpg",
+    "heroImageAlt": "App Privacy Labels Explained: What Users and Developers Need to Know illustration",
+    "wordCount": 3112,
+    "relatedIds": [
+      "apple-ecosystem-privacy",
+      "stored-locally-vs-processed-on-device",
+      "offline-ai-revolution"
+    ]
+  },
+  {
+    "id": "medical-dictation-iphone",
+    "title": "Medical Dictation on iPhone: Personal Notes vs Clinical Records",
+    "seoTitle": "Medical Dictation on iPhone: Personal Notes vs Clinical Records",
+    "date": "2026.08.13",
+    "modified": "2026.11.27",
+    "readTime": "3 MIN READ",
+    "category": "Practical Guides",
+    "tags": [
+      "#transcription",
+      "#medical-dictation-iphone"
+    ],
+    "excerpt": "Prepare personal appointment notes, check important terms, and choose a sharing path. Clinical documentation needs a separately approved workflow.",
+    "seoDescription": "Prepare personal appointment notes, check important terms, and choose a sharing path. Clinical documentation needs a separately approved workflow.",
+    "contentType": "guide",
+    "searchIntent": "Medical Dictation on iPhone: Personal Notes vs Clinical Records",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/medical-dictation-iphone",
+    "heroImageUrl": "/images/journal-archive/927114f69d29aea72ed676d6.jpg",
+    "heroImageAlt": "Medical Dictation on iPhone: Personal Notes vs Clinical Records illustration",
+    "wordCount": 492,
+    "relatedIds": [
+      "best-offline-transcription-apps",
+      "otter-vs-echo",
+      "meeting-notetaker-liability"
+    ]
+  },
+  {
+    "id": "on-device-ai-explained",
+    "title": "On-Device AI Explained: A Privacy-First Developer Guide",
+    "seoTitle": "On-Device AI Explained: A Privacy-First Developer Guide",
+    "date": "2026.08.12",
+    "modified": "2026.11.27",
+    "readTime": "16 MIN READ",
+    "category": "Practical Guides",
+    "tags": [
+      "#apple-platforms",
+      "#on-device-ai-explained"
+    ],
+    "excerpt": "On-device AI runs inference directly on the user's hardware rather than in a remote data center, and it's the right architectural choice in three specific…",
+    "seoDescription": "On-device AI runs inference directly on the user's hardware rather than in a remote data center, and it's the right architectural choice in three specific…",
+    "contentType": "guide",
+    "searchIntent": "On-Device AI Explained: A Privacy-First Developer Guide",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/on-device-ai-explained",
+    "heroImageUrl": "/images/journal-archive/f90ace49dab39458a99f2af5.jpg",
+    "heroImageAlt": "On-Device AI Explained: A Privacy-First Developer Guide illustration",
+    "wordCount": 3453,
+    "relatedIds": [
+      "apple-ecosystem-privacy",
+      "stored-locally-vs-processed-on-device",
+      "offline-ai-revolution"
+    ]
+  },
+  {
+    "id": "delete-app-data-ios",
+    "title": "How to Delete App Data on iOS and Free Up Storage",
+    "seoTitle": "How to Delete App Data on iOS and Free Up Storage",
+    "date": "2026.08.11",
+    "modified": "2026.11.27",
+    "readTime": "9 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#apple-platforms",
+      "#delete-app-data-ios"
+    ],
+    "excerpt": "Delete App removes the application and its associated local app data; Offload App preserves documents and data for reinstallation. Neither establishes…",
+    "seoDescription": "Delete App removes the application and its associated local app data; Offload App preserves documents and data for reinstallation. Neither establishes…",
+    "contentType": "guide",
+    "searchIntent": "How to Delete App Data on iOS and Free Up Storage",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/delete-app-data-ios",
+    "heroImageUrl": "/images/journal-archive/5c0090c0702b924790370df5.jpg",
+    "heroImageAlt": "How to Delete App Data on iOS and Free Up Storage illustration",
+    "wordCount": 1909,
+    "relatedIds": [
+      "apple-ecosystem-privacy",
+      "stored-locally-vs-processed-on-device",
+      "offline-ai-revolution"
+    ]
+  },
+  {
+    "id": "capsule-wardrobe-guide",
+    "title": "Your Complete Capsule Wardrobe Guide for Beginners",
+    "seoTitle": "Your Complete Capsule Wardrobe Guide for Beginners",
+    "date": "2026.08.10",
+    "modified": "2026.11.27",
+    "readTime": "13 MIN READ",
+    "category": "Practical Guides",
+    "tags": [
+      "#wardrobe",
+      "#capsule-wardrobe-guide"
+    ],
+    "excerpt": "A capsule wardrobe is a small, intentional collection of versatile pieces that mix and match to produce far more outfits than their count suggests. The core…",
+    "seoDescription": "A capsule wardrobe is a small, intentional collection of versatile pieces that mix and match to produce far more outfits than their count suggests. The core…",
+    "contentType": "guide",
+    "searchIntent": "Your Complete Capsule Wardrobe Guide for Beginners",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/capsule-wardrobe-guide",
+    "heroImageUrl": "/images/journal-archive/9cf46407c2ba107babe6669b.jpg",
+    "heroImageAlt": "Your Complete Capsule Wardrobe Guide for Beginners illustration",
+    "wordCount": 2795,
+    "relatedIds": [
+      "wove-vs-stylebook-whering-indyx-acloset",
+      "best-digital-wardrobe-apps"
+    ]
+  },
+  {
+    "id": "ai-privacy-iphone",
+    "title": "AI Privacy on iPhone: Choose the Feature and Map the Data",
+    "seoTitle": "AI Privacy on iPhone: Choose the Feature and Map the Data",
+    "date": "2026.08.09",
+    "modified": "2026.11.27",
+    "readTime": "2 MIN READ",
+    "category": "Privacy",
+    "tags": [
+      "#apple-platforms",
+      "#ai-privacy-iphone"
+    ],
+    "excerpt": "Review an AI app’s inputs, model, storage and optional connections. Distinguish local inference from a claim that the whole workflow stays offline.",
+    "seoDescription": "Review an AI app’s inputs, model, storage and optional connections. Distinguish local inference from a claim that the whole workflow stays offline.",
+    "contentType": "guide",
+    "searchIntent": "AI Privacy on iPhone: Choose the Feature and Map the Data",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/ai-privacy-iphone",
+    "heroImageUrl": "/images/journal-archive/912e2c605471e2565cb7555e.jpg",
+    "heroImageAlt": "AI Privacy on iPhone: Choose the Feature and Map the Data illustration",
+    "wordCount": 347,
+    "relatedIds": [
+      "apple-ecosystem-privacy",
+      "stored-locally-vs-processed-on-device",
+      "offline-ai-revolution"
+    ]
+  },
+  {
+    "id": "apple-notes-alternatives",
+    "title": "Apple Notes Alternatives for Writing, Local Files and Private Journaling",
+    "seoTitle": "Apple Notes Alternatives for Writing, Local Files and Private Journaling",
+    "date": "2026.08.08",
+    "modified": "2026.11.27",
+    "readTime": "3 MIN READ",
+    "category": "App Comparisons",
+    "tags": [
+      "#apple-platforms",
+      "#apple-notes-alternatives"
+    ],
+    "excerpt": "Compare Bear, Obsidian and a focused journal workflow with Apple Notes. Test attachments, export and sync before moving an archive.",
+    "seoDescription": "Compare Bear, Obsidian and a focused journal workflow with Apple Notes. Test attachments, export and sync before moving an archive.",
+    "contentType": "comparison",
+    "searchIntent": "Apple Notes Alternatives for Writing, Local Files and Private Journaling",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/apple-notes-alternatives",
+    "heroImageUrl": "/images/journal-archive/c9edffaa736899a2c7578570.jpg",
+    "heroImageAlt": "Apple Notes Alternatives for Writing, Local Files and Private Journaling illustration",
+    "wordCount": 521,
+    "relatedIds": [
+      "apple-ecosystem-privacy",
+      "stored-locally-vs-processed-on-device",
+      "offline-ai-revolution"
+    ]
+  },
+  {
+    "id": "capsule-wardrobe-app",
+    "title": "Capsule Wardrobe Apps: Compare Cataloging, Outfits and Sharing",
+    "seoTitle": "Capsule Wardrobe Apps: Compare Cataloging, Outfits and Sharing",
+    "date": "2026.08.07",
+    "modified": "2026.11.27",
+    "readTime": "2 MIN READ",
+    "category": "App Comparisons",
+    "tags": [
+      "#wardrobe",
+      "#capsule-wardrobe-app"
+    ],
+    "excerpt": "Choose a capsule wardrobe app by catalog effort, outfit planning and photo handling. Compare current options and understand Wove’s development status.",
+    "seoDescription": "Choose a capsule wardrobe app by catalog effort, outfit planning and photo handling. Compare current options and understand Wove’s development status.",
+    "contentType": "comparison",
+    "searchIntent": "Capsule Wardrobe Apps: Compare Cataloging, Outfits and Sharing",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/capsule-wardrobe-app",
+    "heroImageUrl": "/images/journal-archive/a46d838a1fa92f95c5cf0bc3.jpg",
+    "heroImageAlt": "Capsule Wardrobe Apps: Compare Cataloging, Outfits and Sharing illustration",
+    "wordCount": 382,
+    "relatedIds": [
+      "wove-vs-stylebook-whering-indyx-acloset",
+      "best-digital-wardrobe-apps"
+    ]
+  },
+  {
+    "id": "fitbod-alternatives",
+    "title": "Fitbod Alternatives: Workout Generators, Programs and Training Logs",
+    "seoTitle": "Fitbod Alternatives: Workout Generators, Programs and Training Logs",
+    "date": "2026.08.06",
+    "modified": "2026.11.27",
+    "readTime": "3 MIN READ",
+    "category": "App Comparisons",
+    "tags": [
+      "#training",
+      "#fitbod-alternatives"
+    ],
+    "excerpt": "Compare Hevy, Boostcamp and Fitbod by the work you want the app to do. Mettle is an in-development option, not a shipping replacement.",
+    "seoDescription": "Compare Hevy, Boostcamp and Fitbod by the work you want the app to do. Mettle is an in-development option, not a shipping replacement.",
+    "contentType": "comparison",
+    "searchIntent": "Fitbod Alternatives: Workout Generators, Programs and Training Logs",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/fitbod-alternatives",
+    "heroImageUrl": "/images/journal-archive/e65078d2a8392277b37486cc.jpg",
+    "heroImageAlt": "Fitbod Alternatives: Workout Generators, Programs and Training Logs illustration",
+    "wordCount": 533,
+    "relatedIds": [
+      "mettle-vs-fitbod-alpha-progression-boostcamp-hevy",
+      "best-progressive-overload-apps"
+    ]
+  },
+  {
+    "id": "todoist-alternatives",
+    "title": "Best Todoist Alternatives in 2026: Pick the Right App Fast",
+    "seoTitle": "Best Todoist Alternatives in 2026: Pick the Right App Fast",
+    "date": "2026.08.05",
+    "modified": "2026.11.27",
+    "readTime": "14 MIN READ",
+    "category": "App Comparisons",
+    "tags": [
+      "#tasks",
+      "#todoist-alternatives"
+    ],
+    "excerpt": "The single most important decision is whether you need a personal task manager or a team project platform. Mixing those two categories up wastes weeks of…",
+    "seoDescription": "The single most important decision is whether you need a personal task manager or a team project platform. Mixing those two categories up wastes weeks of…",
+    "contentType": "comparison",
+    "searchIntent": "Best Todoist Alternatives in 2026: Pick the Right App Fast",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/todoist-alternatives",
+    "heroImageUrl": "/images/journal-archive/f98218a90098569b6be72bcf.jpg",
+    "heroImageAlt": "Best Todoist Alternatives in 2026: Pick the Right App Fast illustration",
+    "wordCount": 2972,
+    "relatedIds": [
+      "molehill-vs-goblin-tools-tiimo-structured-todoist",
+      "best-ai-task-breakdown-apps"
+    ]
+  },
+  {
+    "id": "anki-alternatives",
+    "title": "Anki Alternatives: Keep Your Study Workflow and Check What Transfers",
+    "seoTitle": "Anki Alternatives: Keep Your Study Workflow and Check What Transfers",
+    "date": "2026.08.04",
+    "modified": "2026.11.27",
+    "readTime": "3 MIN READ",
+    "category": "App Comparisons",
+    "tags": [
+      "#study",
+      "#anki-alternatives"
+    ],
+    "excerpt": "Compare Memora, RemNote and Quizlet when Anki no longer fits. Separate card content, media and review history before changing apps.",
+    "seoDescription": "Compare Memora, RemNote and Quizlet when Anki no longer fits. Separate card content, media and review history before changing apps.",
+    "contentType": "comparison",
+    "searchIntent": "Anki Alternatives: Keep Your Study Workflow and Check What Transfers",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/anki-alternatives",
+    "heroImageUrl": "/images/journal-archive/8151e9ffa514b94ab38bb3a6.jpg",
+    "heroImageAlt": "Anki Alternatives: Keep Your Study Workflow and Check What Transfers illustration",
+    "wordCount": 519,
+    "relatedIds": [
+      "memora-vs-anki-quizlet-remnote-knowt",
+      "best-ai-flashcard-apps-pdf-notes-privacy"
+    ]
+  },
+  {
+    "id": "mint-alternatives",
+    "title": "Mint Alternatives: Rebuild Your Budget Without Losing the Archive",
+    "seoTitle": "Mint Alternatives: Rebuild Your Budget Without Losing the Archive",
+    "date": "2026.08.03",
+    "modified": "2026.11.27",
+    "readTime": "2 MIN READ",
+    "category": "App Comparisons",
+    "tags": [
+      "#finance",
+      "#mint-alternatives"
+    ],
+    "excerpt": "Choose a Mint replacement by budgeting method, data connections and export needs. Preserve old records and distinguish available apps from development previews.",
+    "seoDescription": "Choose a Mint replacement by budgeting method, data connections and export needs. Preserve old records and distinguish available apps from development previews.",
+    "contentType": "comparison",
+    "searchIntent": "Mint Alternatives: Rebuild Your Budget Without Losing the Archive",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/mint-alternatives",
+    "heroImageUrl": "/images/journal-archive/52bd9078ad996f13679a3a10.jpg",
+    "heroImageAlt": "Mint Alternatives: Rebuild Your Budget Without Losing the Archive illustration",
+    "wordCount": 394,
+    "relatedIds": [
+      "finance-app-red-flags",
+      "vault-vs-ynab-monarch-copilot-actual"
+    ]
+  },
+  {
+    "id": "best-mac-transcription-app",
+    "title": "Mac Transcription Apps: Compare Local Files, Meetings and Review Work",
+    "seoTitle": "Mac Transcription Apps: Compare Local Files, Meetings and Review Work",
+    "date": "2026.08.02",
+    "modified": "2026.11.27",
+    "readTime": "2 MIN READ",
+    "category": "App Comparisons",
+    "tags": [
+      "#transcription",
+      "#best-mac-transcription-app"
+    ],
+    "excerpt": "Compare Echo Chamber, MacWhisper, Aiko, Otter and Rev by the work you need to do. Test your own audio and check each processing mode.",
+    "seoDescription": "Compare Echo Chamber, MacWhisper, Aiko, Otter and Rev by the work you need to do. Test your own audio and check each processing mode.",
+    "contentType": "comparison",
+    "searchIntent": "Mac Transcription Apps: Compare Local Files, Meetings and Review Work",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/best-mac-transcription-app",
+    "heroImageUrl": "/images/journal-archive/9d9817cf6bb256e4bfa00172.jpg",
+    "heroImageAlt": "Mac Transcription Apps: Compare Local Files, Meetings and Review Work illustration",
+    "wordCount": 387,
+    "relatedIds": [
+      "best-offline-transcription-apps",
+      "otter-vs-echo",
+      "meeting-notetaker-liability"
+    ]
+  },
+  {
+    "id": "best-private-apps-iphone",
+    "title": "Private iPhone Apps: Match the Task and Check the Data Path",
+    "seoTitle": "Private iPhone Apps: Match the Task and Check the Data Path",
+    "date": "2026.08.01",
+    "modified": "2026.11.27",
+    "readTime": "2 MIN READ",
+    "category": "App Comparisons",
+    "tags": [
+      "#apple-platforms",
+      "#best-private-apps-iphone"
+    ],
+    "excerpt": "Evaluate private iPhone apps by processing, storage, permissions and exports. Separate released Echo Chamber and Memora from products still in development.",
+    "seoDescription": "Evaluate private iPhone apps by processing, storage, permissions and exports. Separate released Echo Chamber and Memora from products still in development.",
+    "contentType": "comparison",
+    "searchIntent": "Private iPhone Apps: Match the Task and Check the Data Path",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/best-private-apps-iphone",
+    "heroImageUrl": "/images/journal-archive/83c8126983b87a1075fb8108.jpg",
+    "heroImageAlt": "Private iPhone Apps: Match the Task and Check the Data Path illustration",
+    "wordCount": 382,
+    "relatedIds": [
+      "apple-ecosystem-privacy",
+      "stored-locally-vs-processed-on-device",
+      "offline-ai-revolution"
+    ]
+  },
+  {
+    "id": "monarch-money-alternatives",
+    "title": "Monarch Money Alternatives: Choose the Records and Connections You Need",
+    "seoTitle": "Monarch Money Alternatives: Choose the Records and Connections You Need",
+    "date": "2026.07.31",
+    "modified": "2026.11.27",
+    "readTime": "2 MIN READ",
+    "category": "App Comparisons",
+    "tags": [
+      "#finance",
+      "#monarch-money-alternatives"
+    ],
+    "excerpt": "Compare a shared financial dashboard with envelope budgeting and a manual ledger. Check household access, bank connections and export requirements.",
+    "seoDescription": "Compare a shared financial dashboard with envelope budgeting and a manual ledger. Check household access, bank connections and export requirements.",
+    "contentType": "comparison",
+    "searchIntent": "Monarch Money Alternatives: Choose the Records and Connections You Need",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/monarch-money-alternatives",
+    "heroImageUrl": "/images/journal-archive/59f55904b254165c1a7f2360.jpg",
+    "heroImageAlt": "Monarch Money Alternatives: Choose the Records and Connections You Need illustration",
+    "wordCount": 339,
+    "relatedIds": [
+      "finance-app-red-flags",
+      "vault-vs-ynab-monarch-copilot-actual"
+    ]
+  },
+  {
+    "id": "otter-alternatives",
+    "title": "Otter Alternatives: Private Transcription or Shared Meeting Workflows?",
+    "seoTitle": "Otter Alternatives: Private Transcription or Shared Meeting Workflows?",
+    "date": "2026.07.30",
+    "modified": "2026.11.27",
+    "readTime": "2 MIN READ",
+    "category": "App Comparisons",
+    "tags": [
+      "#transcription",
+      "#otter-alternatives"
+    ],
+    "excerpt": "Choose an Otter alternative by processing location, collaboration and export needs. Preserve old transcripts without assuming another app can import them.",
+    "seoDescription": "Choose an Otter alternative by processing location, collaboration and export needs. Preserve old transcripts without assuming another app can import them.",
+    "contentType": "comparison",
+    "searchIntent": "Otter Alternatives: Private Transcription or Shared Meeting Workflows?",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/otter-alternatives",
+    "heroImageUrl": "/images/journal-archive/d59e7f10a92fc11d0576b3eb.jpg",
+    "heroImageAlt": "Otter Alternatives: Private Transcription or Shared Meeting Workflows? illustration",
+    "wordCount": 369,
+    "relatedIds": [
+      "best-offline-transcription-apps",
+      "otter-vs-echo",
+      "meeting-notetaker-liability"
+    ]
+  },
+  {
+    "id": "ynab-alternatives",
+    "title": "YNAB Alternatives: Compare the Budgeting Method and the Data Path",
+    "seoTitle": "YNAB Alternatives: Compare the Budgeting Method and the Data Path",
+    "date": "2026.07.29",
+    "modified": "2026.11.27",
+    "readTime": "2 MIN READ",
+    "category": "App Comparisons",
+    "tags": [
+      "#finance",
+      "#ynab-alternatives"
+    ],
+    "excerpt": "Compare envelope budgeting, a local ledger and a spreadsheet before leaving YNAB. Test reconciliation, bank connections and exports with real records.",
+    "seoDescription": "Compare envelope budgeting, a local ledger and a spreadsheet before leaving YNAB. Test reconciliation, bank connections and exports with real records.",
+    "contentType": "comparison",
+    "searchIntent": "YNAB Alternatives: Compare the Budgeting Method and the Data Path",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/ynab-alternatives",
+    "heroImageUrl": "/images/journal-archive/e09cefc9164ce832e69d4d52.jpg",
+    "heroImageAlt": "YNAB Alternatives: Compare the Budgeting Method and the Data Path illustration",
+    "wordCount": 396,
+    "relatedIds": [
+      "finance-app-red-flags",
+      "vault-vs-ynab-monarch-copilot-actual"
+    ]
+  },
+  {
+    "id": "monica-alternatives",
+    "title": "Monica Alternatives for Personal Relationship Management",
+    "seoTitle": "Monica Alternatives for Personal Relationship Management",
+    "date": "2026.07.28",
+    "modified": "2026.11.27",
+    "readTime": "3 MIN READ",
+    "category": "App Comparisons",
+    "tags": [
+      "#relationships",
+      "#monica-alternatives"
+    ],
+    "excerpt": "Choose a personal CRM by reminders, record keeping, hosting and export. Distinguish MonicaHQ from the unrelated Monica AI assistant.",
+    "seoDescription": "Choose a personal CRM by reminders, record keeping, hosting and export. Distinguish MonicaHQ from the unrelated Monica AI assistant.",
+    "contentType": "comparison",
+    "searchIntent": "Monica Alternatives for Personal Relationship Management",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/monica-alternatives",
+    "heroImageUrl": "/images/journal-archive/fec81a57f7af1b0e7f70fb15.jpg",
+    "heroImageAlt": "Monica Alternatives for Personal Relationship Management illustration",
+    "wordCount": 552,
+    "relatedIds": [
+      "kith-vs-personal-crm-apps",
+      "best-relationship-reminder-apps-friends-family"
+    ]
+  },
+  {
+    "id": "hipaa-compliant-transcription",
+    "title": "HIPAA Transcription: Review the Complete Data Path",
+    "seoTitle": "HIPAA Transcription: Review the Complete Data Path",
+    "date": "2026.07.25",
+    "modified": "2026.11.27",
+    "readTime": "3 MIN READ",
+    "category": "Practical Guides",
+    "tags": [
+      "#transcription",
+      "#hipaa-compliant-transcription"
+    ],
+    "excerpt": "Evaluate transcription through risk analysis, data flows, contracts, access, retention, and human review. Local processing alone does not establish HIPAA compliance.",
+    "seoDescription": "Evaluate transcription through risk analysis, data flows, contracts, access, retention, and human review. Local processing alone does not establish HIPAA compliance.",
+    "contentType": "guide",
+    "searchIntent": "HIPAA Transcription: Review the Complete Data Path",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/hipaa-compliant-transcription",
+    "heroImageUrl": "/images/journal-archive/e7886c641922096fddbcae2c.jpg",
+    "heroImageAlt": "HIPAA Transcription: Review the Complete Data Path illustration",
+    "wordCount": 460,
+    "relatedIds": [
+      "best-offline-transcription-apps",
+      "otter-vs-echo",
+      "meeting-notetaker-liability"
+    ]
+  },
+  {
+    "id": "sortly-alternatives",
+    "title": "Sortly Alternatives for Home Inventory on Apple Devices",
+    "seoTitle": "Sortly Alternatives for Home Inventory on Apple Devices",
+    "date": "2026.07.27",
+    "modified": "2026.11.27",
+    "readTime": "4 MIN READ",
+    "category": "App Comparisons",
+    "tags": [
+      "#inventory",
+      "#sortly-alternatives"
+    ],
+    "excerpt": "Compare Sortly, Under My Roof and the NAIC inventory app by photos, records, sharing and backup. Trove is clearly identified as in development.",
+    "seoDescription": "Compare Sortly, Under My Roof and the NAIC inventory app by photos, records, sharing and backup. Trove is clearly identified as in development.",
+    "contentType": "comparison",
+    "searchIntent": "Sortly Alternatives for Home Inventory on Apple Devices",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/sortly-alternatives",
+    "heroImageUrl": "/images/journal-archive/26984680e3165337dfc732d0.jpg",
+    "heroImageAlt": "Sortly Alternatives for Home Inventory on Apple Devices illustration",
+    "wordCount": 817,
+    "relatedIds": [
+      "trove-vs-home-inventory-apps",
+      "best-home-inventory-apps-insurance-privacy"
+    ]
+  },
+  {
+    "id": "clay-alternatives",
+    "title": "Clay Alternatives: B2B Enrichment or Personal Relationship Tracking?",
+    "seoTitle": "Clay Alternatives: B2B Enrichment or Personal Relationship Tracking?",
+    "date": "2026.07.24",
+    "modified": "2026.11.27",
+    "readTime": "3 MIN READ",
+    "category": "App Comparisons",
+    "tags": [
+      "#relationships",
+      "#clay-alternatives"
+    ],
+    "excerpt": "Compare alternatives to Clay.com for B2B data work, and distinguish them from the personal relationship app formerly at Clay.earth.",
+    "seoDescription": "Compare alternatives to Clay.com for B2B data work, and distinguish them from the personal relationship app formerly at Clay.earth.",
+    "contentType": "comparison",
+    "searchIntent": "Clay Alternatives: B2B Enrichment or Personal Relationship Tracking?",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/clay-alternatives",
+    "heroImageUrl": "/images/journal-archive/0e94e4bbc0a2cf5b99c4f6a6.jpg",
+    "heroImageAlt": "Clay Alternatives: B2B Enrichment or Personal Relationship Tracking? illustration",
+    "wordCount": 567,
+    "relatedIds": [
+      "kith-vs-personal-crm-apps",
+      "best-relationship-reminder-apps-friends-family"
+    ]
+  },
+  {
+    "id": "quizlet-alternatives",
+    "title": "Quizlet Alternatives for Notes, Flashcards and Private iPhone Study",
+    "seoTitle": "Quizlet Alternatives for Notes, Flashcards and Private iPhone Study",
+    "date": "2026.07.26",
+    "modified": "2026.11.27",
+    "readTime": "3 MIN READ",
+    "category": "App Comparisons",
+    "tags": [
+      "#study",
+      "#quizlet-alternatives"
+    ],
+    "excerpt": "Compare Memora, Anki and RemNote with Quizlet by source material, review workflow and data handling. Cove is a journal, not a flashcard app.",
+    "seoDescription": "Compare Memora, Anki and RemNote with Quizlet by source material, review workflow and data handling. Cove is a journal, not a flashcard app.",
+    "contentType": "comparison",
+    "searchIntent": "Quizlet Alternatives for Notes, Flashcards and Private iPhone Study",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/quizlet-alternatives",
+    "heroImageUrl": "/images/journal-archive/822ecf67109714c7d6301516.jpg",
+    "heroImageAlt": "Quizlet Alternatives for Notes, Flashcards and Private iPhone Study illustration",
+    "wordCount": 540,
+    "relatedIds": [
+      "memora-vs-anki-quizlet-remnote-knowt",
+      "best-ai-flashcard-apps-pdf-notes-privacy"
+    ]
+  },
+  {
+    "id": "rev-alternatives",
+    "title": "Rev Alternatives: Match Transcription, Captions and Human Review",
+    "seoTitle": "Rev Alternatives: Match Transcription, Captions and Human Review",
+    "date": "2026.07.23",
+    "modified": "2026.11.27",
+    "readTime": "2 MIN READ",
+    "category": "App Comparisons",
+    "tags": [
+      "#transcription",
+      "#rev-alternatives"
+    ],
+    "excerpt": "Compare local transcription with a managed transcription service. Check correction work, subtitle formats, accessibility requirements and recording permissions.",
+    "seoDescription": "Compare local transcription with a managed transcription service. Check correction work, subtitle formats, accessibility requirements and recording permissions.",
+    "contentType": "comparison",
+    "searchIntent": "Rev Alternatives: Match Transcription, Captions and Human Review",
+    "keyTakeaways": [],
+    "blocks": [],
+    "source": "hosted-archive",
+    "originalUrl": "https://blog.obsidianridgelabs.com/blog/rev-alternatives",
+    "heroImageUrl": "/images/journal-archive/5352dc6f87b01f16b931209f.jpg",
+    "heroImageAlt": "Rev Alternatives: Match Transcription, Captions and Human Review illustration",
+    "wordCount": 360,
+    "relatedIds": [
+      "best-offline-transcription-apps",
+      "otter-vs-echo",
+      "meeting-notetaker-liability"
+    ]
+  }
+]

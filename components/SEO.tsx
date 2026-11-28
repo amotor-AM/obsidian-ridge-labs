@@ -443,13 +443,13 @@ export const buildHowTo = (howTo: {
 });
 
 export const buildBlogPosting = (post: BlogPost) => {
-  const citations = extractBlockCitations(post.blocks);
+  const citations = [...new Set([...extractBlockCitations(post.blocks), ...(post.citationUrls || [])])];
   const readingMinutes = Number.parseInt(post.readTime, 10);
   const articleUrl = `${SITE_URL}/journal/${post.id}`;
   const htmlWordCount = post.htmlContent
-    ? post.htmlContent.replace(/<[^>]+>/g, ' ').trim().split(/\s+/).filter(Boolean).length
+    ? (post.plainTextContent || post.htmlContent.replace(/<[^>]+>/g, ' ')).trim().split(/\s+/).filter(Boolean).length
     : 0;
-  const wordCount = countBlockWords(post.blocks) + htmlWordCount;
+  const wordCount = post.htmlContent ? htmlWordCount : countBlockWords(post.blocks);
 
   return {
     '@context': 'https://schema.org',
@@ -490,7 +490,7 @@ export const buildBlogPosting = (post: BlogPost) => {
       audienceType: 'People evaluating private, offline-first, or on-device AI software',
     },
     isAccessibleForFree: true,
-    image: post.heroImageUrl || `${SITE_URL}/blog-og.png`,
+    image: post.heroImageUrl ? new URL(post.heroImageUrl, SITE_URL).toString() : `${SITE_URL}/blog-og.png`,
     inLanguage: 'en-US',
   };
 };

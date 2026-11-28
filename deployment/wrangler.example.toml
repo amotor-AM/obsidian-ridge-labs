@@ -1,0 +1,7 @@
+name = "obsidian-ridge-legacy-blog"
+main = "legacy-blog-redirects.js"
+compatibility_date = "2026-11-27"
+workers_dev = false
+routes = [
+  { pattern = "blog.obsidianridgelabs.com/*", zone_name = "obsidianridgelabs.com" }
+]

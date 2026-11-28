@@ -103,15 +103,25 @@ export interface BlogPost {
   relatedIds?: string[];
   listItems?: { name: string; description: string }[];
   blocks: BlogBlock[];
-  /** Editorial journal posts vs BabyLoveGrowth-synced articles. */
-  source?: 'editorial' | 'babylovegrowth';
-  /** Pre-rendered HTML body from BabyLoveGrowth (never built from blocks). */
+  /** Published editorial posts and the locally maintained migrated archive. */
+  source?: 'editorial' | 'hosted-archive' | 'babylovegrowth';
+  /** Sanitized HTML body. Imported archive HTML is reviewed before check-in. */
   htmlContent?: string;
-  /** Optional hero image supplied by BabyLoveGrowth. */
+  /** Original public article URL retained for migration provenance. */
+  originalUrl?: string;
+  /** Citation links extracted from the corrected, visible article body. */
+  citationUrls?: string[];
+  /** Text derived from the corrected HTML, for word counts and discovery files. */
+  plainTextContent?: string;
+  /** Body word count retained in the lightweight client-side archive index. */
+  wordCount?: number;
+  /** Imported heading anchors match ids in the sanitized body. */
+  tableOfContents?: { id: string; label: string }[];
+  /** Optional article illustration. */
   heroImageUrl?: string;
-  /** Optional Article JSON-LD payload from BabyLoveGrowth. */
+  heroImageAlt?: string;
+  /** Legacy draft payloads; public article schema is rebuilt from local fields. */
   jsonLd?: Record<string, unknown> | null;
-  /** Optional FAQ JSON-LD payload from BabyLoveGrowth. */
   faqJsonLd?: Record<string, unknown> | null;
 }
 

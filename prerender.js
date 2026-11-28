@@ -155,6 +155,9 @@ for (const route of routes) {
   <script type="application/ld+json" data-seo-jsonld="true">${safeJson(context.jsonLd)}</script>
     `;
   }
+  if (context.archiveArticle) {
+    headTags += `\n  <script type="application/json" id="archive-article-data">${safeJson(context.archiveArticle)}</script>\n`;
+  }
 
   let html = strippedTemplate;
   
@@ -181,6 +184,14 @@ for (const route of routes) {
 }
 
 console.log('Prerendering routes completed!');
+
+// Body data is requested only for the selected article during SPA navigation.
+const articleContentDir = path.join(clientDist, 'journal-content');
+fs.mkdirSync(articleContentDir, { recursive: true });
+for (const post of blogPosts.filter((item) => item.source === 'hosted-archive')) {
+  if (!/^[a-z0-9-]+$/.test(post.id)) throw new Error(`Unsafe archive article slug: ${post.id}`);
+  fs.writeFileSync(path.join(articleContentDir, `${post.id}.json`), `${safeJson(post)}\n`, 'utf8');
+}
 
 // GitHub Pages serves this file for missing routes with the correct 404 status.
 fs.copyFileSync(path.join(clientDist, '404', 'index.html'), path.join(clientDist, '404.html'));
@@ -464,7 +475,12 @@ ${post.listItems?.length ? `#### Items Compared\n\n${post.listItems.map((item, i
 #### Full Article Content
 
 `;
-  
+  if (post.htmlContent) {
+    llmsContent += `${post.plainTextContent || post.htmlContent.replace(/<[^>]+>/g, ' ')}\n\n`;
+    if (post.citationUrls?.length) {
+      llmsContent += `#### Article references\n\n${post.citationUrls.map((url) => `- ${url}`).join('\n')}\n\n`;
+    }
+  }
   for (const block of post.blocks) {
     if (block.type === 'paragraph') {
       llmsContent += `${block.content}\n\n`;
@@ -603,10 +619,5 @@ fs.writeFileSync(path.join(clientDist, 'llms.txt'), llmsIndex, 'utf8');
 fs.writeFileSync(path.join(clientDist, 'llms-full.txt'), llmsContent, 'utf8');
 console.log('llms.txt and llms-full.txt generated successfully!');
 
-// Clean up temporary server build files
-try {
-  fs.rmSync(path.resolve(__dirname, './dist-server'), { recursive: true, force: true });
-  console.log('Temporary SSR build files cleaned up.');
-} catch (err) {
-  console.warn('Warning: Could not clean up temporary SSR files:', err.message);
-}
+// Keep the ignored SSR bundle for the subsequent source-versus-output validator.
+// Deployment uploads only dist/, so this server-only archive never ships to clients.

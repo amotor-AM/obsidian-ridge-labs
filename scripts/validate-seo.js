@@ -1,6 +1,8 @@
 import fs from 'fs';
 import path from 'path';
-import { fileURLToPath } from 'url';
+import { fileURLToPath, pathToFileURL } from 'url';
+import { createHash } from 'node:crypto';
+import ts from 'typescript';
 import { publicUrl, staticAliases } from '../lib/public-urls.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -23,17 +25,42 @@ for (const [input, expected] of [
 }
 const expectedAppIds = ['echochamber', 'vault', 'molehill', 'cove', 'wove', 'mettle', 'memora', 'trove', 'kith', 'mise', 'mile'];
 const expectedAppNames = ['Echo Chamber', 'Vault', 'Molehill', 'Cove', 'Wove', 'Mettle', 'Memora', 'Trove', 'Kith', 'Mise', 'Mile'];
-const expectedEditorialBlogPostCount = 24;
-const babyLoveGrowthGeneratedPath = path.join(root, 'data', 'babylovegrowth.generated.json');
-const babyLoveGrowthArticles = fs.existsSync(babyLoveGrowthGeneratedPath)
-  ? JSON.parse(fs.readFileSync(babyLoveGrowthGeneratedPath, 'utf8'))
-  : [];
-const babyLoveGrowthSlugs = new Set(
-  (Array.isArray(babyLoveGrowthArticles) ? babyLoveGrowthArticles : [])
-    .map((article) => article?.id)
-    .filter(Boolean),
-);
-const expectedBlogPostCount = expectedEditorialBlogPostCount + babyLoveGrowthSlugs.size;
+const archiveArticles = JSON.parse(fs.readFileSync(path.join(root, 'data', 'hosted-blog.archive.json'), 'utf8'));
+const archiveIndex = JSON.parse(fs.readFileSync(path.join(root, 'data', 'hosted-blog.index.json'), 'utf8'));
+const migrationManifest = JSON.parse(fs.readFileSync(path.join(root, 'data', 'hosted-blog.migration.json'), 'utf8'));
+if (!Array.isArray(archiveArticles) || !Array.isArray(archiveIndex) || !Array.isArray(migrationManifest.articles)) {
+  throw new Error('Hosted archive and migration manifest must contain article arrays.');
+}
+const archiveBySlug = new Map(archiveArticles.map((post) => [post.id, post]));
+const archiveIndexBySlug = new Map(archiveIndex.map((post) => [post.id, post]));
+const migrationBySlug = new Map(migrationManifest.articles.map((entry) => [entry.slug, entry]));
+if (archiveBySlug.size !== archiveArticles.length) errors.push('hosted archive: duplicate article slugs');
+if (migrationBySlug.size !== migrationManifest.articles.length) errors.push('migration manifest: duplicate article slugs');
+if (archiveBySlug.size !== migrationBySlug.size) errors.push('hosted archive and migration manifest article counts differ');
+if (archiveIndexBySlug.size !== archiveIndex.length || archiveIndexBySlug.size !== archiveBySlug.size) errors.push('archive metadata index must contain every archived slug exactly once');
+for (const post of archiveArticles) {
+  const metadata = archiveIndexBySlug.get(post.id);
+  if (!metadata) { errors.push(`${post.id}: metadata index entry is missing`); continue; }
+  for (const field of ['id', 'title', 'seoTitle', 'date', 'modified', 'readTime', 'category', 'tags', 'excerpt', 'seoDescription', 'contentType', 'searchIntent', 'source', 'heroImageUrl', 'heroImageAlt', 'originalUrl']) {
+    if (JSON.stringify(metadata[field]) !== JSON.stringify(post[field])) errors.push(`${post.id}: metadata index ${field} differs from reviewed archive`);
+  }
+  for (const field of ['htmlContent', 'plainTextContent', 'tableOfContents', 'citationUrls', 'jsonLd', 'faqJsonLd']) {
+    if (metadata[field] !== undefined) errors.push(`${post.id}: full article field ${field} must not enter the shared client metadata index`);
+  }
+  if (!Array.isArray(metadata.blocks) || metadata.blocks.length || !Number.isFinite(metadata.wordCount) || metadata.wordCount !== (post.plainTextContent || '').trim().split(/\s+/).filter(Boolean).length) {
+    errors.push(`${post.id}: metadata index requires an empty block list and an accurate body word count`);
+  }
+}
+if (migrationManifest.sourceOrigin !== 'https://blog.obsidianridgelabs.com') errors.push('migration manifest: unexpected source origin');
+if (!Number.isFinite(Date.parse(migrationManifest.importedAt))) errors.push('migration manifest: importedAt must be an ISO timestamp');
+const sourceOrigin = migrationManifest.sourceOrigin;
+const packageScripts = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8')).scripts || {};
+for (const name of ['prebuild', 'build', 'predev', 'dev']) {
+  if (/babylovegrowth/i.test(packageScripts[name] || '')) errors.push(`${name}: remote CMS synchronization must not run during local builds or development`);
+}
+if (/BABYLOVEGROWTH_BLOG_API_KEY/.test(fs.readFileSync(path.join(root, '.github', 'workflows', 'deploy.yml'), 'utf8'))) {
+  errors.push('deployment workflow must build the reviewed local archive without a remote CMS key');
+}
 const schemaGraphsByRoute = new Map();
 const visibleTextByRoute = new Map();
 
@@ -61,8 +88,16 @@ const getRoute = (file) => {
 };
 
 const allMatches = (html, expression) => [...html.matchAll(expression)];
+const decodeEntities = (value) => String(value || '').replace(/&(#x[\da-f]+|#\d+|amp|quot|apos|lt|gt|nbsp|ndash|mdash|hellip|lsquo|rsquo|ldquo|rdquo|copy|reg|trade|colon|tab|newline);/gi, (entity, code) => {
+  if (code.startsWith('#')) {
+    const point = code[1].toLowerCase() === 'x' ? Number.parseInt(code.slice(2), 16) : Number.parseInt(code.slice(1), 10);
+    return point > 0 && point <= 0x10ffff ? String.fromCodePoint(point) : entity;
+  }
+  return ({ amp: '&', quot: '"', apos: "'", lt: '<', gt: '>', nbsp: ' ', ndash: '\u2013', mdash: '\u2014', hellip: '\u2026', lsquo: '\u2018', rsquo: '\u2019', ldquo: '\u201c', rdquo: '\u201d', copy: '\u00a9', reg: '\u00ae', trade: '\u2122', colon: ':', tab: '\t', newline: '\n' })[code.toLowerCase()];
+});
 const textValue = (value) => String(value || '')
   .replace(/<[^>]+>/g, ' ')
+  .replace(/&(?:#x[\da-f]+|#\d+|[a-z]+);/gi, decodeEntities)
   .replace(/&quot;|&#34;/g, '"')
   .replace(/&#x27;|&#39;/g, "'")
   .replace(/&amp;/g, '&')
@@ -81,6 +116,21 @@ const pageTypes = new Set(['WebPage', 'AboutPage', 'CollectionPage', 'ContactPag
 if (!fs.existsSync(dist)) {
   console.error('dist/ does not exist. Run npm run build first.');
   process.exit(1);
+}
+const { blogPosts: publishedBlogPosts, routes: publishedRoutes } = await import(pathToFileURL(path.join(root, 'dist-server', 'entry-server.js')).href);
+const editorialSlugs = new Set(publishedBlogPosts.filter((post) => post.source === 'editorial').map((post) => post.id));
+const publishedSlugs = new Set(publishedBlogPosts.map((post) => post.id));
+const expectedBlogPostCount = editorialSlugs.size + migrationBySlug.size;
+if (publishedSlugs.size !== publishedBlogPosts.length) errors.push('published journal: duplicate article slugs');
+if (publishedBlogPosts.some((post) => !['editorial', 'hosted-archive'].includes(post.source))) {
+  errors.push('published journal: unreviewed remote CMS articles must not be included');
+}
+for (const slug of migrationBySlug.keys()) {
+  if (!archiveBySlug.has(slug) || !publishedSlugs.has(slug)) errors.push(`${slug}: manifest article is missing from the archive or published journal`);
+  if (editorialSlugs.has(slug)) errors.push(`${slug}: archive slug collides with an editorial article`);
+}
+for (const slug of archiveBySlug.keys()) {
+  if (!migrationBySlug.has(slug)) errors.push(`${slug}: archive article lacks migration provenance`);
 }
 
 const generatedContentExtensions = new Set(['.html', '.json', '.txt', '.xml']);
@@ -120,6 +170,17 @@ for (const file of htmlFiles) {
   const descriptions = allMatches(html, /<meta name="description" content="([^"]*)"\s*\/>/gi);
   const canonicals = allMatches(html, /<link rel="canonical" href="([^"]*)"\s*\/>/gi);
   const jsonLdScripts = allMatches(html, /<script type="application\/ld\+json" data-seo-jsonld="true">([\s\S]*?)<\/script>/gi);
+  const articlePreloads = allMatches(html, /<script type="application\/json" id="archive-article-data">([\s\S]*?)<\/script>/gi);
+  const archiveSlug = route.replace(/^\/journal\//, '');
+  const archivePost = route.startsWith('/journal/') ? archiveBySlug.get(archiveSlug) : undefined;
+  if (articlePreloads.length !== (archivePost ? 1 : 0)) errors.push(`${route}: only the matching archive article may be embedded for hydration`);
+  if (archivePost && articlePreloads.length === 1) {
+    try {
+      if (articlePreloads[0][1].includes('<') || JSON.stringify(JSON.parse(articlePreloads[0][1])) !== JSON.stringify(archivePost)) {
+        errors.push(`${route}: hydration payload is unsafe or differs from the reviewed article`);
+      }
+    } catch { errors.push(`${route}: invalid archive hydration payload`); }
+  }
   const h1Count = allMatches(html, /<h1(?:\s|>)/gi).length;
   const mainCount = allMatches(html, /<main(?:\s|>)/gi).length;
   const robots = html.match(/<meta name="robots" content="([^"]*)"\s*\/>/i)?.[1] || '';
@@ -222,6 +283,11 @@ for (const route of noindexRoutes) {
 for (const route of indexableRoutes) {
   if (!sitemapRoutes.has(route)) errors.push(`${route}: indexable route is missing from sitemap`);
 }
+const declaredIndexableRoutes = new Set(publishedRoutes.filter((route) => route !== '/404'));
+for (const route of declaredIndexableRoutes) {
+  if (!indexableRoutes.has(route)) errors.push(`${route}: published source route was not generated as indexable HTML`);
+}
+if (declaredIndexableRoutes.size !== indexableRoutes.size) errors.push('generated indexable-route count differs from the published source route list');
 if (!noindexRoutes.has('/404')) errors.push('/404: expected noindex');
 if (noindexRoutes.size !== 1) {
   errors.push(`expected /404 to be the only noindex route, found: ${[...noindexRoutes].sort().join(', ') || 'none'}`);
@@ -287,6 +353,120 @@ const journalIndexLinks = new Set(
 );
 // shortcut: Mile has no journal posts yet; drop this filter once it has a comparison and a listicle.
 const clusterGenres = new Map(expectedAppIds.filter((appId) => appId !== 'mile').map((appId) => [appId, new Set()]));
+const sha256 = (content) => createHash('sha256').update(content).digest('hex');
+const archiveBodyHashes = new Map(archiveArticles.filter((post) => post.htmlContent).map((post) => [sha256(post.htmlContent), post.id]));
+for (const file of walk(path.join(dist, 'assets')).filter((candidate) => candidate.endsWith('.js'))) {
+  const source = ts.createSourceFile(file, fs.readFileSync(file, 'utf8'), ts.ScriptTarget.Latest, true, ts.ScriptKind.JS);
+  const visit = (node) => {
+    if ((ts.isStringLiteral(node) || ts.isNoSubstitutionTemplateLiteral(node)) && node.text.length > 100) {
+      const archivedSlug = archiveBodyHashes.get(sha256(node.text));
+      if (archivedSlug) errors.push(`${path.basename(file)}: full archive body ${archivedSlug} was bundled into shared client JavaScript`);
+    }
+    ts.forEachChild(node, visit);
+  };
+  visit(source);
+}
+const isJournalDate = (value) => {
+  if (typeof value !== 'string' || !/^\d{4}\.\d{2}\.\d{2}$/.test(value)) return false;
+  const iso = value.replace(/\./g, '-');
+  const parsed = new Date(`${iso}T00:00:00.000Z`);
+  return Number.isFinite(parsed.getTime()) && parsed.toISOString().slice(0, 10) === iso;
+};
+const imageManifest = new Map();
+if (!Array.isArray(migrationManifest.images)) errors.push('migration manifest: final mirrored-image mappings are missing');
+for (const image of migrationManifest.images || []) {
+  if (!/^https?:\/\//.test(image.sourceUrl || '') || !/^\/images\/journal-archive\/[a-zA-Z0-9._-]+$/.test(image.localPath || '')) {
+    errors.push(`migration manifest: invalid mirrored-image mapping ${image.localPath || ''}`);
+    continue;
+  }
+  if (imageManifest.has(image.localPath) && imageManifest.get(image.localPath).sha256 !== image.sha256) {
+    errors.push(`${image.localPath}: conflicting mirrored-image hashes`);
+  }
+  imageManifest.set(image.localPath, image);
+  const imageFile = path.join(dist, image.localPath.replace(/^\//, ''));
+  if (!fs.existsSync(imageFile)) errors.push(`${image.localPath}: mirrored image missing from build`);
+  else if (!/^[a-f0-9]{64}$/.test(image.sha256 || '') || sha256(fs.readFileSync(imageFile)) !== image.sha256) {
+    errors.push(`${image.localPath}: mirrored image differs from migration provenance`);
+  }
+}
+
+const validateArchivedArticle = (post, article, html, route) => {
+  const provenance = migrationBySlug.get(post.id);
+  if (!provenance) return;
+  if (post.source !== 'hosted-archive') errors.push(`${route}: incorrect archive source label`);
+  if (post.originalUrl !== provenance.sourceUrl || provenance.sourceUrl !== `${sourceOrigin}/blog/${post.id}`) {
+    errors.push(`${route}: source URL does not match preserved source slug`);
+  }
+  if (!/^[a-f0-9]{64}$/.test(provenance.sourceSha256 || '')) errors.push(`${route}: original source checksum is missing`);
+  if (provenance.productClaimsReviewed !== true || !Array.isArray(provenance.corrections)) {
+    errors.push(`${route}: product-claim review and correction provenance is incomplete`);
+  }
+  if (!isJournalDate(provenance.originalPublishedDate) || post.date !== provenance.originalPublishedDate) {
+    errors.push(`${route}: original publication date must be preserved from provenance`);
+  }
+  if (provenance.originalModifiedDate && !isJournalDate(provenance.originalModifiedDate)) errors.push(`${route}: invalid original modification date`);
+  if (!isJournalDate(post.date) || (post.modified && (!isJournalDate(post.modified) || post.modified < post.date))) {
+    errors.push(`${route}: invalid article publication/modification dates`);
+  }
+  if (post.appId && provenance.reviewedAppId !== post.appId) errors.push(`${route}: product association lacks explicit review provenance`);
+  if (post.jsonLd || post.faqJsonLd) errors.push(`${route}: imported schema must be discarded and rebuilt locally`);
+  const body = post.htmlContent || '';
+  if (!body.trim() || sha256(body) !== provenance.correctedHtmlSha256) errors.push(`${route}: corrected HTML differs from its reviewed checksum`);
+  if (/<\s*\/?(?:script|style|iframe|object|embed|form|input|button|textarea|select|link|meta|base|svg|math|h1)\b/i.test(body)
+    || /\s(?:on[a-z]+|srcdoc|style|srcset)\s*=/i.test(body)
+    || /\b(?:href|src)\s*=\s*[^"'\s]/i.test(body)) errors.push(`${route}: unsafe, unsanitized or document-level markup in archive body`);
+  if (!post.plainTextContent?.trim() || post.plainTextContent.replace(/\s+/g, ' ').trim() !== textValue(body)) {
+    errors.push(`${route}: plain text must cover the corrected HTML body`);
+  }
+  if (!html.includes(body)) errors.push(`${route}: generated article body is missing or truncated`);
+  const articleDataFile = path.join(dist, 'journal-content', `${post.id}.json`);
+  if (!fs.existsSync(articleDataFile)) errors.push(`${route}: per-article SPA data is missing`);
+  else if (JSON.stringify(JSON.parse(fs.readFileSync(articleDataFile, 'utf8'))) !== JSON.stringify(post)) errors.push(`${route}: SPA article data differs from reviewed SSR content`);
+  const anchors = allMatches(body, /<a\b[^>]*\bhref=["']([^"']*)["']/gi).map((match) => decodeEntities(match[1]));
+  for (const href of anchors) {
+    let target;
+    try { target = new URL(href, `${origin}${route}/`); } catch { errors.push(`${route}: malformed archive link ${href}`); continue; }
+    if (!['http:', 'https:', 'mailto:', 'tel:'].includes(target.protocol)) errors.push(`${route}: unsafe archive link ${href}`);
+    if (target.origin === sourceOrigin) errors.push(`${route}: article still links to the retired blog host: ${href}`);
+  }
+  const citations = post.citationUrls;
+  if (!Array.isArray(citations) || new Set(citations).size !== citations.length) errors.push(`${route}: citation URL list must be present and unique`);
+  for (const citation of citations || []) {
+    if (!/^https?:\/\//.test(citation) || !anchors.includes(citation)) errors.push(`${route}: schema citation is not a visible article link: ${citation}`);
+  }
+  if (JSON.stringify([...(article.citation || [])].sort()) !== JSON.stringify([...(citations || [])].sort())) {
+    errors.push(`${route}: rebuilt schema citations differ from visible local citation data`);
+  }
+  const bodyImageUrls = allMatches(body, /<img\b[^>]*\bsrc=["']([^"']+)["']/gi).map((match) => decodeEntities(match[1]));
+  const referencedImages = new Set([...bodyImageUrls, ...(post.heroImageUrl ? [post.heroImageUrl] : [])]);
+  const declaredImages = new Set(provenance.imageUrls || []);
+  if (JSON.stringify([...referencedImages].sort()) !== JSON.stringify([...declaredImages].sort())) errors.push(`${route}: final image coverage differs from migration manifest`);
+  for (const imageUrl of referencedImages) {
+    if (!imageManifest.has(imageUrl)) errors.push(`${route}: article image is not covered by a verified local mirror: ${imageUrl}`);
+  }
+  if (post.heroImageUrl && !allMatches(html, /<img\b[^>]*\bsrc=["']([^"']+)["']/gi).some((match) => decodeEntities(match[1]) === post.heroImageUrl)) {
+    errors.push(`${route}: article hero image is not visible`);
+  }
+  for (const tag of allMatches(body, /<img\b[^>]*>/gi)) {
+    if (!/\balt=["'][^"']*["']/i.test(tag[0])) errors.push(`${route}: article image is missing its alt attribute`);
+  }
+  const bodyIds = allMatches(body, /\bid=["']([^"']+)["']/gi).map((match) => match[1]);
+  if (bodyIds.length !== new Set(bodyIds).size) errors.push(`${route}: duplicate imported heading/element ids`);
+  if (!Array.isArray(post.tableOfContents)) errors.push(`${route}: imported heading index is missing`);
+  for (const heading of post.tableOfContents || []) {
+    if (!bodyIds.includes(heading.id) || !textValue(body).includes(textValue(heading.label))) errors.push(`${route}: table-of-contents entry has no matching visible anchor: ${heading.id}`);
+  }
+  if (article.url !== `${origin}${route}/` || article.headline !== post.title || article.datePublished !== post.date.replace(/\./g, '-')) {
+    errors.push(`${route}: rebuilt article identity or publication metadata differs from the local article`);
+  }
+  const expectedImage = post.heroImageUrl ? new URL(post.heroImageUrl, origin).toString() : `${origin}/blog-og.png`;
+  if (article.image !== expectedImage) errors.push(`${route}: rebuilt article image does not match its visible local image`);
+  const expectedWords = (post.plainTextContent || '').trim().split(/\s+/).filter(Boolean).length;
+  if (!expectedWords || article.wordCount !== expectedWords) errors.push(`${route}: schema word count does not cover the corrected HTML text`);
+  if (!journalIndexLinks.has(route)) errors.push(`${route}: archive article is not linked from the server-rendered Journal index`);
+  if (!html.includes('Locally maintained by Obsidian Ridge Labs') || /synced onto[^<]*at build time/.test(html)) errors.push(`${route}: inaccurate archive publishing label`);
+};
+
 for (const blogRoute of blogArticleRoutes) {
   const graph = schemaGraphsByRoute.get(blogRoute) || [];
   const article = graph.find((node) => typesOf(node).includes('BlogPosting') || typesOf(node).includes('Article'));
@@ -294,15 +474,17 @@ for (const blogRoute of blogArticleRoutes) {
   const list = graph.find((node) => typesOf(node).includes('ItemList'));
   const visibleText = visibleTextByRoute.get(blogRoute) || '';
   const slug = blogRoute.replace(/^\/journal\//, '');
-  const isBabyLoveGrowthArticle = babyLoveGrowthSlugs.has(slug);
 
   if (!article) {
     errors.push(`${blogRoute}: BlogPosting schema is missing`);
     continue;
   }
 
-  // BabyLoveGrowth articles are HTML-synced CMS posts; skip editorial journal contracts.
-  if (isBabyLoveGrowthArticle) continue;
+  if (archiveBySlug.has(slug)) {
+    validateArchivedArticle(archiveBySlug.get(slug), article, fs.readFileSync(path.join(dist, 'journal', slug, 'index.html'), 'utf8'), blogRoute);
+    continue;
+  }
+  if (!editorialSlugs.has(slug)) errors.push(`${blogRoute}: article lacks a recognized local publication source`);
 
   if (!faq || !Array.isArray(faq.mainEntity) || faq.mainEntity.length < 3) {
     errors.push(`${blogRoute}: visible FAQPage schema should contain at least 3 questions`);
@@ -436,6 +618,9 @@ if (philosophyHtml.includes('ResizeObserver')) errors.push('/philosophy: horizon
 
 const llmsFull = fs.readFileSync(path.join(dist, 'llms-full.txt'), 'utf8');
 const llmsIndex = fs.readFileSync(path.join(dist, 'llms.txt'), 'utf8');
+for (const post of archiveArticles) {
+  if (post.plainTextContent && !llmsFull.includes(post.plainTextContent)) errors.push(`${post.id}: full corrected archive text is absent from the discovery export`);
+}
 for (const [name, content] of [['llms-full.txt', llmsFull], ['llms.txt', llmsIndex]]) {
   for (const match of allMatches(content, /https:\/\/obsidianridgelabs\.com[^\s)\]<>"`]*/g)) {
     if (publicUrl(match[0]) !== match[0]) errors.push(`${name}: noncanonical document URL: ${match[0]}`);

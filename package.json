@@ -4,14 +4,15 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "node scripts/sync-babylovegrowth-blog.mjs && vite",
-    "build": "node scripts/sync-babylovegrowth-blog.mjs && vite build && vite build --ssr entry-server.tsx --outDir dist-server && node prerender.js && node scripts/copy-sites-worker.js",
+    "dev": "vite",
+    "build": "vite build && vite build --ssr entry-server.tsx --outDir dist-server && node prerender.js && node scripts/copy-sites-worker.js",
     "preview": "vite preview",
     "preview:local": "vite preview --host 127.0.0.1 --port 4174 --strictPort",
-    "sync:babylovegrowth": "node scripts/sync-babylovegrowth-blog.mjs",
-    "validate": "npm run validate:seo && npm run validate:worker",
+    "import:babylovegrowth:draft": "node scripts/sync-babylovegrowth-blog.mjs",
+    "validate": "npm run validate:seo && npm run validate:worker && npm run validate:blog-redirects",
     "validate:seo": "node scripts/validate-seo.js",
     "validate:worker": "node scripts/validate-worker.js",
+    "validate:blog-redirects": "node scripts/validate-blog-redirects.js",
     "gsc:report": "node scripts/search-console-report.js"
   },
   "dependencies": {
