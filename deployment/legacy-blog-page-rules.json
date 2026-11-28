@@ -1,0 +1,68 @@
+[
+  {
+    "targets": [
+      {
+        "target": "url",
+        "constraint": {
+          "operator": "matches",
+          "value": "blog.obsidianridgelabs.com/blog*"
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "forwarding_url",
+        "value": {
+          "url": "https://obsidianridgelabs.com/journal$1",
+          "status_code": 301
+        }
+      }
+    ],
+    "priority": 3,
+    "status": "active"
+  },
+  {
+    "targets": [
+      {
+        "target": "url",
+        "constraint": {
+          "operator": "matches",
+          "value": "blog.obsidianridgelabs.com/"
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "forwarding_url",
+        "value": {
+          "url": "https://obsidianridgelabs.com/journal/",
+          "status_code": 301
+        }
+      }
+    ],
+    "priority": 2,
+    "status": "active"
+  },
+  {
+    "targets": [
+      {
+        "target": "url",
+        "constraint": {
+          "operator": "matches",
+          "value": "blog.obsidianridgelabs.com/*"
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "forwarding_url",
+        "value": {
+          "url": "https://obsidianridgelabs.com/$1",
+          "status_code": 301
+        }
+      }
+    ],
+    "priority": 1,
+    "status": "active"
+  }
+]
